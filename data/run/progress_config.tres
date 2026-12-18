@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ProgressConfig" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/progress_config.gd" id="1"]
+[resource]
+script = ExtResource("1")
+stash_capacity = 20
+sell_prices = PackedInt32Array(5, 10, 25, 60, 150, 350, 800)
+fused_sell_mult = 1.5
+records_shown = 5
+results_kept = 200

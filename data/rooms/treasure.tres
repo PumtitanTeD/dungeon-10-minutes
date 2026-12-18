@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RoomTypeDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/room_type_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "treasure"
+display_name = "room.treasure.name"
+color = Color(0.831, 0.647, 0.365, 1)
+weight = 10
+skulls = 1
+fights = true
+gold = 10
+coins = 3
+fail_gold = 0
+fail_coins = 0
+reward_kind = "chest"
+reward_text = "room.treasure.reward"
+reward_icon = "reward_weapon"

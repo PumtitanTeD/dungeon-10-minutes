@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RoomTypeDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/room_type_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "shop"
+display_name = "room.shop.name"
+color = Color(0.463, 0.722, 0.867, 1)
+weight = 0
+skulls = 0
+fights = false
+gold = 0
+coins = 0
+fail_gold = 0
+fail_coins = 0
+reward_kind = "shop"
+reward_text = "room.shop.reward"
+reward_icon = "reward_gold"

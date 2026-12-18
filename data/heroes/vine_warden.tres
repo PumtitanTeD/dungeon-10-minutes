@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="HeroDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/hero_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "vine_warden"
+display_name = "hero.vine_warden.name"
+role_label = "hero.vine_warden.role"
+starting_weapon = "whip"
+trait_id = "regen"
+trait_value = 0.01
+trait_interval = 3.0
+trait_text = "hero.vine_warden.trait"
+coin_cost = 500
+locked_by_default = true
+sprite_actor = "warrior"
+art_path = "res://assets/pixel/runtime/vine_warden/frames.tres"
+placeholder_tint = Color(0.55, 1, 0.55, 1)
+accent = Color(0.43, 0.82, 0.45, 1)
+skin_hue = 0.9
+skin_saturation = 1.0

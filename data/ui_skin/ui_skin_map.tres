@@ -1,0 +1,333 @@
+[gd_resource type="Resource" script_class="UiSkinMap" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ui_skin_map.gd" id="1_map"]
+
+[resource]
+script = ExtResource("1_map")
+folder = "res://assets/ui/skin/"
+roles = {
+"card_levelup": {
+"file": "card_levelup.png", "margins": [48, 48, 48, 48], "content": [14, 16, 14, 14], "scale": 0.5, "tile": [true, true]
+},
+"card_upgrade": {
+"file": "card_upgrade.png", "margins": [48, 48, 48, 48], "content": [14, 16, 14, 14], "scale": 0.5, "tile": [true, true]
+},
+"card_path": {
+"file": "card_path.png", "margins": [48, 48, 48, 48], "content": [14, 16, 14, 14], "scale": 0.5, "tile": [true, true]
+},
+"card_neutral": {
+"file": "card_neutral.png", "margins": [48, 48, 48, 48], "content": [14, 16, 14, 14], "scale": 0.5, "tile": [true, true]
+},
+"card_selected_glow": {
+"file": "card_selected_glow.png", "margins": [68, 68, 68, 68], "scale": 0.5, "tile": [true, true], "expand": 20
+},
+"modal_panel": {
+"file": "modal_panel.png", "margins": [64, 64, 64, 64], "content": [40, 28, 40, 26], "scale": 0.5, "tile": [true, true]
+},
+"modal_ornament_left": {
+"file": "modal_ornament_left.png", "scale": 0.5
+},
+"modal_ornament_right": {
+"file": "modal_ornament_right.png", "scale": 0.5
+},
+"button_normal": {
+"file": "button_normal.png", "margins": [32, 32, 32, 32], "content": [18, 8, 18, 8], "scale": 0.5, "tile": [true, true], "font_color": "f1e6ce"
+},
+"button_pressed": {
+"file": "button_pressed.png", "margins": [32, 32, 32, 32], "content": [18, 8, 18, 8], "scale": 0.5, "tile": [true, true], "font_color": "ffffff"
+},
+"button_disabled": {
+"file": "button_disabled.png", "margins": [32, 32, 32, 32], "content": [18, 8, 18, 8], "scale": 0.5, "tile": [true, true], "font_color": "7c8790"
+},
+"button_primary": {
+"file": "button_primary.png", "margins": [32, 32, 32, 32], "content": [18, 8, 18, 8], "scale": 0.5, "tile": [true, true], "font_color": "171b20"
+},
+"button_primary_pressed": {
+"file": "button_primary_pressed.png", "margins": [32, 32, 32, 32], "content": [18, 8, 18, 8], "scale": 0.5, "tile": [true, true], "font_color": "171b20"
+},
+"ribbon_gold": {
+"file": "ribbon_gold.png", "margins": [64, 0, 64, 0], "content": [36, 0, 36, 0], "scale": 0.5, "tile": [true, false], "font_color": "ffd98a", "height": 48
+},
+"ribbon_blue": {
+"file": "ribbon_blue.png", "margins": [64, 0, 64, 0], "content": [36, 0, 36, 0], "scale": 0.5, "tile": [true, false], "font_color": "a9d2ff", "height": 48
+},
+"ribbon_bronze": {
+"file": "ribbon_bronze.png", "margins": [64, 0, 64, 0], "content": [36, 0, 36, 0], "scale": 0.5, "tile": [true, false], "font_color": "f6d7a8", "height": 48
+},
+"ribbon_green": {
+"file": "ribbon_green.png", "margins": [64, 0, 64, 0], "content": [36, 0, 36, 0], "scale": 0.5, "tile": [true, false], "font_color": "bfe8b8", "height": 48
+},
+"ribbon_red": {
+"file": "ribbon_red.png", "margins": [64, 0, 64, 0], "content": [36, 0, 36, 0], "scale": 0.5, "tile": [true, false], "font_color": "ffc4b4", "height": 48
+},
+"ribbon_stone": {
+"file": "ribbon_stone.png", "margins": [64, 0, 64, 0], "content": [36, 0, 36, 0], "scale": 0.5, "tile": [true, false], "font_color": "f1e6ce", "height": 48
+},
+"gem_common": {
+"file": "gem_common.png", "scale": 0.5
+},
+"gem_uncommon": {
+"file": "gem_uncommon.png", "scale": 0.5
+},
+"gem_rare": {
+"file": "gem_rare.png", "scale": 0.5
+},
+"gem_epic": {
+"file": "gem_epic.png", "scale": 0.5
+},
+"gem_legendary": {
+"file": "gem_legendary.png", "scale": 0.5
+},
+"gem_mythic": {
+"file": "gem_mythic.png", "scale": 0.5
+},
+"gem_divine": {
+"file": "gem_divine.png", "scale": 0.5
+},
+"hud_hp_frame": {
+"file": "hud/hp_frame.png", "margins": [24, 0, 24, 0], "scale": 0.5, "tile": [true, false]
+},
+"hud_hp_fill": {
+"file": "hud/hp_fill.png", "margins": [0, 0, 0, 0], "scale": 0.5, "tile": [true, true]
+},
+"hud_hp_trail": {
+"file": "hud/hp_trail.png", "margins": [0, 0, 0, 0], "scale": 0.5, "tile": [true, true]
+},
+"hud_hp_heal": {
+"file": "hud/hp_heal.png", "margins": [0, 0, 0, 0], "scale": 0.5, "tile": [true, true]
+},
+"hud_exp_fill": {
+"file": "hud/exp_fill.png", "margins": [0, 0, 0, 0], "scale": 0.5, "tile": [true, true]
+},
+"hud_boss_fill": {
+"file": "hud/boss_fill.png", "margins": [0, 0, 0, 0], "scale": 0.5, "tile": [true, true]
+},
+"hud_exp_frame": {
+"file": "hud/exp_frame.png", "margins": [16, 0, 16, 0], "scale": 0.5, "tile": [true, false]
+},
+"hud_counter_plate": {
+"file": "hud/counter_plate.png", "margins": [24, 0, 24, 0], "content": [16, 0, 12, 0], "scale": 0.5, "tile": [true, false], "font_color": "f1e6ce"
+},
+"hud_room_plate": {
+"file": "hud/room_plate.png", "margins": [24, 0, 24, 0], "content": [16, 0, 12, 0], "scale": 0.5, "tile": [true, false], "font_color": "f1e6ce"
+},
+"hud_notice_plate": {
+"file": "hud/notice_plate.png", "margins": [24, 0, 24, 0], "content": [14, 0, 14, 0], "scale": 0.5, "tile": [true, false], "font_color": "ffd98a"
+},
+"hud_button_normal": {
+"file": "hud/hud_button_normal.png", "margins": [24, 0, 24, 0], "content": [14, 0, 14, 0], "scale": 0.5, "tile": [true, false], "font_color": "f1e6ce"
+},
+"hud_button_pressed": {
+"file": "hud/hud_button_pressed.png", "margins": [24, 0, 24, 0], "content": [14, 0, 14, 0], "scale": 0.5, "tile": [true, false], "font_color": "ffffff"
+},
+"hud_boss_frame": {
+"file": "hud/boss_bar_frame.png", "margins": [64, 0, 64, 0], "scale": 0.5, "tile": [true, false]
+},
+"hud_dash_button_normal": {
+"file": "hud/dash_button_normal.png", "scale": 0.5
+},
+"hud_dash_button_pressed": {
+"file": "hud/dash_button_pressed.png", "scale": 0.5
+},
+"hud_dash_cooldown_mask": {
+"file": "hud/dash_cooldown_mask.png", "scale": 0.5
+},
+"hud_flask_button_normal": {
+"file": "hud/flask_button_normal.png", "scale": 0.5
+},
+"hud_flask_button_pressed": {
+"file": "hud/flask_button_pressed.png", "scale": 0.5
+},
+"hud_flask_button_empty": {
+"file": "hud/flask_button_empty.png", "scale": 0.5
+},
+"hud_pause_button_normal": {
+"file": "hud/pause_button_normal.png", "scale": 0.5
+},
+"hud_pause_button_pressed": {
+"file": "hud/pause_button_pressed.png", "scale": 0.5
+},
+"hud_joystick_base": {
+"file": "hud/joystick_base.png", "scale": 0.5
+},
+"hud_knob_move": {
+"file": "hud/knob_move.png", "scale": 0.5
+},
+"hud_knob_attack": {
+"file": "hud/knob_attack.png", "scale": 0.5
+},
+"hud_level_badge": {
+"file": "hud/level_badge.png", "scale": 0.5
+},
+"hud_grade_badge": {
+"file": "hud/grade_badge.png", "scale": 0.5
+},
+"hud_grade_badge_glow": {
+"file": "hud/grade_badge_glow.png", "scale": 0.5
+},
+"hud_heart_calm_00": {
+"file": "hud/heart_calm_00.png", "scale": 0.5
+},
+"hud_heart_calm_01": {
+"file": "hud/heart_calm_01.png", "scale": 0.5
+},
+"hud_heart_calm_02": {
+"file": "hud/heart_calm_02.png", "scale": 0.5
+},
+"hud_heart_calm_03": {
+"file": "hud/heart_calm_03.png", "scale": 0.5
+},
+"hud_heart_fast_00": {
+"file": "hud/heart_fast_00.png", "scale": 0.5
+},
+"hud_heart_fast_01": {
+"file": "hud/heart_fast_01.png", "scale": 0.5
+},
+"hud_heart_fast_02": {
+"file": "hud/heart_fast_02.png", "scale": 0.5
+},
+"hud_heart_fast_03": {
+"file": "hud/heart_fast_03.png", "scale": 0.5
+},
+"hud_heart_frenzy_00": {
+"file": "hud/heart_frenzy_00.png", "scale": 0.5
+},
+"hud_heart_frenzy_01": {
+"file": "hud/heart_frenzy_01.png", "scale": 0.5
+},
+"hud_heart_frenzy_02": {
+"file": "hud/heart_frenzy_02.png", "scale": 0.5
+},
+"hud_heart_frenzy_03": {
+"file": "hud/heart_frenzy_03.png", "scale": 0.5
+},
+"hero_card": {
+"file": "hero_select/hero_card.png", "margins": [56, 56, 56, 56], "content": [16, 16, 16, 14], "scale": 0.5, "tile": [false, false]
+},
+"hero_card_selected_glow": {
+"file": "hero_select/hero_card_selected_glow.png", "margins": [76, 76, 76, 76], "scale": 0.5, "tile": [false, false], "expand": 20
+},
+"hero_lock_overlay": {
+"file": "hero_select/hero_lock_overlay.png", "scale": 0.5
+},
+"portrait_warrior": {
+"file": "hero_select/portrait_warrior.png", "scale": 0.25
+},
+"portrait_archer": {
+"file": "hero_select/portrait_archer.png", "scale": 0.25
+},
+"portrait_vine_warden": {
+"file": "hero_select/portrait_vine_warden.png", "scale": 0.25
+},
+"portrait_astral_blinker": {
+"file": "hero_select/portrait_astral_blinker.png", "scale": 0.25
+},
+"stat_hp": {
+"file": "hero_select/stat_hp.png", "scale": 0.5
+},
+"stat_atk": {
+"file": "hero_select/stat_atk.png", "scale": 0.5
+},
+"stat_spd": {
+"file": "hero_select/stat_spd.png", "scale": 0.5
+},
+"results_victory_bg": {
+"file": "results/results_victory_bg.png", "scale": 0.5
+},
+"results_defeat_bg": {
+"file": "results/results_defeat_bg.png", "scale": 0.5
+},
+"results_title_victory": {
+"file": "results/results_title_victory.png", "margins": [80, 0, 80, 0], "content": [48, 0, 48, 4], "scale": 0.5, "tile": [false, false], "font_color": "ffd98a", "height": 56
+},
+"results_title_defeat": {
+"file": "results/results_title_defeat.png", "margins": [80, 0, 80, 0], "content": [48, 0, 48, 4], "scale": 0.5, "tile": [false, false], "font_color": "ffc4b4", "height": 56
+},
+"stat_row": {
+"file": "results/stat_row.png", "margins": [24, 24, 24, 24], "content": [16, 2, 16, 2], "scale": 0.5, "tile": [false, false]
+},
+"weapon_tile": {
+"file": "results/weapon_tile.png", "margins": [24, 24, 24, 24], "content": [6, 6, 6, 6], "scale": 0.5, "tile": [false, false]
+},
+"record_stamp": {
+"file": "results/record_stamp.png", "scale": 0.5, "font_color": "fff1c2"
+},
+"menu_logo": {
+"file": "main_menu/logo.png", "scale": 0.5
+},
+"menu_logo_glow": {
+"file": "main_menu/logo_glow.png", "scale": 0.5
+},
+"menu_button_normal": {
+"file": "main_menu/menu_button_normal.png", "margins": [40, 40, 40, 40], "content": [18, 4, 18, 4], "scale": 0.5, "tile": [false, false], "font_color": "e4e9ed"
+},
+"menu_button_pressed": {
+"file": "main_menu/menu_button_pressed.png", "margins": [40, 40, 40, 40], "content": [18, 6, 18, 2], "scale": 0.5, "tile": [false, false], "font_color": "ffffff"
+},
+"menu_button_primary_normal": {
+"file": "main_menu/menu_button_primary_normal.png", "margins": [40, 40, 40, 40], "content": [18, 4, 18, 4], "scale": 0.5, "tile": [false, false], "font_color": "181a20"
+},
+"menu_button_primary_pressed": {
+"file": "main_menu/menu_button_primary_pressed.png", "margins": [40, 40, 40, 40], "content": [18, 6, 18, 2], "scale": 0.5, "tile": [false, false], "font_color": "101318"
+},
+"side_panel": {
+"file": "main_menu/side_panel.png", "margins": [64, 64, 64, 64], "content": [20, 22, 20, 22], "scale": 0.35, "tile": [false, false]
+},
+"hall_bg": {
+"file": "hall/hall_bg.png", "scale": 0.5
+},
+"hall_panel": {
+"file": "hall/hall_panel.png", "margins": [64, 64, 64, 64], "content": [34, 3, 34, 22], "scale": 0.5, "tile": [true, true]
+},
+"hall_tab_active": {
+"file": "hall/tab_active.png", "margins": [32, 0, 32, 0], "content": [16, 0, 16, 10], "scale": 0.5, "tile": [true, false], "font_color": "181a20"
+},
+"hall_tab_inactive": {
+"file": "hall/tab_inactive.png", "margins": [32, 0, 32, 0], "content": [16, 0, 16, 10], "scale": 0.5, "tile": [true, false], "font_color": "f1e6ce"
+},
+"hall_icon_upgrades": {
+"file": "hall/icon_upgrades.png", "scale": 0.5
+},
+"hall_icon_heroes": {
+"file": "hall/icon_heroes.png", "scale": 0.5
+},
+"hall_icon_items": {
+"file": "hall/icon_items.png", "scale": 0.5
+},
+"hall_icon_market": {
+"file": "hall/icon_market.png", "scale": 0.5
+},
+"hall_shop_row": {
+"file": "hall/shop_row.png", "margins": [140, 32, 32, 32], "content": [22, 7, 16, 7], "scale": 0.5, "tile": [true, true]
+},
+"hall_shop_row_owned": {
+"file": "hall/shop_row_owned.png", "margins": [140, 32, 32, 32], "content": [22, 7, 16, 7], "scale": 0.5, "tile": [true, true]
+},
+"hall_buy_normal": {
+"file": "hall/buy_button_normal.png", "margins": [28, 28, 28, 28], "content": [14, 4, 14, 4], "scale": 0.5, "tile": [true, true], "font_color": "181a20"
+},
+"hall_buy_pressed": {
+"file": "hall/buy_button_pressed.png", "margins": [28, 28, 28, 28], "content": [14, 5, 14, 3], "scale": 0.5, "tile": [true, true], "font_color": "101318"
+},
+"hall_buy_disabled": {
+"file": "hall/buy_button_disabled.png", "margins": [28, 28, 28, 28], "content": [14, 4, 14, 4], "scale": 0.5, "tile": [true, true], "font_color": "9aa3ab"
+},
+"hall_coin_plate": {
+"file": "hall/coin_plate.png", "margins": [24, 24, 24, 24], "content": [12, 1, 14, 1], "scale": 0.5, "tile": [true, true]
+},
+"hall_level_bar": {
+"file": "hall/hero_level_bar.png", "margins": [16, 0, 16, 0], "scale": 0.5, "tile": [true, false]
+},
+"hall_xp_fill": {
+"file": "hall/xp_fill.png", "margins": [0, 0, 0, 0], "scale": 0.5, "tile": [true, false]
+},
+"hall_pip_empty": {
+"file": "hall/pip_empty.png", "scale": 0.5
+},
+"hall_pip_full": {
+"file": "hall/pip_full.png", "scale": 0.5
+},
+"hall_market_plate": {
+"file": "hall/market_locked_plate.png", "scale": 0.5
+}
+}

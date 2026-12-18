@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="HeroDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/hero_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "warrior"
+display_name = "hero.warrior.name"
+role_label = "hero.warrior.role"
+starting_weapon = "sword"
+trait_id = "damage_taken"
+trait_value = 0.1
+trait_interval = 3.0
+trait_text = "hero.warrior.trait"
+coin_cost = 0
+locked_by_default = false
+sprite_actor = "warrior"
+art_path = ""
+placeholder_tint = Color(1, 1, 1, 1)
+accent = Color(0.84, 0.42, 0.44, 1)
+skin_hue = 0.6
+skin_saturation = 1.0

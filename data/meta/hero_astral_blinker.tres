@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="MetaUpgradeDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/meta_upgrade_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "hero_astral_blinker"
+display_name = "meta.hero_astral_blinker.name"
+description = "meta.hero_astral_blinker.desc"
+max_level = 1
+base_price = 800
+price_step = 0
+kind = "hero"
+unlocks = "astral_blinker"

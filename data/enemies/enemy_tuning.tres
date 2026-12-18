@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="EnemyTuning" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/enemy_tuning.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+type_hp_mult = {
+"bone_knight": 1.0,
+"ember_slime": 1.0,
+"arcane_sentinel": 1.0,
+"stone_golem": 1.0,
+"stone_sentinel": 1.0,
+"stone_crawler": 1.0,
+"arcane_wisp": 1.0,
+"arcane_caster": 1.0,
+"arcane_drone": 1.0,
+"scrap_walker": 1.0,
+"flame_turret": 1.0,
+"saw_crawler": 1.0,
+"sporeling": 1.0,
+"fungus_archer": 1.0,
+"root_walker": 1.0
+}
+type_damage_mult = {
+"bone_knight": 1.0,
+"ember_slime": 1.0,
+"arcane_sentinel": 1.0,
+"stone_golem": 1.0,
+"stone_sentinel": 1.0,
+"stone_crawler": 1.0,
+"arcane_wisp": 1.0,
+"arcane_caster": 1.0,
+"arcane_drone": 1.0,
+"scrap_walker": 1.0,
+"flame_turret": 1.0,
+"saw_crawler": 1.0,
+"sporeling": 1.0,
+"fungus_archer": 1.0,
+"root_walker": 1.0
+}
+type_speed_mult = {
+"bone_knight": 1.0,
+"ember_slime": 1.0,
+"arcane_sentinel": 1.0,
+"stone_golem": 1.0,
+"stone_sentinel": 1.0,
+"stone_crawler": 1.0,
+"arcane_wisp": 1.0,
+"arcane_caster": 1.0,
+"arcane_drone": 1.0,
+"scrap_walker": 1.0,
+"flame_turret": 1.0,
+"saw_crawler": 1.0,
+"sporeling": 1.0,
+"fungus_archer": 1.0,
+"root_walker": 1.0
+}

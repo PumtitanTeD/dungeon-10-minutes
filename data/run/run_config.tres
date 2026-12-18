@@ -1,0 +1,46 @@
+[gd_resource type="Resource" script_class="RunConfig" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/run_config.gd" id="1"]
+[resource]
+script = ExtResource("1")
+total_rooms = 12
+mini_boss_room = 6
+final_boss_room = 12
+enemy_count_cap = 8
+mystery_chance = 0.25
+max_mystery_per_set = 1
+rest_min_room = 4
+elite_banned_rooms = PackedInt32Array(2)
+elite_hp_mult = 2.5
+elite_damage_mult = 1.5
+elite_rarity_weights = PackedInt32Array(0, 25, 35, 22, 12, 4, 2)
+treasure_enemy_count = 2
+shop_card_price = 70
+shop_reroll_price = 20
+shop_reroll_step = 10
+challenge_time_limit = 45.0
+rest_heal_fraction = 0.4
+blood_altar_hp_cost = 0.2
+gambler_price = 30
+gambler_win_chance = 0.5
+gambler_min_rarity = 2
+lost_pack_gold = 15
+empty_reward_gold = 20
+layout_rules = {
+"event": PackedStringArray("open", "circle"),
+"final_boss": PackedStringArray("open", "circle", "pillars"),
+"mini_boss": PackedStringArray("open", "circle", "pillars"),
+"rest": PackedStringArray("open", "circle"),
+"shop": PackedStringArray("open", "circle")
+}
+room_clear_banner_time = 1.5
+choice_reveal_time = 0.25
+choice_input_lock = 0.4
+hit_flash_time = 0.08
+hit_shake_pixels = 3.0
+hit_shake_time = 0.12
+hit_vignette_alpha = 0.55
+hit_vignette_time = 0.3
+dash_afterimages = 3
+dash_afterimage_time = 0.15
+dash_afterimage_tint = Color(0.55, 0.85, 1, 0.55)
+rarity_colors = Array[Color]([Color(0.659, 0.69, 0.722, 1), Color(0.435, 0.769, 0.42, 1), Color(0.282, 0.659, 0.878, 1), Color(0.69, 0.478, 0.91, 1), Color(0.91, 0.604, 0.235, 1), Color(0.878, 0.353, 0.353, 1), Color(0.961, 0.925, 0.784, 1)])

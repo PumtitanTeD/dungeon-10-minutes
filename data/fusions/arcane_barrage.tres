@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="FusionRecipe" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/fusion_recipe.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "arcane_barrage"
+display_name = "fusion.arcane_barrage.name"
+ingredient_a = "bow"
+ingredient_b = "staff"
+description = "fusion.arcane_barrage.desc"
+base_damage = 10.0
+attacks_per_second = 1.2
+attack_range = 300.0
+params = {"blast_radius": 50.0, "projectile_speed": 540.0}
+icon_color_a = Color(0.35, 0.79, 0.84, 1)
+icon_color_b = Color(0.71, 0.57, 0.87, 1)

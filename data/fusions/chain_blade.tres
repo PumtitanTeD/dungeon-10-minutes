@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="FusionRecipe" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/fusion_recipe.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "chain_blade"
+display_name = "fusion.chain_blade.name"
+ingredient_a = "sword"
+ingredient_b = "whip"
+description = "fusion.chain_blade.desc"
+base_damage = 11.0
+attacks_per_second = 1.6
+attack_range = 150.0
+params = {}
+icon_color_a = Color(0.84, 0.42, 0.44, 1)
+icon_color_b = Color(0.43, 0.82, 0.45, 1)

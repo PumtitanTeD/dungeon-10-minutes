@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RoomTypeDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/room_type_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "combat"
+display_name = "room.combat.name"
+color = Color(0.843, 0.420, 0.439, 1)
+weight = 35
+skulls = 1
+fights = true
+gold = 20
+coins = 5
+fail_gold = 0
+fail_coins = 0
+reward_kind = "upgrade"
+reward_text = "room.combat.reward"
+reward_icon = "reward_upgrade_card"

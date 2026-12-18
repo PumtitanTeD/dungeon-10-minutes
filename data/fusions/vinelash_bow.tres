@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="FusionRecipe" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/fusion_recipe.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "vinelash_bow"
+display_name = "fusion.vinelash_bow.name"
+ingredient_a = "bow"
+ingredient_b = "whip"
+description = "fusion.vinelash_bow.desc"
+base_damage = 11.0
+attacks_per_second = 1.4
+attack_range = 300.0
+params = {"bounces": 3, "bounce_radius": 160.0, "lifesteal": 0.03, "projectile_speed": 540.0}
+icon_color_a = Color(0.35, 0.79, 0.84, 1)
+icon_color_b = Color(0.43, 0.82, 0.45, 1)

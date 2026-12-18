@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="StoryText" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/story_text.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+intro_art = Array[String](["res://assets/story/intro_01.png", "res://assets/story/intro_02.png", "res://assets/story/intro_03.png", "res://assets/story/intro_04.png", "res://assets/story/intro_05.png"])
+intro_panels = Array[String](["intro.panel_1", "intro.panel_2", "intro.panel_3", "intro.panel_4", "intro.panel_5"])
+intro_place_lines = {"3": "intro.panel_4_place"}
+intro_letter_panels = Array[int]([3])
+hero_lines = {"archer": "hero.archer.story", "astral_blinker": "hero.astral_blinker.story", "vine_warden": "hero.vine_warden.story", "warrior": "hero.warrior.story"}
+hero_locked_lines = {"astral_blinker": "hero.astral_blinker.locked_story", "vine_warden": "hero.vine_warden.locked_story"}
+boss_names = {"arcane_bishop": "boss.arcane_bishop.name", "astral_nexus": "boss.astral_nexus.name", "elder_treant": "boss.elder_treant.name", "forge_lord": "boss.forge_lord.name", "grove_warden": "boss.grove_warden.name", "steam_juggernaut": "boss.steam_juggernaut.name", "stone_guardian": "boss.stone_guardian.name", "temple_colossus": "boss.temple_colossus.name"}
+boss_lines = {"arcane_bishop": "boss.arcane_bishop.line", "astral_nexus": "boss.astral_nexus.line", "elder_treant": "boss.elder_treant.line", "forge_lord": "boss.forge_lord.line", "grove_warden": "boss.grove_warden.line", "steam_juggernaut": "boss.steam_juggernaut.line", "stone_guardian": "boss.stone_guardian.line", "temple_colossus": "boss.temple_colossus.line"}
+victory_line = "story.victory"
+defeat_line = "story.defeat"
+upgrades_subtitle = "story.upgrades_subtitle"
+boss_intro_time = 2.5

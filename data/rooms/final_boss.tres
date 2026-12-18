@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RoomTypeDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/room_type_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "final_boss"
+display_name = "room.final_boss.name"
+color = Color(1.000, 0.863, 0.510, 1)
+weight = 0
+skulls = 3
+fights = true
+gold = 0
+coins = 30
+fail_gold = 0
+fail_coins = 0
+reward_kind = "victory"
+reward_text = "room.final_boss.reward"
+reward_icon = "coin"

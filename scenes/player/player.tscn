@@ -1,0 +1,37 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/player.gd" id="1_player"]
+[ext_resource type="Script" path="res://scripts/health_component.gd" id="2_health"]
+[ext_resource type="Script" path="res://scripts/weapons/basic_sword.gd" id="3_sword"]
+[ext_resource type="Script" path="res://scripts/weapons/weapon_rig.gd" id="4_rig"]
+[ext_resource type="Script" path="res://scripts/pixel_animator.gd" id="5_pixel"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_player"]
+size = Vector2(30, 30)
+
+[node name="Player" type="CharacterBody2D" groups=["player"]]
+script = ExtResource("1_player")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_player")
+
+[node name="Health" type="Node" parent="."]
+script = ExtResource("2_health")
+max_health = 100.0
+post_hit_invincibility = 0.4
+
+[node name="BasicSword" type="Node2D" parent="."]
+script = ExtResource("3_sword")
+damage = 12.0
+attack_range = 76.0
+attacks_per_second = 2.5
+hit_width = 52.0
+
+[node name="WeaponRig" type="Node" parent="."]
+script = ExtResource("4_rig")
+
+[node name="PixelAnimator" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.3, 0.3)
+texture_filter = 1
+script = ExtResource("5_pixel")
+actor_id = "warrior"

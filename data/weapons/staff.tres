@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/weapons/weapon_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+weapon_type = "staff"
+display_name = "weapon.staff.name"
+base_damage = 7.0
+attack_range = 195.0
+attacks_per_second = 0.9
+gold_price = 45

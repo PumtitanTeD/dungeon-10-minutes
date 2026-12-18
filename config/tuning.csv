@@ -1,0 +1,816 @@
+﻿key,value,min,max,description_th,description_en
+weapon.sword.damage,9,0.1,1000,ดาเมจพื้นฐานของดาบ ต่อการโจมตี 1 ครั้ง (หน่วย: HP),Sword base damage per hit (HP)
+weapon.sword.rate,2.5,0.05,20,ดาบ โจมตีกี่ครั้งต่อวินาที (ครั้ง/วินาที),Sword attacks per second
+weapon.sword.range,76,10,1500,ระยะโจมตีของดาบ (หน่วย: px),Sword range (px)
+weapon.sword.price,30,0,100000,ราคาดาบในร้านค้า (หน่วย: Gold),Sword price in the shop (Gold)
+weapon.bow.damage,12,0.1,1000,ดาเมจพื้นฐานของธนู ต่อการโจมตี 1 ครั้ง (หน่วย: HP),Bow base damage per hit (HP)
+weapon.bow.rate,1.6,0.05,20,ธนู โจมตีกี่ครั้งต่อวินาที (ครั้ง/วินาที),Bow attacks per second
+weapon.bow.range,310,10,1500,ระยะโจมตีของธนู (หน่วย: px),Bow range (px)
+weapon.bow.price,40,0,100000,ราคาธนูในร้านค้า (หน่วย: Gold),Bow price in the shop (Gold)
+weapon.staff.damage,15,0.1,1000,ดาเมจพื้นฐานของไม้เท้า ต่อการโจมตี 1 ครั้ง (หน่วย: HP),Staff base damage per hit (HP)
+weapon.staff.rate,1.2,0.05,20,ไม้เท้า โจมตีกี่ครั้งต่อวินาที (ครั้ง/วินาที),Staff attacks per second
+weapon.staff.range,195,10,1500,ระยะโจมตีของไม้เท้า (หน่วย: px),Staff range (px)
+weapon.staff.price,45,0,100000,ราคาไม้เท้าในร้านค้า (หน่วย: Gold),Staff price in the shop (Gold)
+weapon.whip.damage,10,0.1,1000,ดาเมจพื้นฐานของแส้เถาวัลย์ ต่อการโจมตี 1 ครั้ง (หน่วย: HP),Whip base damage per hit (HP)
+weapon.whip.rate,2,0.05,20,แส้เถาวัลย์ โจมตีกี่ครั้งต่อวินาที (ครั้ง/วินาที),Whip attacks per second
+weapon.whip.range,140,10,1500,ระยะโจมตีของแส้เถาวัลย์ (หน่วย: px),Whip range (px)
+weapon.whip.price,40,0,100000,ราคาแส้เถาวัลย์ในร้านค้า (หน่วย: Gold),Whip price in the shop (Gold)
+fusion.vinelash_bow.damage,15,0.1,1000,ดาเมจพื้นฐานของอาวุธฟิวชัน vinelash_bow ต่อการโจมตี (HP),vinelash_bow base damage per hit (HP)
+fusion.vinelash_bow.rate,1.6,0.05,20,vinelash_bow โจมตีกี่ครั้งต่อวินาที,vinelash_bow attacks per second
+fusion.vinelash_bow.range,300,10,1500,ระยะโจมตีของ vinelash_bow (px),vinelash_bow range (px)
+fusion.vinelash_bow.bounce_radius,160,0,10000,vinelash_bow: ระยะเด้ง (px),vinelash_bow bounce radius (px)
+fusion.vinelash_bow.bounces,3,0,10000,vinelash_bow: เด้งกี่ครั้ง (ครั้ง),vinelash_bow bounces
+fusion.vinelash_bow.lifesteal,0.1,0,10000,vinelash_bow: ดูดเลือด (0.03 = 3% ของดาเมจ),vinelash_bow lifesteal (0.03 = 3% of damage)
+fusion.vinelash_bow.projectile_speed,540,0,10000,vinelash_bow: ความเร็วกระสุน (px/วินาที),vinelash_bow projectile speed (px/s)
+fusion.runeblade.damage,11,0.1,1000,ดาเมจพื้นฐานของอาวุธฟิวชัน runeblade ต่อการโจมตี (HP),runeblade base damage per hit (HP)
+fusion.runeblade.rate,2,0.05,20,runeblade โจมตีกี่ครั้งต่อวินาที,runeblade attacks per second
+fusion.runeblade.range,90,10,1500,ระยะโจมตีของ runeblade (px),runeblade range (px)
+fusion.runeblade.blast_radius,40,0,10000,runeblade: รัศมีระเบิด (px),runeblade blast radius (px)
+fusion.runeblade.swing_width,52,0,10000,runeblade: ความกว้างของการฟัน (px),runeblade swing width (px)
+fusion.runeblade.wave_speed,420,0,10000,runeblade: ความเร็วคลื่น (px/วินาที),runeblade wave speed (px/s)
+fusion.runeblade.wave_travel,200,0,10000,runeblade: ระยะที่คลื่นพุ่งไป (px),runeblade wave travel distance (px)
+fusion.storm_edge.damage,11,0.1,1000,ดาเมจพื้นฐานของอาวุธฟิวชัน storm_edge ต่อการโจมตี (HP),storm_edge base damage per hit (HP)
+fusion.storm_edge.rate,2.2,0.05,20,storm_edge โจมตีกี่ครั้งต่อวินาที,storm_edge attacks per second
+fusion.storm_edge.range,80,10,1500,ระยะโจมตีของ storm_edge (px),storm_edge range (px)
+fusion.storm_edge.blade_count,3,0,10000,storm_edge: จำนวนใบมีดต่อการโจมตี (ใบ),storm_edge blades per attack
+fusion.storm_edge.blade_range,220,0,10000,storm_edge: ระยะใบมีด (px),storm_edge blade range (px)
+fusion.storm_edge.blade_speed,520,0,10000,storm_edge: ความเร็วใบมีด (px/วินาที),storm_edge blade speed (px/s)
+fusion.storm_edge.pierce,1,0,10000,storm_edge: ทะลุศัตรูได้กี่ตัว (ตัว),storm_edge enemies a shot passes through
+fusion.storm_edge.spread_deg,30,0,10000,storm_edge: มุมกระจาย (องศา),storm_edge spread angle (degrees)
+fusion.storm_edge.swing_width,52,0,10000,storm_edge: ความกว้างของการฟัน (px),storm_edge swing width (px)
+fusion.chain_blade.damage,11,0.1,1000,ดาเมจพื้นฐานของอาวุธฟิวชัน chain_blade ต่อการโจมตี (HP),chain_blade base damage per hit (HP)
+fusion.chain_blade.rate,1.6,0.05,20,chain_blade โจมตีกี่ครั้งต่อวินาที,chain_blade attacks per second
+fusion.chain_blade.range,150,10,1500,ระยะโจมตีของ chain_blade (px),chain_blade range (px)
+fusion.arcane_barrage.damage,10,0.1,1000,ดาเมจพื้นฐานของอาวุธฟิวชัน arcane_barrage ต่อการโจมตี (HP),arcane_barrage base damage per hit (HP)
+fusion.arcane_barrage.rate,1.2,0.05,20,arcane_barrage โจมตีกี่ครั้งต่อวินาที,arcane_barrage attacks per second
+fusion.arcane_barrage.range,300,10,1500,ระยะโจมตีของ arcane_barrage (px),arcane_barrage range (px)
+fusion.arcane_barrage.blast_radius,50,0,10000,arcane_barrage: รัศมีระเบิด (px),arcane_barrage blast radius (px)
+fusion.arcane_barrage.projectile_speed,540,0,10000,arcane_barrage: ความเร็วกระสุน (px/วินาที),arcane_barrage projectile speed (px/s)
+fusion.thunder_lash.damage,10,0.1,1000,ดาเมจพื้นฐานของอาวุธฟิวชัน thunder_lash ต่อการโจมตี (HP),thunder_lash base damage per hit (HP)
+fusion.thunder_lash.rate,1.5,0.05,20,thunder_lash โจมตีกี่ครั้งต่อวินาที,thunder_lash attacks per second
+fusion.thunder_lash.range,140,10,1500,ระยะโจมตีของ thunder_lash (px),thunder_lash range (px)
+fusion.thunder_lash.chain_count,4,0,10000,thunder_lash: สายฟ้ากระโดดกี่ครั้ง (ครั้ง),thunder_lash chain jumps
+fusion.thunder_lash.chain_radius,160,0,10000,thunder_lash: ระยะกระโดดของสายฟ้า (px),thunder_lash chain jump radius (px)
+fusion.thunder_lash.chain_ratio,0.7,0,10000,thunder_lash: ดาเมจที่เหลือต่อการกระโดด (0.7 = 70%),thunder_lash damage kept per jump (0.7 = 70%)
+fusion.thunder_lash.line_width,24,0,10000,thunder_lash: ความกว้างของแส้ (px),thunder_lash lash width (px)
+card.sword.2.value,0.2,0,100,การ์ดดาบ Lv2: โบนัสดาเมจ (0.2 = +20%),Sword Lv2 card: damage bonus (0.2 = +20%)
+card.sword.3.value,0.25,0,100,การ์ดดาบ Lv3: โบนัสพื้นที่โจมตี (0.25 = +25%),Sword Lv3 card: area bonus (0.25 = +25%)
+card.sword.4.value,0.2,0,100,การ์ดดาบ Lv4: โบนัสดาเมจ (0.2 = +20%),Sword Lv4 card: damage bonus (0.2 = +20%)
+card.sword.5.value,1,0,100,การ์ดดาบ Lv5: ฟันซ้ำครั้งที่สอง (1 = เปิด),Sword Lv5 card: second swing (1 = on)
+card.sword.5.delay,0.12,0,1000,การ์ดดาบ Lv5: เวลาก่อนฟันครั้งที่สอง (วินาที),Sword Lv5 card: delay before the second swing (seconds)
+card.bow.2.value,0.2,0,100,การ์ดธนู Lv2: โบนัสดาเมจ (0.2 = +20%),Bow Lv2 card: damage bonus (0.2 = +20%)
+card.bow.3.value,1,0,100,การ์ดธนู Lv3: ลูกธนูเพิ่ม (ลูก),Bow Lv3 card: extra arrows
+card.bow.3.spread_deg,10,0,1000,การ์ดธนู Lv3: มุมกระจายลูกธนู (องศา),Bow Lv3 card: arrow spread (degrees)
+card.bow.4.value,0.2,0,100,การ์ดธนู Lv4: โบนัสความเร็วโจมตี (0.2 = +20%),Bow Lv4 card: attack speed bonus (0.2 = +20%)
+card.bow.5.value,2,0,100,การ์ดธนู Lv5: ลูกธนูทะลุศัตรูได้กี่ตัว (ตัว),Bow Lv5 card: enemies an arrow passes through
+card.staff.2.value,0.4,0,100,การ์ดไม้เท้า Lv2: โบนัสดาเมจ (0.2 = +20%),Staff Lv2 card: damage bonus (0.2 = +20%)
+card.staff.3.value,0.4,0,100,การ์ดไม้เท้า Lv3: โบนัสพื้นที่โจมตี (0.25 = +25%),Staff Lv3 card: area bonus (0.25 = +25%)
+card.staff.4.value,0.25,0,100,การ์ดไม้เท้า Lv4: โบนัสความเร็วโจมตี (0.2 = +20%),Staff Lv4 card: attack speed bonus (0.2 = +20%)
+card.staff.5.value,0.25,0,100,การ์ดไม้เท้า Lv5: ดาเมจไฟต่อครั้ง (0.25 = 25% ของดาเมจ),Staff Lv5 card: burn damage per tick (0.25 = 25% of hit)
+card.staff.5.duration,2,0,1000,การ์ดไม้เท้า Lv5: เวลาไฟลุก (วินาที),Staff Lv5 card: burn time (seconds)
+card.staff.5.tick,0.5,0,1000,การ์ดไม้เท้า Lv5: ไฟลุกทุกกี่วินาที (วินาที),Staff Lv5 card: seconds between burn hits
+card.whip.2.value,0.2,0,100,การ์ดแส้เถาวัลย์ Lv2: โบนัสดาเมจ (0.2 = +20%),Whip Lv2 card: damage bonus (0.2 = +20%)
+card.whip.3.value,0.25,0,100,การ์ดแส้เถาวัลย์ Lv3: โบนัสระยะ (0.25 = +25%),Whip Lv3 card: range bonus (0.25 = +25%)
+card.whip.4.value,0.05,0,100,การ์ดแส้เถาวัลย์ Lv4: ดูดเลือด (0.03 = 3% ของดาเมจ),Whip Lv4 card: lifesteal (0.03 = 3% of damage)
+card.whip.5.value,1,0,100,การ์ดแส้เถาวัลย์ Lv5: ฟาดหน้าและหลัง (1 = เปิด),Whip Lv5 card: hit front and back (1 = on)
+passive.damage.value,0.12,0,5,การ์ดพลังโจมตี: ดาเมจเพิ่มต่อการเลือก 1 ครั้ง (0.12 = +12%),damage passive: damage per pick (0.12 = +12%)
+passive.damage.max_picks,7,0,100,การ์ดพลังโจมตี: เลือกได้สูงสุดกี่ครั้งต่อรอบ (ครั้ง),damage passive: max picks per run
+passive.attack_speed.value,0.1,0,5,การ์ดความเร็วโจมตี: ความเร็วโจมตีเพิ่มต่อครั้ง (0.1 = +10%),attack_speed passive: attack speed per pick (0.1 = +10%)
+passive.attack_speed.max_picks,5,0,100,การ์ดความเร็วโจมตี: เลือกได้สูงสุดกี่ครั้งต่อรอบ (ครั้ง),attack_speed passive: max picks per run
+passive.max_hp.value,20,0,1000,การ์ดHP สูงสุด: HP สูงสุดเพิ่มต่อครั้ง (หน่วย: HP),max_hp passive: max HP per pick (HP)
+passive.max_hp.max_picks,7,0,100,การ์ดHP สูงสุด: เลือกได้สูงสุดกี่ครั้งต่อรอบ (ครั้ง),max_hp passive: max picks per run
+passive.move_speed.value,0.10,0,5,การ์ดความเร็วเดิน: ความเร็วเดินเพิ่มต่อครั้ง (0.08 = +8%),move_speed passive: move speed per pick (0.08 = +8%)
+passive.move_speed.max_picks,3,0,100,การ์ดความเร็วเดิน: เลือกได้สูงสุดกี่ครั้งต่อรอบ (ครั้ง),move_speed passive: max picks per run
+passive.critical_chance.value,0.10,0,1,การ์ดโอกาสคริติคอล: โอกาสคริติคอลเพิ่มต่อครั้ง (0.05 = +5%),critical_chance passive: crit chance per pick (0.05 = +5%)
+passive.critical_chance.max_picks,7,0,100,การ์ดโอกาสคริติคอล: เลือกได้สูงสุดกี่ครั้งต่อรอบ (ครั้ง),critical_chance passive: max picks per run
+passive.regen.value,0.01,0,1,การ์ดฟื้นฟู HP: ฟื้น HP เพิ่มต่อครั้ง ทุก 3 วินาที (0.01 = 1% ของ HP สูงสุด),"regen passive: HP regen per pick, per 3 s tick (0.01 = 1% max HP)"
+passive.regen.max_picks,5,0,100,การ์ดฟื้นฟู HP: เลือกได้สูงสุดกี่ครั้งต่อรอบ (ครั้ง),regen passive: max picks per run
+passive.gold_rush.value,0.15,0,10,การ์ดทองเพิ่ม: ทองที่ได้เพิ่มต่อครั้ง (0.15 = +15%),gold_rush passive: gold gain per pick (0.15 = +15%)
+passive.gold_rush.max_picks,3,0,100,การ์ดทองเพิ่ม: เลือกได้สูงสุดกี่ครั้งต่อรอบ (ครั้ง),gold_rush passive: max picks per run
+passive.armor.value,0.06,0,1,การ์ดเกราะ: ลดดาเมจที่โดนต่อครั้ง (0.06 = -6%),armor passive: damage taken reduction per pick (0.06 = -6%)
+passive.armor.max_picks,7,0,100,การ์ดเกราะ: เลือกได้สูงสุดกี่ครั้งต่อรอบ (ครั้ง),armor passive: max picks per run
+passive.critical_chance.base,0.05,0,1,โอกาสคริติคอลตอนเริ่ม (0.05 = 5%),Crit chance with no picks (0.05 = 5%)
+passive.critical_chance.max,0.75,0,1,โอกาสคริติคอลสูงสุด (0.75 = 75%),Highest crit chance (0.75 = 75%)
+passive.critical_chance.damage_mult,1.5,1,10,ดาเมจคริติคอล (1.5 = x1.5),Crit damage multiplier (1.5 = x1.5)
+passive.armor.max,0.8,0,0.95,ลดดาเมจได้สูงสุด (0.8 = 80%),Highest damage reduction (0.8 = 80%)
+rarity.common.damage_mult,1,0.1,20,ตัวคูณดาเมจของอาวุธระดับธรรมดา (1.18 = x1.18),Common weapon damage multiplier
+rarity.common.weight,55,0,100000,น้ำหนักการดรอประดับธรรมดา (ดรอปทั่วไปและร้านค้า; ยิ่งมากยิ่งออกบ่อย),Common drop weight (normal drops and shop)
+rarity.common.elite_weight,0,0,100000,น้ำหนักการดรอประดับธรรมดา ในห้องศัตรูชั้นยอด,Common drop weight (elite rooms)
+rarity.uncommon.damage_mult,1.25,0.1,20,ตัวคูณดาเมจของอาวุธระดับดี (1.18 = x1.18),Uncommon weapon damage multiplier
+rarity.uncommon.weight,25,0,100000,น้ำหนักการดรอประดับดี (ดรอปทั่วไปและร้านค้า; ยิ่งมากยิ่งออกบ่อย),Uncommon drop weight (normal drops and shop)
+rarity.uncommon.elite_weight,15,0,100000,น้ำหนักการดรอประดับดี ในห้องศัตรูชั้นยอด,Uncommon drop weight (elite rooms)
+rarity.rare.damage_mult,1.45,0.1,20,ตัวคูณดาเมจของอาวุธระดับหายาก (1.18 = x1.18),Rare weapon damage multiplier
+rarity.rare.weight,11,0,100000,น้ำหนักการดรอประดับหายาก (ดรอปทั่วไปและร้านค้า; ยิ่งมากยิ่งออกบ่อย),Rare drop weight (normal drops and shop)
+rarity.rare.elite_weight,35,0,100000,น้ำหนักการดรอประดับหายาก ในห้องศัตรูชั้นยอด,Rare drop weight (elite rooms)
+rarity.epic.damage_mult,1.7,0.1,20,ตัวคูณดาเมจของอาวุธระดับมหากาพย์ (1.18 = x1.18),Epic weapon damage multiplier
+rarity.epic.weight,7,0,100000,น้ำหนักการดรอประดับมหากาพย์ (ดรอปทั่วไปและร้านค้า; ยิ่งมากยิ่งออกบ่อย),Epic drop weight (normal drops and shop)
+rarity.epic.elite_weight,22,0,100000,น้ำหนักการดรอประดับมหากาพย์ ในห้องศัตรูชั้นยอด,Epic drop weight (elite rooms)
+rarity.legendary.damage_mult,1.9,0.1,20,ตัวคูณดาเมจของอาวุธระดับตำนาน (1.18 = x1.18),Legendary weapon damage multiplier
+rarity.legendary.weight,4,0,100000,น้ำหนักการดรอประดับตำนาน (ดรอปทั่วไปและร้านค้า; ยิ่งมากยิ่งออกบ่อย),Legendary drop weight (normal drops and shop)
+rarity.legendary.elite_weight,12,0,100000,น้ำหนักการดรอประดับตำนาน ในห้องศัตรูชั้นยอด,Legendary drop weight (elite rooms)
+rarity.mythic.damage_mult,2.2,0.1,20,ตัวคูณดาเมจของอาวุธระดับปรัมปรา (1.18 = x1.18),Mythic weapon damage multiplier
+rarity.mythic.weight,3,0,100000,น้ำหนักการดรอประดับปรัมปรา (ดรอปทั่วไปและร้านค้า; ยิ่งมากยิ่งออกบ่อย),Mythic drop weight (normal drops and shop)
+rarity.mythic.elite_weight,6,0,100000,น้ำหนักการดรอประดับปรัมปรา ในห้องศัตรูชั้นยอด,Mythic drop weight (elite rooms)
+rarity.divine.damage_mult,2.5,0.1,20,ตัวคูณดาเมจของอาวุธระดับเทพ (1.18 = x1.18),Divine weapon damage multiplier
+rarity.divine.weight,2,0,100000,น้ำหนักการดรอประดับเทพ (ดรอปทั่วไปและร้านค้า; ยิ่งมากยิ่งออกบ่อย),Divine drop weight (normal drops and shop)
+rarity.divine.elite_weight,4,0,100000,น้ำหนักการดรอประดับเทพ ในห้องศัตรูชั้นยอด,Divine drop weight (elite rooms)
+rarity.boss_min,3,0,6,ระดับต่ำสุดของอาวุธจากบอส (0 ธรรมดา .. 6 เทพ),Lowest rarity of a boss weapon (0 Common .. 6 Divine)
+enemy.base.hp,32,1,100000,HP ของศัตรูทั่วไป (หน่วย: HP),Normal enemy HP
+enemy.base.damage,15,0,10000,ดาเมจของศัตรูทั่วไปต่อครั้ง (หน่วย: HP),Normal enemy damage per hit
+enemy.base.speed,92,0,2000,ความเร็วเดินของศัตรูทั่วไป (px/วินาที),Normal enemy move speed (px/s)
+enemy.base.attack_cooldown,0.85,0.05,30,ศัตรูโจมตีทุกกี่วินาที (วินาที),Seconds between enemy attacks
+enemy.bone_knight.hp_mult,1,0.05,100,ตัวคูณ HP ของ bone_knight (1 = ปกติ),bone_knight HP multiplier
+enemy.bone_knight.damage_mult,1,0,100,ตัวคูณดาเมจของ bone_knight (1 = ปกติ),bone_knight damage multiplier
+enemy.bone_knight.speed_mult,1,0,10,ตัวคูณความเร็วของ bone_knight (1 = ปกติ),bone_knight speed multiplier
+enemy.ember_slime.hp_mult,1,0.05,100,ตัวคูณ HP ของ ember_slime (1 = ปกติ),ember_slime HP multiplier
+enemy.ember_slime.damage_mult,1,0,100,ตัวคูณดาเมจของ ember_slime (1 = ปกติ),ember_slime damage multiplier
+enemy.ember_slime.speed_mult,1,0,10,ตัวคูณความเร็วของ ember_slime (1 = ปกติ),ember_slime speed multiplier
+enemy.arcane_sentinel.hp_mult,1,0.05,100,ตัวคูณ HP ของ arcane_sentinel (1 = ปกติ),arcane_sentinel HP multiplier
+enemy.arcane_sentinel.damage_mult,1,0,100,ตัวคูณดาเมจของ arcane_sentinel (1 = ปกติ),arcane_sentinel damage multiplier
+enemy.arcane_sentinel.speed_mult,1,0,10,ตัวคูณความเร็วของ arcane_sentinel (1 = ปกติ),arcane_sentinel speed multiplier
+enemy.stone_golem.hp_mult,1,0.05,100,ตัวคูณ HP ของ stone_golem (1 = ปกติ),stone_golem HP multiplier
+enemy.stone_golem.damage_mult,1,0,100,ตัวคูณดาเมจของ stone_golem (1 = ปกติ),stone_golem damage multiplier
+enemy.stone_golem.speed_mult,1,0,10,ตัวคูณความเร็วของ stone_golem (1 = ปกติ),stone_golem speed multiplier
+enemy.stone_sentinel.hp_mult,1,0.05,100,ตัวคูณ HP ของ stone_sentinel (1 = ปกติ),stone_sentinel HP multiplier
+enemy.stone_sentinel.damage_mult,1,0,100,ตัวคูณดาเมจของ stone_sentinel (1 = ปกติ),stone_sentinel damage multiplier
+enemy.stone_sentinel.speed_mult,1,0,10,ตัวคูณความเร็วของ stone_sentinel (1 = ปกติ),stone_sentinel speed multiplier
+enemy.stone_crawler.hp_mult,1,0.05,100,ตัวคูณ HP ของ stone_crawler (1 = ปกติ),stone_crawler HP multiplier
+enemy.stone_crawler.damage_mult,1,0,100,ตัวคูณดาเมจของ stone_crawler (1 = ปกติ),stone_crawler damage multiplier
+enemy.stone_crawler.speed_mult,1,0,10,ตัวคูณความเร็วของ stone_crawler (1 = ปกติ),stone_crawler speed multiplier
+enemy.arcane_wisp.hp_mult,1,0.05,100,ตัวคูณ HP ของ arcane_wisp (1 = ปกติ),arcane_wisp HP multiplier
+enemy.arcane_wisp.damage_mult,1,0,100,ตัวคูณดาเมจของ arcane_wisp (1 = ปกติ),arcane_wisp damage multiplier
+enemy.arcane_wisp.speed_mult,1,0,10,ตัวคูณความเร็วของ arcane_wisp (1 = ปกติ),arcane_wisp speed multiplier
+enemy.arcane_caster.hp_mult,1,0.05,100,ตัวคูณ HP ของ arcane_caster (1 = ปกติ),arcane_caster HP multiplier
+enemy.arcane_caster.damage_mult,1,0,100,ตัวคูณดาเมจของ arcane_caster (1 = ปกติ),arcane_caster damage multiplier
+enemy.arcane_caster.speed_mult,1,0,10,ตัวคูณความเร็วของ arcane_caster (1 = ปกติ),arcane_caster speed multiplier
+enemy.arcane_drone.hp_mult,1,0.05,100,ตัวคูณ HP ของ arcane_drone (1 = ปกติ),arcane_drone HP multiplier
+enemy.arcane_drone.damage_mult,1,0,100,ตัวคูณดาเมจของ arcane_drone (1 = ปกติ),arcane_drone damage multiplier
+enemy.arcane_drone.speed_mult,1,0,10,ตัวคูณความเร็วของ arcane_drone (1 = ปกติ),arcane_drone speed multiplier
+enemy.scrap_walker.hp_mult,1,0.05,100,ตัวคูณ HP ของ scrap_walker (1 = ปกติ),scrap_walker HP multiplier
+enemy.scrap_walker.damage_mult,1,0,100,ตัวคูณดาเมจของ scrap_walker (1 = ปกติ),scrap_walker damage multiplier
+enemy.scrap_walker.speed_mult,1,0,10,ตัวคูณความเร็วของ scrap_walker (1 = ปกติ),scrap_walker speed multiplier
+enemy.flame_turret.hp_mult,1,0.05,100,ตัวคูณ HP ของ flame_turret (1 = ปกติ),flame_turret HP multiplier
+enemy.flame_turret.damage_mult,1,0,100,ตัวคูณดาเมจของ flame_turret (1 = ปกติ),flame_turret damage multiplier
+enemy.flame_turret.speed_mult,1,0,10,ตัวคูณความเร็วของ flame_turret (1 = ปกติ),flame_turret speed multiplier
+enemy.saw_crawler.hp_mult,1,0.05,100,ตัวคูณ HP ของ saw_crawler (1 = ปกติ),saw_crawler HP multiplier
+enemy.saw_crawler.damage_mult,1,0,100,ตัวคูณดาเมจของ saw_crawler (1 = ปกติ),saw_crawler damage multiplier
+enemy.saw_crawler.speed_mult,1,0,10,ตัวคูณความเร็วของ saw_crawler (1 = ปกติ),saw_crawler speed multiplier
+enemy.sporeling.hp_mult,1,0.05,100,ตัวคูณ HP ของ sporeling (1 = ปกติ),sporeling HP multiplier
+enemy.sporeling.damage_mult,1,0,100,ตัวคูณดาเมจของ sporeling (1 = ปกติ),sporeling damage multiplier
+enemy.sporeling.speed_mult,1,0,10,ตัวคูณความเร็วของ sporeling (1 = ปกติ),sporeling speed multiplier
+enemy.fungus_archer.hp_mult,1,0.05,100,ตัวคูณ HP ของ fungus_archer (1 = ปกติ),fungus_archer HP multiplier
+enemy.fungus_archer.damage_mult,1,0,100,ตัวคูณดาเมจของ fungus_archer (1 = ปกติ),fungus_archer damage multiplier
+enemy.fungus_archer.speed_mult,1,0,10,ตัวคูณความเร็วของ fungus_archer (1 = ปกติ),fungus_archer speed multiplier
+enemy.root_walker.hp_mult,1,0.05,100,ตัวคูณ HP ของ root_walker (1 = ปกติ),root_walker HP multiplier
+enemy.root_walker.damage_mult,1,0,100,ตัวคูณดาเมจของ root_walker (1 = ปกติ),root_walker damage multiplier
+enemy.root_walker.speed_mult,1,0,10,ตัวคูณความเร็วของ root_walker (1 = ปกติ),root_walker speed multiplier
+enemy.elite.hp_mult,2.5,0.1,100,ตัวคูณ HP ของศัตรูชั้นยอด,Elite enemy HP multiplier
+enemy.elite.damage_mult,1.5,0,100,ตัวคูณดาเมจของศัตรูชั้นยอด,Elite enemy damage multiplier
+boss.mini.speed,66,0,2000,ความเร็วเดินของมินิบอส (px/วินาที),Mini boss move speed (px/s)
+boss.final.speed,78,0,2000,ความเร็วเดินของบอสใหญ่ (px/วินาที),Final boss move speed (px/s)
+boss.hit_cap_pct,0.4,0.05,1,บอสและสิ่งอันตรายของบอสตีครั้งเดียวไม่เกินสัดส่วนนี้ของ HP สูงสุดฮีโร่ หลังคูณทุกอย่าง (0.4 = 40%),No single boss hit (bosses and their hazards) deals more than this share of the hero's max HP after all multipliers (0.4 = 40%)
+boss.rules.mini_windup,0.65,0.05,5,มินิบอส: เวลาเตือนก่อนโจมตี (วินาที),Mini Boss wind-up (s)
+boss.rules.mini_cooldown,2.2,0.1,30,มินิบอส: พักระหว่างท่า (วินาที),Mini Boss pause between skills (s)
+boss.rules.mini_enrage_at,0.5,0,1,มินิบอสคลั่งเมื่อ HP ต่ำกว่า (0.5 = 50%),Mini Boss enrages below this HP (0.5 = 50%)
+boss.rules.mini_enrage_cooldown_mult,0.75,0.05,2,มินิบอสคลั่ง: เวลาพักคูณเท่านี้ (0.75 = สั้นลง 25%),Mini Boss enraged: pause x this (0.75 = 25% shorter)
+boss.rules.mini_enrage_skill3_weight,2,1,10,มินิบอสคลั่ง: โอกาสเลือกท่าที่ 3 คูณเท่านี้,Mini Boss enraged: skill 3 pick weight x this
+boss.rules.p1_windup,0.55,0.05,5,บอสใหญ่ช่วง 1: เวลาเตือน (วินาที),Final Boss phase 1 wind-up (s)
+boss.rules.p1_cooldown,1.9,0.1,30,บอสใหญ่ช่วง 1: พักระหว่างท่า (วินาที),Final Boss phase 1 pause between skills (s)
+boss.rules.p2_at,0.6,0,1,บอสใหญ่ช่วง 2 เริ่มเมื่อ HP ต่ำกว่า (0.6 = 60%),Final Boss phase 2 starts below this HP (0.6 = 60%)
+boss.rules.p3_at,0.3,0,1,บอสใหญ่ช่วง 3 (ท่าไม้ตาย) เริ่มเมื่อ HP ต่ำกว่า (0.3 = 30%),Final Boss phase 3 (Ultimate) starts below this HP (0.3 = 30%)
+boss.rules.p2_windup,0.45,0.05,5,บอสใหญ่ช่วง 2 และ 3: เวลาเตือน (วินาที),Final Boss phases 2 and 3 wind-up (s)
+boss.rules.p2_cooldown,1.5,0.1,30,บอสใหญ่ช่วง 2 และ 3: พักระหว่างท่า (วินาที),Final Boss phases 2 and 3 pause between skills (s)
+boss.rules.p2_damage_mult,1.15,0.1,10,บอสใหญ่ช่วง 2 และ 3: ดาเมจท่าคูณเท่านี้,Final Boss phases 2 and 3: skill damage x this
+boss.rules.p2_area_mult,1.15,0.1,10,บอสใหญ่ช่วง 2 และ 3: ขนาดพื้นที่ท่าคูณเท่านี้,Final Boss phases 2 and 3: skill area x this
+boss.rules.ult_windup,2,0.05,10,ท่าไม้ตาย: เวลาเตือนต่อระลอก (วินาที),Ultimate wind-up per wave (s)
+boss.rules.ult_repeat,18,1,300,ท่าไม้ตายใช้ซ้ำทุกกี่วินาที,Ultimate repeats every (s)
+boss.rules.hardcore_ult_repeat,14,1,300,ฮาร์ดคอร์: ท่าไม้ตายใช้ซ้ำทุกกี่วินาที,Hardcore: Ultimate repeats every (s)
+boss.rules.hardcore_windup_mult,0.9,0.1,2,ฮาร์ดคอร์: เวลาเตือนคูณเท่านี้ (0.9 = สั้นลง 10%),Hardcore: wind-up x this (0.9 = 10% shorter)
+boss.rules.tier_windup_step,0.08,0,1,โหมดไม่สิ้นสุด: เวลาเตือนสั้นลงต่อเทียร์ (0.08 = 8%),Endless: wind-up shorter per tier (0.08 = 8%)
+boss.rules.tier_area_step,0.05,0,1,โหมดไม่สิ้นสุด: พื้นที่ท่าใหญ่ขึ้นต่อเทียร์ (0.05 = 5%),Endless: skill area larger per tier (0.05 = 5%)
+boss.rules.tier_area_max,0.3,0,5,โหมดไม่สิ้นสุด: พื้นที่เพิ่มได้มากสุด (0.3 = +30%),Endless: most extra area (0.3 = +30%)
+boss.rules.tier_count_step,1,0,10,โหมดไม่สิ้นสุด: กระสุนเพิ่มต่อเทียร์,Endless: extra projectiles per tier
+boss.rules.tier_count_max,3,0,20,โหมดไม่สิ้นสุด: กระสุนเพิ่มได้มากสุด,Endless: most extra projectiles
+boss.rules.range_weight,2,1,10,ท่าที่อยู่ในระยะของฮีโร่: โอกาสเลือกคูณเท่านี้,Skills in range of the hero: pick weight x this
+boss.rules.first_skill_delay,1.2,0,10,ท่าแรกหลังบอสปรากฏ (วินาที),First skill after the boss appears (s)
+boss.rules.stop_distance,74,0,500,บอสหยุดเดินเมื่อใกล้ฮีโร่เท่านี้ (px),Boss stops walking this close to the hero (px)
+boss.rules.phase_shake_px,7,0,50,เปลี่ยนช่วง: จอสั่นแรงแค่ไหน (px),Phase change: screen shake strength (px)
+boss.rules.phase_shake_time,0.35,0,3,เปลี่ยนช่วง: จอสั่นนานกี่วินาที,Phase change: screen shake time (s)
+boss.rules.skill_names,1,0,1,แสดงชื่อท่าเหนือหัวบอสทุกครั้งที่ใช้ (1 = เปิด 0 = ปิด),"Show the skill name above the boss on each cast (1 = on, 0 = off)"
+boss.rules.skill_name_time,1.1,0.2,5,ชื่อท่า: แสดงกี่วินาที,Skill name: seconds on screen
+boss.rules.fight_log,1,0,1,บันทึกการต่อสู้กับบอสลงไฟล์ + ปุ่มคัดลอกในตั้งค่า (1 = เปิดสำหรับรุ่นอัลฟ่า 0 = ปิดสำหรับผู้ทดสอบ),"Boss fight log file + Settings > Copy boss log (1 = on for alpha builds, 0 = off for testers)"
+boss.stone_guardian.hp,1250,1,1000000,ผู้พิทักษ์โบราณ: HP ก่อนคูณโหมด เทียร์ และนาฬิกาหัวใจ,"Ancient Guardian HP before mode, tier and Heart Clock multipliers"
+boss.arcane_bishop.hp,1250,1,1000000,บิชอปอีเธอร์: HP ก่อนคูณโหมด เทียร์ และนาฬิกาหัวใจ,"Aether Bishop HP before mode, tier and Heart Clock multipliers"
+boss.steam_juggernaut.hp,1250,1,1000000,จักรกลไอน้ำยักษ์: HP ก่อนคูณโหมด เทียร์ และนาฬิกาหัวใจ,"Steam Juggernaut HP before mode, tier and Heart Clock multipliers"
+boss.grove_warden.hp,1250,1,1000000,ผู้พิทักษ์พงไพร: HP ก่อนคูณโหมด เทียร์ และนาฬิกาหัวใจ,"Grove Warden HP before mode, tier and Heart Clock multipliers"
+boss.temple_colossus.hp,4530,1,1000000,ยักษ์ศิลาแห่งวิหาร: HP ก่อนคูณโหมด เทียร์ และนาฬิกาหัวใจ,"Temple Colossus HP before mode, tier and Heart Clock multipliers"
+boss.astral_nexus.hp,4530,1,1000000,แกนดารา: HP ก่อนคูณโหมด เทียร์ และนาฬิกาหัวใจ,"Astral Nexus HP before mode, tier and Heart Clock multipliers"
+boss.forge_lord.hp,4530,1,1000000,เจ้าแห่งเตาหลอมลาวา: HP ก่อนคูณโหมด เทียร์ และนาฬิกาหัวใจ,"Molten Forge Lord HP before mode, tier and Heart Clock multipliers"
+boss.elder_treant.hp,4530,1,1000000,พฤกษาบรรพกาล: HP ก่อนคูณโหมด เทียร์ และนาฬิกาหัวใจ,"Elder Treant HP before mode, tier and Heart Clock multipliers"
+boss.stone_guardian.rune_cleave.damage,14,0,10000,ผู้พิทักษ์โบราณ ท่าฟันรูน: ดาเมจต่อครั้ง (HP),Ancient Guardian Rune Cleave: damage per hit (HP)
+boss.stone_guardian.rune_cleave.radius,110,1,2000,ผู้พิทักษ์โบราณ ท่าฟันรูน: รัศมี (px),Ancient Guardian Rune Cleave: radius (px)
+boss.stone_guardian.rune_cleave.arc,110,1,360,ผู้พิทักษ์โบราณ ท่าฟันรูน: มุม (องศา),Ancient Guardian Rune Cleave: angle (degrees)
+boss.stone_guardian.rune_cleave.reach,120,0,5000,ผู้พิทักษ์โบราณ ท่าฟันรูน: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Ancient Guardian Rune Cleave: in range (double pick weight) when the hero is within this (px)
+boss.stone_guardian.shield_charge.damage,16,0,10000,ผู้พิทักษ์โบราณ ท่าพุ่งโล่: ดาเมจต่อครั้ง (HP),Ancient Guardian Shield Charge: damage per hit (HP)
+boss.stone_guardian.shield_charge.length,220,1,3000,ผู้พิทักษ์โบราณ ท่าพุ่งโล่: ความยาว (px),Ancient Guardian Shield Charge: length (px)
+boss.stone_guardian.shield_charge.width,44,1,500,ผู้พิทักษ์โบราณ ท่าพุ่งโล่: ความกว้าง (px),Ancient Guardian Shield Charge: width (px)
+boss.stone_guardian.shield_charge.speed,520,1,5000,ผู้พิทักษ์โบราณ ท่าพุ่งโล่: ความเร็ว (px/วินาที),Ancient Guardian Shield Charge: speed (px/s)
+boss.stone_guardian.shield_charge.stun,0.9,0,10,ผู้พิทักษ์โบราณ ท่าพุ่งโล่: มึนงงหลังชนกำแพง เสา หรือหลุม (วินาที),"Ancient Guardian Shield Charge: stunned after hitting a wall, pillar or pit (s)"
+boss.stone_guardian.shield_charge.reach,240,0,5000,ผู้พิทักษ์โบราณ ท่าพุ่งโล่: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Ancient Guardian Shield Charge: in range (double pick weight) when the hero is within this (px)
+boss.stone_guardian.rune_circles.damage,12,0,10000,ผู้พิทักษ์โบราณ ท่าวงรูน: ดาเมจต่อครั้ง (HP),Ancient Guardian Rune Circles: damage per hit (HP)
+boss.stone_guardian.rune_circles.radius,55,1,2000,ผู้พิทักษ์โบราณ ท่าวงรูน: รัศมี (px),Ancient Guardian Rune Circles: radius (px)
+boss.stone_guardian.rune_circles.count,3,1,100,ผู้พิทักษ์โบราณ ท่าวงรูน: จำนวน (โหมดไม่สิ้นสุดเพิ่มทุกเทียร์),Ancient Guardian Rune Circles: how many (Endless adds more per tier)
+boss.stone_guardian.rune_circles.delay,0.9,0.05,10,ผู้พิทักษ์โบราณ ท่าวงรูน: เวลาเตือนก่อนโดน (วินาที ไม่น้อยกว่าเวลาเตือนของช่วงนั้น),"Ancient Guardian Rune Circles: warning before it lands (s, at least the stage wind-up)"
+boss.stone_guardian.rune_circles.spread,95,0,1000,ผู้พิทักษ์โบราณ ท่าวงรูน: ระยะกระจายรอบเป้า (px หรือองศาถ้าเป็นแนวพัด),"Ancient Guardian Rune Circles: spread around the target (px, or degrees for a fan)"
+boss.stone_guardian.rune_circles.reach,600,0,5000,ผู้พิทักษ์โบราณ ท่าวงรูน: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Ancient Guardian Rune Circles: in range (double pick weight) when the hero is within this (px)
+boss.temple_colossus.hammer_slam.damage,20,0,10000,ยักษ์ศิลาแห่งวิหาร ท่าทุบค้อน: ดาเมจต่อครั้ง (HP),Temple Colossus Hammer Slam: damage per hit (HP)
+boss.temple_colossus.hammer_slam.radius,120,1,2000,ยักษ์ศิลาแห่งวิหาร ท่าทุบค้อน: รัศมี (px),Temple Colossus Hammer Slam: radius (px)
+boss.temple_colossus.hammer_slam.reach,130,0,5000,ยักษ์ศิลาแห่งวิหาร ท่าทุบค้อน: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Temple Colossus Hammer Slam: in range (double pick weight) when the hero is within this (px)
+boss.temple_colossus.falling_pillars.damage,18,0,10000,ยักษ์ศิลาแห่งวิหาร ท่าเสาถล่ม: ดาเมจต่อครั้ง (HP),Temple Colossus Falling Pillars: damage per hit (HP)
+boss.temple_colossus.falling_pillars.radius,50,1,2000,ยักษ์ศิลาแห่งวิหาร ท่าเสาถล่ม: รัศมี (px),Temple Colossus Falling Pillars: radius (px)
+boss.temple_colossus.falling_pillars.count,5,1,100,ยักษ์ศิลาแห่งวิหาร ท่าเสาถล่ม: จำนวน (โหมดไม่สิ้นสุดเพิ่มทุกเทียร์),Temple Colossus Falling Pillars: how many (Endless adds more per tier)
+boss.temple_colossus.falling_pillars.delay,1,0.05,10,ยักษ์ศิลาแห่งวิหาร ท่าเสาถล่ม: เวลาเตือนก่อนโดน (วินาที ไม่น้อยกว่าเวลาเตือนของช่วงนั้น),"Temple Colossus Falling Pillars: warning before it lands (s, at least the stage wind-up)"
+boss.temple_colossus.falling_pillars.spread,140,0,1000,ยักษ์ศิลาแห่งวิหาร ท่าเสาถล่ม: ระยะกระจายรอบเป้า (px หรือองศาถ้าเป็นแนวพัด),"Temple Colossus Falling Pillars: spread around the target (px, or degrees for a fan)"
+boss.temple_colossus.falling_pillars.obstacle_time,4,0.1,60,ยักษ์ศิลาแห่งวิหาร ท่าเสาถล่ม: เสาอยู่เป็นสิ่งกีดขวางนาน (วินาที),Temple Colossus Falling Pillars: pillars stay as obstacles (s)
+boss.temple_colossus.falling_pillars.reach,600,0,5000,ยักษ์ศิลาแห่งวิหาร ท่าเสาถล่ม: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Temple Colossus Falling Pillars: in range (double pick weight) when the hero is within this (px)
+boss.temple_colossus.shockwave_rings.damage,16,0,10000,ยักษ์ศิลาแห่งวิหาร ท่าวงคลื่นกระแทก: ดาเมจต่อครั้ง (HP),Temple Colossus Shockwave Rings: damage per hit (HP)
+boss.temple_colossus.shockwave_rings.rings,3,1,50,ยักษ์ศิลาแห่งวิหาร ท่าวงคลื่นกระแทก: จำนวนวง,Temple Colossus Shockwave Rings: rings
+boss.temple_colossus.shockwave_rings.interval,0.5,0,10,ยักษ์ศิลาแห่งวิหาร ท่าวงคลื่นกระแทก: ระยะเวลาระหว่างแต่ละอัน (วินาที),Temple Colossus Shockwave Rings: time between each one (s)
+boss.temple_colossus.shockwave_rings.speed,260,1,5000,ยักษ์ศิลาแห่งวิหาร ท่าวงคลื่นกระแทก: ความเร็ว (px/วินาที),Temple Colossus Shockwave Rings: speed (px/s)
+boss.temple_colossus.shockwave_rings.band,18,1,500,ยักษ์ศิลาแห่งวิหาร ท่าวงคลื่นกระแทก: ความหนาของคลื่น (px),Temple Colossus Shockwave Rings: wave thickness (px)
+boss.temple_colossus.shockwave_rings.max_radius,380,1,3000,ยักษ์ศิลาแห่งวิหาร ท่าวงคลื่นกระแทก: รัศมีวงใหญ่สุด (px),Temple Colossus Shockwave Rings: largest ring radius (px)
+boss.temple_colossus.shockwave_rings.reach,320,0,5000,ยักษ์ศิลาแห่งวิหาร ท่าวงคลื่นกระแทก: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Temple Colossus Shockwave Rings: in range (double pick weight) when the hero is within this (px)
+boss.temple_colossus.earthsplitter.damage,18,0,10000,ยักษ์ศิลาแห่งวิหาร ท่าแยกพสุธา: ดาเมจต่อครั้ง (HP),Temple Colossus Earthsplitter: damage per hit (HP)
+boss.temple_colossus.earthsplitter.length,540,1,3000,ยักษ์ศิลาแห่งวิหาร ท่าแยกพสุธา: ความยาว (px),Temple Colossus Earthsplitter: length (px)
+boss.temple_colossus.earthsplitter.width,40,1,500,ยักษ์ศิลาแห่งวิหาร ท่าแยกพสุธา: ความกว้าง (px),Temple Colossus Earthsplitter: width (px)
+boss.temple_colossus.earthsplitter.speed,560,1,5000,ยักษ์ศิลาแห่งวิหาร ท่าแยกพสุธา: ความเร็ว (px/วินาที),Temple Colossus Earthsplitter: speed (px/s)
+boss.temple_colossus.earthsplitter.reach,520,0,5000,ยักษ์ศิลาแห่งวิหาร ท่าแยกพสุธา: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Temple Colossus Earthsplitter: in range (double pick weight) when the hero is within this (px)
+boss.temple_colossus.cathedral_collapse.damage,40,0,10000,ยักษ์ศิลาแห่งวิหาร ท่าวิหารถล่ม: ดาเมจต่อครั้ง (HP),Temple Colossus Cathedral Collapse: damage per hit (HP)
+boss.temple_colossus.cathedral_collapse.waves,3,1,20,ยักษ์ศิลาแห่งวิหาร ท่าวิหารถล่ม: จำนวนระลอก,Temple Colossus Cathedral Collapse: waves
+boss.temple_colossus.cathedral_collapse.safe_tiles,2,1,8,ยักษ์ศิลาแห่งวิหาร ท่าวิหารถล่ม: ช่องปลอดภัยสีทองต่อระลอก,Temple Colossus Cathedral Collapse: gold safe tiles per wave
+boss.temple_colossus.cathedral_collapse.wave_gap,0.35,0,10,ยักษ์ศิลาแห่งวิหาร ท่าวิหารถล่ม: พักระหว่างระลอก (วินาที),Temple Colossus Cathedral Collapse: pause between waves (s)
+boss.arcane_bishop.arcane_bolts.damage,10,0,10000,บิชอปอีเธอร์ ท่าลูกแสงอาคม: ดาเมจต่อครั้ง (HP),Aether Bishop Arcane Bolts: damage per hit (HP)
+boss.arcane_bishop.arcane_bolts.count,3,1,100,บิชอปอีเธอร์ ท่าลูกแสงอาคม: จำนวน (โหมดไม่สิ้นสุดเพิ่มทุกเทียร์),Aether Bishop Arcane Bolts: how many (Endless adds more per tier)
+boss.arcane_bishop.arcane_bolts.spread,30,0,1000,บิชอปอีเธอร์ ท่าลูกแสงอาคม: ระยะกระจายรอบเป้า (px หรือองศาถ้าเป็นแนวพัด),"Aether Bishop Arcane Bolts: spread around the target (px, or degrees for a fan)"
+boss.arcane_bishop.arcane_bolts.speed,150,1,5000,บิชอปอีเธอร์ ท่าลูกแสงอาคม: ความเร็ว (px/วินาที),Aether Bishop Arcane Bolts: speed (px/s)
+boss.arcane_bishop.arcane_bolts.steer,70,0,720,บิชอปอีเธอร์ ท่าลูกแสงอาคม: เลี้ยวเข้าหาฮีโร่ (องศา/วินาที),Aether Bishop Arcane Bolts: turns toward the hero (degrees/s)
+boss.arcane_bishop.arcane_bolts.life,3.5,0.1,30,บิชอปอีเธอร์ ท่าลูกแสงอาคม: ลูกแสงหายไปหลังกี่วินาที,Aether Bishop Arcane Bolts: orbs fade after (s)
+boss.arcane_bishop.arcane_bolts.reach,420,0,5000,บิชอปอีเธอร์ ท่าลูกแสงอาคม: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Aether Bishop Arcane Bolts: in range (double pick weight) when the hero is within this (px)
+boss.arcane_bishop.blink_nova.damage,12,0,10000,บิชอปอีเธอร์ ท่าวาร์ประเบิดแสง: ดาเมจต่อครั้ง (HP),Aether Bishop Blink Nova: damage per hit (HP)
+boss.arcane_bishop.blink_nova.radius,80,1,2000,บิชอปอีเธอร์ ท่าวาร์ประเบิดแสง: รัศมี (px),Aether Bishop Blink Nova: radius (px)
+boss.arcane_bishop.blink_nova.behind,70,0,1000,บิชอปอีเธอร์ ท่าวาร์ประเบิดแสง: ไปโผล่ข้างหลังฮีโร่ห่างกี่ px,Aether Bishop Blink Nova: how far behind the hero it lands (px)
+boss.arcane_bishop.blink_nova.reach,600,0,5000,บิชอปอีเธอร์ ท่าวาร์ประเบิดแสง: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Aether Bishop Blink Nova: in range (double pick weight) when the hero is within this (px)
+boss.arcane_bishop.prayer_beams.damage,14,0,10000,บิชอปอีเธอร์ ท่าลำแสงสวดมนต์: ดาเมจต่อครั้ง (HP),Aether Bishop Prayer Beams: damage per hit (HP)
+boss.arcane_bishop.prayer_beams.beams,4,1,16,บิชอปอีเธอร์ ท่าลำแสงสวดมนต์: จำนวนลำแสง,Aether Bishop Prayer Beams: beams
+boss.arcane_bishop.prayer_beams.length,260,1,3000,บิชอปอีเธอร์ ท่าลำแสงสวดมนต์: ความยาว (px),Aether Bishop Prayer Beams: length (px)
+boss.arcane_bishop.prayer_beams.width,20,1,500,บิชอปอีเธอร์ ท่าลำแสงสวดมนต์: ความกว้าง (px),Aether Bishop Prayer Beams: width (px)
+boss.arcane_bishop.prayer_beams.duration,3,0.1,60,บิชอปอีเธอร์ ท่าลำแสงสวดมนต์: อยู่นาน (วินาที),Aether Bishop Prayer Beams: lasts (s)
+boss.arcane_bishop.prayer_beams.turn,40,-720,720,บิชอปอีเธอร์ ท่าลำแสงสวดมนต์: ความเร็วหมุน (องศา/วินาที),Aether Bishop Prayer Beams: turn speed (degrees/s)
+boss.arcane_bishop.prayer_beams.tick,0.5,0.05,10,บิชอปอีเธอร์ ท่าลำแสงสวดมนต์: โดนได้ไม่เกิน 1 ครั้งต่อกี่วินาที,Aether Bishop Prayer Beams: damage at most once per (s)
+boss.arcane_bishop.prayer_beams.reach,260,0,5000,บิชอปอีเธอร์ ท่าลำแสงสวดมนต์: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Aether Bishop Prayer Beams: in range (double pick weight) when the hero is within this (px)
+boss.astral_nexus.star_spiral.damage,10,0,10000,แกนดารา ท่าเกลียวดารา: ดาเมจต่อครั้ง (HP),Astral Nexus Star Spiral: damage per hit (HP)
+boss.astral_nexus.star_spiral.count,24,1,100,แกนดารา ท่าเกลียวดารา: จำนวน (โหมดไม่สิ้นสุดเพิ่มทุกเทียร์),Astral Nexus Star Spiral: how many (Endless adds more per tier)
+boss.astral_nexus.star_spiral.arms,2,1,8,แกนดารา ท่าเกลียวดารา: จำนวนแขนเกลียว,Astral Nexus Star Spiral: spiral arms
+boss.astral_nexus.star_spiral.speed,170,1,5000,แกนดารา ท่าเกลียวดารา: ความเร็ว (px/วินาที),Astral Nexus Star Spiral: speed (px/s)
+boss.astral_nexus.star_spiral.emit_time,1.2,0.05,10,แกนดารา ท่าเกลียวดารา: เวลาที่ใช้ยิงลูกแสงทั้งหมด (วินาที),Astral Nexus Star Spiral: time to fire all orbs (s)
+boss.astral_nexus.star_spiral.reach,600,0,5000,แกนดารา ท่าเกลียวดารา: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Astral Nexus Star Spiral: in range (double pick weight) when the hero is within this (px)
+boss.astral_nexus.gravity_well.damage,22,0,10000,แกนดารา ท่าหลุมแรงโน้มถ่วง: ดาเมจต่อครั้ง (HP),Astral Nexus Gravity Well: damage per hit (HP)
+boss.astral_nexus.gravity_well.radius,140,1,2000,แกนดารา ท่าหลุมแรงโน้มถ่วง: รัศมี (px),Astral Nexus Gravity Well: radius (px)
+boss.astral_nexus.gravity_well.core,60,1,2000,แกนดารา ท่าหลุมแรงโน้มถ่วง: รัศมีจุดกลางที่ระเบิด (px),Astral Nexus Gravity Well: exploding centre radius (px)
+boss.astral_nexus.gravity_well.pull_time,2.5,0.05,10,แกนดารา ท่าหลุมแรงโน้มถ่วง: ดึงนาน (วินาที),Astral Nexus Gravity Well: pull lasts (s)
+boss.astral_nexus.gravity_well.pull_speed,70,0,2000,แกนดารา ท่าหลุมแรงโน้มถ่วง: แรงดึง (px/วินาที),Astral Nexus Gravity Well: pull strength (px/s)
+boss.astral_nexus.gravity_well.reach,600,0,5000,แกนดารา ท่าหลุมแรงโน้มถ่วง: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Astral Nexus Gravity Well: in range (double pick weight) when the hero is within this (px)
+boss.astral_nexus.meteor_fall.damage,22,0,10000,แกนดารา ท่าอุกกาบาตตก: ดาเมจต่อครั้ง (HP),Astral Nexus Meteor Fall: damage per hit (HP)
+boss.astral_nexus.meteor_fall.radius,90,1,2000,แกนดารา ท่าอุกกาบาตตก: รัศมี (px),Astral Nexus Meteor Fall: radius (px)
+boss.astral_nexus.meteor_fall.count,3,1,100,แกนดารา ท่าอุกกาบาตตก: จำนวน (โหมดไม่สิ้นสุดเพิ่มทุกเทียร์),Astral Nexus Meteor Fall: how many (Endless adds more per tier)
+boss.astral_nexus.meteor_fall.interval,0.6,0,10,แกนดารา ท่าอุกกาบาตตก: ระยะเวลาระหว่างแต่ละอัน (วินาที),Astral Nexus Meteor Fall: time between each one (s)
+boss.astral_nexus.meteor_fall.reach,600,0,5000,แกนดารา ท่าอุกกาบาตตก: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Astral Nexus Meteor Fall: in range (double pick weight) when the hero is within this (px)
+boss.astral_nexus.mirror_images.damage,10,0,10000,แกนดารา ท่าร่างเงาสะท้อน: ดาเมจต่อครั้ง (HP),Astral Nexus Mirror Images: damage per hit (HP)
+boss.astral_nexus.mirror_images.clones,2,1,8,แกนดารา ท่าร่างเงาสะท้อน: จำนวนร่างแยก,Astral Nexus Mirror Images: clones
+boss.astral_nexus.mirror_images.count,1,1,100,แกนดารา ท่าร่างเงาสะท้อน: จำนวน (โหมดไม่สิ้นสุดเพิ่มทุกเทียร์),Astral Nexus Mirror Images: how many (Endless adds more per tier)
+boss.astral_nexus.mirror_images.volley_interval,1.4,0.1,10,แกนดารา ท่าร่างเงาสะท้อน: ระยะเวลาระหว่างการยิงแต่ละชุด (วินาที),Astral Nexus Mirror Images: time between volleys (s)
+boss.astral_nexus.mirror_images.duration,7,0.1,60,แกนดารา ท่าร่างเงาสะท้อน: อยู่นาน (วินาที),Astral Nexus Mirror Images: lasts (s)
+boss.astral_nexus.mirror_images.speed,210,1,5000,แกนดารา ท่าร่างเงาสะท้อน: ความเร็ว (px/วินาที),Astral Nexus Mirror Images: speed (px/s)
+boss.astral_nexus.mirror_images.distance,190,0,1000,แกนดารา ท่าร่างเงาสะท้อน: ระยะห่างจากฮีโร่ (px),Astral Nexus Mirror Images: distance from the hero (px)
+boss.astral_nexus.mirror_images.reach,600,0,5000,แกนดารา ท่าร่างเงาสะท้อน: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Astral Nexus Mirror Images: in range (double pick weight) when the hero is within this (px)
+boss.astral_nexus.collapsing_starfield.damage,38,0,10000,แกนดารา ท่าทุ่งดาวล่มสลาย: ดาเมจต่อครั้ง (HP),Astral Nexus Collapsing Starfield: damage per hit (HP)
+boss.astral_nexus.collapsing_starfield.sweeps,3,1,20,แกนดารา ท่าทุ่งดาวล่มสลาย: จำนวนรอบกวาด,Astral Nexus Collapsing Starfield: sweeps
+boss.astral_nexus.collapsing_starfield.lanes,6,2,20,แกนดารา ท่าทุ่งดาวล่มสลาย: จำนวนแถวที่แบ่งห้อง,Astral Nexus Collapsing Starfield: lanes across the room
+boss.astral_nexus.collapsing_starfield.gaps,2,1,10,แกนดารา ท่าทุ่งดาวล่มสลาย: จำนวนช่องปลอดภัย,Astral Nexus Collapsing Starfield: safe gaps
+boss.astral_nexus.collapsing_starfield.dim,0.45,0,1,แกนดารา ท่าทุ่งดาวล่มสลาย: ห้องมืดลงแค่ไหน (0 ถึง 1),Astral Nexus Collapsing Starfield: room darkness (0..1)
+boss.astral_nexus.collapsing_starfield.wave_gap,0.35,0,10,แกนดารา ท่าทุ่งดาวล่มสลาย: พักระหว่างระลอก (วินาที),Astral Nexus Collapsing Starfield: pause between waves (s)
+boss.steam_juggernaut.piston_punch.damage,16,0,10000,จักรกลไอน้ำยักษ์ ท่าหมัดลูกสูบ: ดาเมจต่อครั้ง (HP),Steam Juggernaut Piston Punch: damage per hit (HP)
+boss.steam_juggernaut.piston_punch.length,140,1,3000,จักรกลไอน้ำยักษ์ ท่าหมัดลูกสูบ: ความยาว (px),Steam Juggernaut Piston Punch: length (px)
+boss.steam_juggernaut.piston_punch.width,50,1,500,จักรกลไอน้ำยักษ์ ท่าหมัดลูกสูบ: ความกว้าง (px),Steam Juggernaut Piston Punch: width (px)
+boss.steam_juggernaut.piston_punch.reach,150,0,5000,จักรกลไอน้ำยักษ์ ท่าหมัดลูกสูบ: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Steam Juggernaut Piston Punch: in range (double pick weight) when the hero is within this (px)
+boss.steam_juggernaut.steam_vents.damage,12,0,10000,จักรกลไอน้ำยักษ์ ท่าช่องไอน้ำ: ดาเมจต่อครั้ง (HP),Steam Juggernaut Steam Vents: damage per hit (HP)
+boss.steam_juggernaut.steam_vents.count,4,1,100,จักรกลไอน้ำยักษ์ ท่าช่องไอน้ำ: จำนวน (โหมดไม่สิ้นสุดเพิ่มทุกเทียร์),Steam Juggernaut Steam Vents: how many (Endless adds more per tier)
+boss.steam_juggernaut.steam_vents.radius,45,1,2000,จักรกลไอน้ำยักษ์ ท่าช่องไอน้ำ: รัศมี (px),Steam Juggernaut Steam Vents: radius (px)
+boss.steam_juggernaut.steam_vents.interval,0.3,0,10,จักรกลไอน้ำยักษ์ ท่าช่องไอน้ำ: ระยะเวลาระหว่างแต่ละอัน (วินาที),Steam Juggernaut Steam Vents: time between each one (s)
+boss.steam_juggernaut.steam_vents.spread,110,0,1000,จักรกลไอน้ำยักษ์ ท่าช่องไอน้ำ: ระยะกระจายรอบเป้า (px หรือองศาถ้าเป็นแนวพัด),"Steam Juggernaut Steam Vents: spread around the target (px, or degrees for a fan)"
+boss.steam_juggernaut.steam_vents.cloud_time,2,0.1,60,จักรกลไอน้ำยักษ์ ท่าช่องไอน้ำ: ไอน้ำอยู่นาน (วินาที),Steam Juggernaut Steam Vents: steam cloud lasts (s)
+boss.steam_juggernaut.steam_vents.slow,0.3,0,0.95,จักรกลไอน้ำยักษ์ ท่าช่องไอน้ำ: ทำให้ฮีโร่ช้าลง (0.3 = ช้าลง 30%),Steam Juggernaut Steam Vents: slows the hero (0.3 = 30% slower)
+boss.steam_juggernaut.steam_vents.reach,600,0,5000,จักรกลไอน้ำยักษ์ ท่าช่องไอน้ำ: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Steam Juggernaut Steam Vents: in range (double pick weight) when the hero is within this (px)
+boss.steam_juggernaut.overheat_rush.damage,15,0,10000,จักรกลไอน้ำยักษ์ ท่าพุ่งร้อนเกิน: ดาเมจต่อครั้ง (HP),Steam Juggernaut Overheat Rush: damage per hit (HP)
+boss.steam_juggernaut.overheat_rush.charges,3,1,10,จักรกลไอน้ำยักษ์ ท่าพุ่งร้อนเกิน: พุ่งติดกันกี่ครั้ง,Steam Juggernaut Overheat Rush: charges in a row
+boss.steam_juggernaut.overheat_rush.length,200,1,3000,จักรกลไอน้ำยักษ์ ท่าพุ่งร้อนเกิน: ความยาว (px),Steam Juggernaut Overheat Rush: length (px)
+boss.steam_juggernaut.overheat_rush.width,44,1,500,จักรกลไอน้ำยักษ์ ท่าพุ่งร้อนเกิน: ความกว้าง (px),Steam Juggernaut Overheat Rush: width (px)
+boss.steam_juggernaut.overheat_rush.speed,560,1,5000,จักรกลไอน้ำยักษ์ ท่าพุ่งร้อนเกิน: ความเร็ว (px/วินาที),Steam Juggernaut Overheat Rush: speed (px/s)
+boss.steam_juggernaut.overheat_rush.overheat,1.5,0,10,จักรกลไอน้ำยักษ์ ท่าพุ่งร้อนเกิน: ร้อนเกินหลังพุ่งครั้งสุดท้าย (วินาที),Steam Juggernaut Overheat Rush: overheats after the last charge (s)
+boss.steam_juggernaut.overheat_rush.reach,320,0,5000,จักรกลไอน้ำยักษ์ ท่าพุ่งร้อนเกิน: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Steam Juggernaut Overheat Rush: in range (double pick weight) when the hero is within this (px)
+boss.forge_lord.molten_swipe.damage,20,0,10000,เจ้าแห่งเตาหลอมลาวา ท่ากวาดลาวา: ดาเมจต่อครั้ง (HP),Molten Forge Lord Molten Swipe: damage per hit (HP)
+boss.forge_lord.molten_swipe.radius,130,1,2000,เจ้าแห่งเตาหลอมลาวา ท่ากวาดลาวา: รัศมี (px),Molten Forge Lord Molten Swipe: radius (px)
+boss.forge_lord.molten_swipe.arc,140,1,360,เจ้าแห่งเตาหลอมลาวา ท่ากวาดลาวา: มุม (องศา),Molten Forge Lord Molten Swipe: angle (degrees)
+boss.forge_lord.molten_swipe.lava_time,3,0.1,60,เจ้าแห่งเตาหลอมลาวา ท่ากวาดลาวา: แนวลาวาอยู่นาน (วินาที),Molten Forge Lord Molten Swipe: lava strip lasts (s)
+boss.forge_lord.molten_swipe.lava_dps,6,0,10000,เจ้าแห่งเตาหลอมลาวา ท่ากวาดลาวา: ดาเมจแนวลาวาต่อวินาที (HP/วินาที),Molten Forge Lord Molten Swipe: lava strip damage per second (HP/s)
+boss.forge_lord.molten_swipe.lava_width,40,1,500,เจ้าแห่งเตาหลอมลาวา ท่ากวาดลาวา: ความกว้างแนวลาวา (px),Molten Forge Lord Molten Swipe: lava strip width (px)
+boss.forge_lord.molten_swipe.reach,140,0,5000,เจ้าแห่งเตาหลอมลาวา ท่ากวาดลาวา: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Molten Forge Lord Molten Swipe: in range (double pick weight) when the hero is within this (px)
+boss.forge_lord.slag_mortar.damage,18,0,10000,เจ้าแห่งเตาหลอมลาวา ท่าปืนครกตะกรัน: ดาเมจต่อครั้ง (HP),Molten Forge Lord Slag Mortar: damage per hit (HP)
+boss.forge_lord.slag_mortar.count,4,1,100,เจ้าแห่งเตาหลอมลาวา ท่าปืนครกตะกรัน: จำนวน (โหมดไม่สิ้นสุดเพิ่มทุกเทียร์),Molten Forge Lord Slag Mortar: how many (Endless adds more per tier)
+boss.forge_lord.slag_mortar.radius,55,1,2000,เจ้าแห่งเตาหลอมลาวา ท่าปืนครกตะกรัน: รัศมี (px),Molten Forge Lord Slag Mortar: radius (px)
+boss.forge_lord.slag_mortar.interval,0.25,0,10,เจ้าแห่งเตาหลอมลาวา ท่าปืนครกตะกรัน: ระยะเวลาระหว่างแต่ละอัน (วินาที),Molten Forge Lord Slag Mortar: time between each one (s)
+boss.forge_lord.slag_mortar.pool_time,4,0.1,60,เจ้าแห่งเตาหลอมลาวา ท่าปืนครกตะกรัน: บ่อลาวาอยู่นาน (วินาที),Molten Forge Lord Slag Mortar: lava pool lasts (s)
+boss.forge_lord.slag_mortar.pool_dps,6,0,10000,เจ้าแห่งเตาหลอมลาวา ท่าปืนครกตะกรัน: ดาเมจบ่อลาวาต่อวินาที (HP/วินาที),Molten Forge Lord Slag Mortar: lava pool damage per second (HP/s)
+boss.forge_lord.slag_mortar.reach,600,0,5000,เจ้าแห่งเตาหลอมลาวา ท่าปืนครกตะกรัน: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Molten Forge Lord Slag Mortar: in range (double pick weight) when the hero is within this (px)
+boss.forge_lord.chain_hook.damage,14,0,10000,เจ้าแห่งเตาหลอมลาวา ท่าตะขอโซ่: ดาเมจต่อครั้ง (HP),Molten Forge Lord Chain Hook: damage per hit (HP)
+boss.forge_lord.chain_hook.slam_damage,18,0,10000,เจ้าแห่งเตาหลอมลาวา ท่าตะขอโซ่: ดาเมจทุบหลังดึง (HP),Molten Forge Lord Chain Hook: slam damage after the pull (HP)
+boss.forge_lord.chain_hook.length,300,1,3000,เจ้าแห่งเตาหลอมลาวา ท่าตะขอโซ่: ความยาว (px),Molten Forge Lord Chain Hook: length (px)
+boss.forge_lord.chain_hook.width,26,1,500,เจ้าแห่งเตาหลอมลาวา ท่าตะขอโซ่: ความกว้าง (px),Molten Forge Lord Chain Hook: width (px)
+boss.forge_lord.chain_hook.slam_radius,90,1,2000,เจ้าแห่งเตาหลอมลาวา ท่าตะขอโซ่: รัศมีทุบ (px),Molten Forge Lord Chain Hook: slam radius (px)
+boss.forge_lord.chain_hook.pull_time,0.25,0.05,10,เจ้าแห่งเตาหลอมลาวา ท่าตะขอโซ่: ดึงนาน (วินาที),Molten Forge Lord Chain Hook: pull lasts (s)
+boss.forge_lord.chain_hook.reach,300,0,5000,เจ้าแห่งเตาหลอมลาวา ท่าตะขอโซ่: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Molten Forge Lord Chain Hook: in range (double pick weight) when the hero is within this (px)
+boss.forge_lord.furnace_pulse.damage,20,0,10000,เจ้าแห่งเตาหลอมลาวา ท่าจังหวะเตาหลอม: ดาเมจต่อครั้ง (HP),Molten Forge Lord Furnace Pulse: damage per hit (HP)
+boss.forge_lord.furnace_pulse.inner,100,1,2000,เจ้าแห่งเตาหลอมลาวา ท่าจังหวะเตาหลอม: รัศมีวงใน (px),Molten Forge Lord Furnace Pulse: inner circle radius (px)
+boss.forge_lord.furnace_pulse.outer,200,1,2000,เจ้าแห่งเตาหลอมลาวา ท่าจังหวะเตาหลอม: รัศมีวงนอก (px),Molten Forge Lord Furnace Pulse: outer ring radius (px)
+boss.forge_lord.furnace_pulse.pulses,3,1,10,เจ้าแห่งเตาหลอมลาวา ท่าจังหวะเตาหลอม: จำนวนจังหวะ,Molten Forge Lord Furnace Pulse: pulses
+boss.forge_lord.furnace_pulse.reach,220,0,5000,เจ้าแห่งเตาหลอมลาวา ท่าจังหวะเตาหลอม: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Molten Forge Lord Furnace Pulse: in range (double pick weight) when the hero is within this (px)
+boss.forge_lord.forge_eruption.damage,42,0,10000,เจ้าแห่งเตาหลอมลาวา ท่าเตาหลอมปะทุ: ดาเมจต่อครั้ง (HP),Molten Forge Lord Forge Eruption: damage per hit (HP)
+boss.forge_lord.forge_eruption.slide_time,0.5,0.05,10,เจ้าแห่งเตาหลอมลาวา ท่าเตาหลอมปะทุ: เวลาเลื่อนไปกลางห้อง (วินาที),Molten Forge Lord Forge Eruption: slide to the centre (s)
+boss.forge_lord.forge_eruption.duration,6,0.1,60,เจ้าแห่งเตาหลอมลาวา ท่าเตาหลอมปะทุ: อยู่นาน (วินาที),Molten Forge Lord Forge Eruption: lasts (s)
+boss.forge_lord.forge_eruption.safe_radius,140,1,2000,เจ้าแห่งเตาหลอมลาวา ท่าเตาหลอมปะทุ: รัศมีวงปลอดภัยสุดท้าย (px),Molten Forge Lord Forge Eruption: final safe circle radius (px)
+boss.forge_lord.forge_eruption.lava_damage,10,0,10000,เจ้าแห่งเตาหลอมลาวา ท่าเตาหลอมปะทุ: ดาเมจลาวานอกวงปลอดภัยต่อครั้ง (HP),Molten Forge Lord Forge Eruption: lava damage per tick outside the safe circle (HP)
+boss.forge_lord.forge_eruption.lava_tick,0.5,0.05,10,เจ้าแห่งเตาหลอมลาวา ท่าเตาหลอมปะทุ: ลาวาทำดาเมจทุกกี่วินาที,Molten Forge Lord Forge Eruption: lava damage every (s)
+boss.forge_lord.forge_eruption.waves,3,1,20,เจ้าแห่งเตาหลอมลาวา ท่าเตาหลอมปะทุ: จำนวนระลอก,Molten Forge Lord Forge Eruption: waves
+boss.forge_lord.forge_eruption.gaps,2,1,10,เจ้าแห่งเตาหลอมลาวา ท่าเตาหลอมปะทุ: จำนวนช่องปลอดภัย,Molten Forge Lord Forge Eruption: safe gaps
+boss.forge_lord.forge_eruption.gap_arc,50,1,180,เจ้าแห่งเตาหลอมลาวา ท่าเตาหลอมปะทุ: มุมช่องปลอดภัย (องศา),Molten Forge Lord Forge Eruption: safe gap angle (degrees)
+boss.forge_lord.forge_eruption.wave_speed,200,1,5000,เจ้าแห่งเตาหลอมลาวา ท่าเตาหลอมปะทุ: ความเร็วคลื่นไฟ (px/วินาที),Molten Forge Lord Forge Eruption: fire wave speed (px/s)
+boss.forge_lord.forge_eruption.band,26,1,500,เจ้าแห่งเตาหลอมลาวา ท่าเตาหลอมปะทุ: ความหนาของคลื่น (px),Molten Forge Lord Forge Eruption: wave thickness (px)
+boss.grove_warden.thorn_lance.damage,15,0,10000,ผู้พิทักษ์พงไพร ท่าหอกหนาม: ดาเมจต่อครั้ง (HP),Grove Warden Thorn Lance: damage per hit (HP)
+boss.grove_warden.thorn_lance.length,160,1,3000,ผู้พิทักษ์พงไพร ท่าหอกหนาม: ความยาว (px),Grove Warden Thorn Lance: length (px)
+boss.grove_warden.thorn_lance.width,36,1,500,ผู้พิทักษ์พงไพร ท่าหอกหนาม: ความกว้าง (px),Grove Warden Thorn Lance: width (px)
+boss.grove_warden.thorn_lance.reach,170,0,5000,ผู้พิทักษ์พงไพร ท่าหอกหนาม: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Grove Warden Thorn Lance: in range (double pick weight) when the hero is within this (px)
+boss.grove_warden.root_snare.damage,10,0,10000,ผู้พิทักษ์พงไพร ท่าบ่วงราก: ดาเมจต่อครั้ง (HP),Grove Warden Root Snare: damage per hit (HP)
+boss.grove_warden.root_snare.radius,50,1,2000,ผู้พิทักษ์พงไพร ท่าบ่วงราก: รัศมี (px),Grove Warden Root Snare: radius (px)
+boss.grove_warden.root_snare.delay,0.8,0.05,10,ผู้พิทักษ์พงไพร ท่าบ่วงราก: เวลาเตือนก่อนโดน (วินาที ไม่น้อยกว่าเวลาเตือนของช่วงนั้น),"Grove Warden Root Snare: warning before it lands (s, at least the stage wind-up)"
+boss.grove_warden.root_snare.root,1,0,10,ผู้พิทักษ์พงไพร ท่าบ่วงราก: ตรึงฮีโร่ (วินาที แดชและวาร์ปยังใช้ได้),Grove Warden Root Snare: roots the hero (s; Dash and Blink still work)
+boss.grove_warden.root_snare.reach,600,0,5000,ผู้พิทักษ์พงไพร ท่าบ่วงราก: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Grove Warden Root Snare: in range (double pick weight) when the hero is within this (px)
+boss.grove_warden.spore_grove.dps,5,0,10000,ผู้พิทักษ์พงไพร ท่าดงสปอร์: ดาเมจต่อวินาทีเมื่ออยู่ข้างใน (HP/วินาที),Grove Warden Spore Grove: damage per second inside (HP/s)
+boss.grove_warden.spore_grove.clouds,3,1,20,ผู้พิทักษ์พงไพร ท่าดงสปอร์: จำนวนกลุ่มควัน,Grove Warden Spore Grove: clouds
+boss.grove_warden.spore_grove.radius,60,1,2000,ผู้พิทักษ์พงไพร ท่าดงสปอร์: รัศมี (px),Grove Warden Spore Grove: radius (px)
+boss.grove_warden.spore_grove.duration,4,0.1,60,ผู้พิทักษ์พงไพร ท่าดงสปอร์: อยู่นาน (วินาที),Grove Warden Spore Grove: lasts (s)
+boss.grove_warden.spore_grove.slow,0.4,0,0.95,ผู้พิทักษ์พงไพร ท่าดงสปอร์: ทำให้ฮีโร่ช้าลง (0.3 = ช้าลง 30%),Grove Warden Spore Grove: slows the hero (0.3 = 30% slower)
+boss.grove_warden.spore_grove.heal_pct,0.02,0,1,ผู้พิทักษ์พงไพร ท่าดงสปอร์: บอสฟื้น HP เท่านี้ของ HP สูงสุด (0.02 = 2%),Grove Warden Spore Grove: boss heals this share of max HP (0.02 = 2%)
+boss.grove_warden.spore_grove.spread,120,0,1000,ผู้พิทักษ์พงไพร ท่าดงสปอร์: ระยะกระจายรอบเป้า (px หรือองศาถ้าเป็นแนวพัด),"Grove Warden Spore Grove: spread around the target (px, or degrees for a fan)"
+boss.grove_warden.spore_grove.reach,600,0,5000,ผู้พิทักษ์พงไพร ท่าดงสปอร์: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Grove Warden Spore Grove: in range (double pick weight) when the hero is within this (px)
+boss.elder_treant.root_wave.damage,18,0,10000,พฤกษาบรรพกาล ท่าคลื่นราก: ดาเมจต่อครั้ง (HP),Elder Treant Root Wave: damage per hit (HP)
+boss.elder_treant.root_wave.length,720,1,3000,พฤกษาบรรพกาล ท่าคลื่นราก: ความยาว (px),Elder Treant Root Wave: length (px)
+boss.elder_treant.root_wave.width,44,1,500,พฤกษาบรรพกาล ท่าคลื่นราก: ความกว้าง (px),Elder Treant Root Wave: width (px)
+boss.elder_treant.root_wave.speed,480,1,5000,พฤกษาบรรพกาล ท่าคลื่นราก: ความเร็ว (px/วินาที),Elder Treant Root Wave: speed (px/s)
+boss.elder_treant.root_wave.reach,720,0,5000,พฤกษาบรรพกาล ท่าคลื่นราก: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Elder Treant Root Wave: in range (double pick weight) when the hero is within this (px)
+boss.elder_treant.seed_volley.damage,8,0,10000,พฤกษาบรรพกาล ท่าห่าเมล็ด: ดาเมจต่อครั้ง (HP),Elder Treant Seed Volley: damage per hit (HP)
+boss.elder_treant.seed_volley.count,8,1,100,พฤกษาบรรพกาล ท่าห่าเมล็ด: จำนวน (โหมดไม่สิ้นสุดเพิ่มทุกเทียร์),Elder Treant Seed Volley: how many (Endless adds more per tier)
+boss.elder_treant.seed_volley.radius,28,1,2000,พฤกษาบรรพกาล ท่าห่าเมล็ด: รัศมี (px),Elder Treant Seed Volley: radius (px)
+boss.elder_treant.seed_volley.grow_time,2,0.1,60,พฤกษาบรรพกาล ท่าห่าเมล็ด: เมล็ดโตเป็นพุ่มหนามหลังกี่วินาที,Elder Treant Seed Volley: seeds grow into bushes after (s)
+boss.elder_treant.seed_volley.bush_time,8,0.1,60,พฤกษาบรรพกาล ท่าห่าเมล็ด: พุ่มหนามอยู่นาน (วินาที),Elder Treant Seed Volley: thorn bushes last (s)
+boss.elder_treant.seed_volley.bush_damage,8,0,10000,พฤกษาบรรพกาล ท่าห่าเมล็ด: ดาเมจเมื่อชนพุ่มหนาม (HP),Elder Treant Seed Volley: thorn bush contact damage (HP)
+boss.elder_treant.seed_volley.reach,600,0,5000,พฤกษาบรรพกาล ท่าห่าเมล็ด: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Elder Treant Seed Volley: in range (double pick weight) when the hero is within this (px)
+boss.elder_treant.call_saplings.summons,3,0,20,พฤกษาบรรพกาล ท่าเรียกต้นอ่อน: สปอร์ลิงต่อครั้ง,Elder Treant Call the Saplings: Sporelings per cast
+boss.elder_treant.call_saplings.max_alive,6,0,40,พฤกษาบรรพกาล ท่าเรียกต้นอ่อน: สปอร์ลิงที่เรียกอยู่พร้อมกันได้มากสุด,Elder Treant Call the Saplings: most summoned Sporelings alive
+boss.elder_treant.call_saplings.reach,600,0,5000,พฤกษาบรรพกาล ท่าเรียกต้นอ่อน: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Elder Treant Call the Saplings: in range (double pick weight) when the hero is within this (px)
+boss.elder_treant.branch_sweep.damage,22,0,10000,พฤกษาบรรพกาล ท่ากวาดกิ่ง: ดาเมจต่อครั้ง (HP),Elder Treant Branch Sweep: damage per hit (HP)
+boss.elder_treant.branch_sweep.radius,170,1,2000,พฤกษาบรรพกาล ท่ากวาดกิ่ง: รัศมี (px),Elder Treant Branch Sweep: radius (px)
+boss.elder_treant.branch_sweep.arc,270,1,360,พฤกษาบรรพกาล ท่ากวาดกิ่ง: มุม (องศา),Elder Treant Branch Sweep: angle (degrees)
+boss.elder_treant.branch_sweep.reach,180,0,5000,พฤกษาบรรพกาล ท่ากวาดกิ่ง: ถือว่าอยู่ในระยะ (โอกาสเลือก x2) เมื่อฮีโร่อยู่ใกล้กว่านี้ (px),Elder Treant Branch Sweep: in range (double pick weight) when the hero is within this (px)
+boss.elder_treant.heart_of_the_forest.damage,36,0,10000,พฤกษาบรรพกาล ท่าหัวใจแห่งพงไพร: ดาเมจต่อครั้ง (HP),Elder Treant Heart of the Forest: damage per hit (HP)
+boss.elder_treant.heart_of_the_forest.duration,6,0.1,60,พฤกษาบรรพกาล ท่าหัวใจแห่งพงไพร: อยู่นาน (วินาที),Elder Treant Heart of the Forest: lasts (s)
+boss.elder_treant.heart_of_the_forest.ring_interval,1.2,0.2,10,พฤกษาบรรพกาล ท่าหัวใจแห่งพงไพร: ระยะเวลาระหว่างวง (วินาที),Elder Treant Heart of the Forest: time between rings (s)
+boss.elder_treant.heart_of_the_forest.gaps,2,1,10,พฤกษาบรรพกาล ท่าหัวใจแห่งพงไพร: จำนวนช่องปลอดภัย,Elder Treant Heart of the Forest: safe gaps
+boss.elder_treant.heart_of_the_forest.gap_arc,55,1,180,พฤกษาบรรพกาล ท่าหัวใจแห่งพงไพร: มุมช่องปลอดภัย (องศา),Elder Treant Heart of the Forest: safe gap angle (degrees)
+boss.elder_treant.heart_of_the_forest.ring_turn,35,-360,360,พฤกษาบรรพกาล ท่าหัวใจแห่งพงไพร: ช่องปลอดภัยหมุนต่อวง (องศา),Elder Treant Heart of the Forest: gaps turn this much per ring (degrees)
+boss.elder_treant.heart_of_the_forest.ring_speed,220,1,5000,พฤกษาบรรพกาล ท่าหัวใจแห่งพงไพร: ความเร็ววงเถาวัลย์ (px/วินาที),Elder Treant Heart of the Forest: vine ring speed (px/s)
+boss.elder_treant.heart_of_the_forest.band,24,1,500,พฤกษาบรรพกาล ท่าหัวใจแห่งพงไพร: ความหนาของคลื่น (px),Elder Treant Heart of the Forest: wave thickness (px)
+boss.elder_treant.heart_of_the_forest.blossoms,3,0,10,พฤกษาบรรพกาล ท่าหัวใจแห่งพงไพร: จำนวนดอกหัวใจ,Elder Treant Heart of the Forest: Heart Blossoms
+boss.elder_treant.heart_of_the_forest.blossom_hits,3,0.1,100,พฤกษาบรรพกาล ท่าหัวใจแห่งพงไพร: HP ดอกหัวใจ (นับเป็นจำนวนครั้งที่ตีโดนโดยเฉลี่ย),Elder Treant Heart of the Forest: Heart Blossom HP in average weapon hits
+boss.elder_treant.heart_of_the_forest.heal_pct,0.15,0,1,พฤกษาบรรพกาล ท่าหัวใจแห่งพงไพร: บอสฟื้น HP เท่านี้ของ HP สูงสุด (0.02 = 2%),Elder Treant Heart of the Forest: boss heals this share of max HP (0.02 = 2%)
+room.enemy_count_start,3,1,100,จำนวนศัตรูในห้องต่อสู้แรก (ตัว),Enemies in the first combat room
+room.enemy_count_cap,8,1,100,จำนวนศัตรูสูงสุดต่อห้อง (ตัว),Most enemies in a combat room
+room.spawn_interval_start,0.75,0.05,10,ศัตรูเกิดทุกกี่วินาทีในห้องแรก (วินาที),Seconds between spawns in the first room
+room.spawn_interval_min,0.35,0.05,10,ศัตรูเกิดเร็วที่สุดทุกกี่วินาที (วินาที),Shortest seconds between spawns
+room.spawn_interval_step,0.07,0,5,เวลาเกิดศัตรูลดลงทีละเท่านี้ต่อขั้น (วินาที),Spawn interval shortens by this per step (s)
+room.max_active_start,2,1,100,ศัตรูอยู่พร้อมกันได้กี่ตัวในห้องแรก (ตัว),Enemies alive at once in the first room
+room.max_active_cap,4,1,100,ศัตรูอยู่พร้อมกันได้สูงสุด (ตัว),Most enemies alive at once
+room.elite_enemy_min,2,1,100,จำนวนศัตรูน้อยสุดในห้องศัตรูชั้นยอด (ตัว),Fewest enemies in an elite room
+room.elite_enemy_max,3,1,100,จำนวนศัตรูมากสุดในห้องศัตรูชั้นยอด (ตัว),Most enemies in an elite room
+room.treasure_enemy_count,2,0,100,จำนวนศัตรูเฝ้าห้องสมบัติ (ตัว),Enemies guarding a treasure room
+room.challenge_time_limit,45,1,600,เวลาจำกัดของห้องท้าทาย (วินาที),Challenge room time limit (s)
+mode.normal.player_damage,1,0,100,โหมดปกติ: ตัวคูณดาเมจของผู้เล่น (1 = ปกติ),Normal mode: Player damage multiplier
+mode.normal.enemy_hp,1,0,100,โหมดปกติ: ตัวคูณ HP ของศัตรู (1 = ปกติ),Normal mode: Enemy HP multiplier
+mode.normal.enemy_damage,1,0,100,โหมดปกติ: ตัวคูณดาเมจของศัตรู (1 = ปกติ),Normal mode: Enemy damage multiplier
+mode.normal.boss_hp,1,0,100,โหมดปกติ: ตัวคูณ HP ของบอส (1 = ปกติ),Normal mode: Boss HP multiplier
+mode.normal.boss_damage,1,0,100,โหมดปกติ: ตัวคูณดาเมจของบอส (1 = ปกติ),Normal mode: Boss damage multiplier
+mode.normal.rare_weight,1,0,100,โหมดปกติ: ตัวคูณโอกาสดรอประดับหายาก (1 = ปกติ),Normal mode: Rare drop weight multiplier
+mode.normal.epic_up_weight,1,0,100,โหมดปกติ: ตัวคูณโอกาสดรอประดับมหากาพย์ขึ้นไป (1 = ปกติ),Normal mode: Epic and higher drop weight multiplier
+mode.hardcore.player_damage,0.8,0,100,โหมดฮาร์ดคอร์: ตัวคูณดาเมจของผู้เล่น (1 = ปกติ),Hardcore mode: Player damage multiplier
+mode.hardcore.enemy_hp,1.5,0,100,โหมดฮาร์ดคอร์: ตัวคูณ HP ของศัตรู (1 = ปกติ),Hardcore mode: Enemy HP multiplier
+mode.hardcore.enemy_damage,1.4,0,100,โหมดฮาร์ดคอร์: ตัวคูณดาเมจของศัตรู (1 = ปกติ),Hardcore mode: Enemy damage multiplier
+mode.hardcore.boss_hp,1.8,0,100,โหมดฮาร์ดคอร์: ตัวคูณ HP ของบอส (1 = ปกติ),Hardcore mode: Boss HP multiplier
+mode.hardcore.boss_damage,1.5,0,100,โหมดฮาร์ดคอร์: ตัวคูณดาเมจของบอส (1 = ปกติ),Hardcore mode: Boss damage multiplier
+mode.hardcore.rare_weight,0.8,0,100,โหมดฮาร์ดคอร์: ตัวคูณโอกาสดรอประดับหายาก (1 = ปกติ),Hardcore mode: Rare drop weight multiplier
+mode.hardcore.epic_up_weight,0.6,0,100,โหมดฮาร์ดคอร์: ตัวคูณโอกาสดรอประดับมหากาพย์ขึ้นไป (1 = ปกติ),Hardcore mode: Epic and higher drop weight multiplier
+mode.endless.player_damage,1,0,100,โหมดไม่สิ้นสุด: ตัวคูณดาเมจของผู้เล่น (1 = ปกติ),Endless mode: Player damage multiplier
+mode.endless.enemy_hp,1,0,100,โหมดไม่สิ้นสุด: ตัวคูณ HP ของศัตรู (1 = ปกติ),Endless mode: Enemy HP multiplier
+mode.endless.enemy_damage,1,0,100,โหมดไม่สิ้นสุด: ตัวคูณดาเมจของศัตรู (1 = ปกติ),Endless mode: Enemy damage multiplier
+mode.endless.boss_hp,1,0,100,โหมดไม่สิ้นสุด: ตัวคูณ HP ของบอส (1 = ปกติ),Endless mode: Boss HP multiplier
+mode.endless.boss_damage,1,0,100,โหมดไม่สิ้นสุด: ตัวคูณดาเมจของบอส (1 = ปกติ),Endless mode: Boss damage multiplier
+mode.endless.rare_weight,1,0,100,โหมดไม่สิ้นสุด: ตัวคูณโอกาสดรอประดับหายาก (1 = ปกติ),Endless mode: Rare drop weight multiplier
+mode.endless.epic_up_weight,1,0,100,โหมดไม่สิ้นสุด: ตัวคูณโอกาสดรอประดับมหากาพย์ขึ้นไป (1 = ปกติ),Endless mode: Epic and higher drop weight multiplier
+mode.endless.tier_hp,1.4,1,100,โหมดไม่สิ้นสุด: HP ศัตรูคูณเท่านี้ทุกเทียร์,Endless: enemy HP x this per tier
+mode.endless.tier_damage,1.3,1,100,โหมดไม่สิ้นสุด: ดาเมจศัตรูคูณเท่านี้ทุกเทียร์,Endless: enemy damage x this per tier
+mode.endless.tier_enemy_add,1,0,100,โหมดไม่สิ้นสุด: ศัตรูเพิ่มต่อห้องทุกเทียร์ (ตัว),Endless: extra enemies per room per tier
+mode.endless.enemy_cap,12,1,200,โหมดไม่สิ้นสุด: ศัตรูสูงสุดต่อห้อง (ตัว),Endless: most enemies per room
+mode.endless.tier_spawn_speed,0.1,0,10,โหมดไม่สิ้นสุด: ศัตรูเกิดเร็วขึ้นต่อเทียร์ (0.1 = +10%),Endless: spawn speed per tier (0.1 = +10%)
+mode.endless.boss_every,10,2,100,โหมดไม่สิ้นสุด: เจอบอสทุกกี่ห้อง (ห้อง),Endless: a boss every N rooms
+room.combat.gold,20,0,100000,Gold ที่ได้เมื่อผ่านห้องต่อสู้ (หน่วย: Gold),combat room clear Gold
+room.combat.coins,10,0,100000,Coin ที่ได้เมื่อผ่านห้องต่อสู้ (เก็บข้ามรอบ),combat room clear Coins
+room.elite.gold,45,0,100000,Gold ที่ได้เมื่อผ่านห้องศัตรูชั้นยอด (หน่วย: Gold),elite room clear Gold
+room.elite.coins,20,0,100000,Coin ที่ได้เมื่อผ่านห้องศัตรูชั้นยอด (เก็บข้ามรอบ),elite room clear Coins
+room.challenge.gold,50,0,100000,Gold ที่ได้เมื่อผ่านห้องท้าทาย (หน่วย: Gold),challenge room clear Gold
+room.challenge.coins,15,0,100000,Coin ที่ได้เมื่อผ่านห้องท้าทาย (เก็บข้ามรอบ),challenge room clear Coins
+room.treasure.gold,10,0,100000,Gold ที่ได้เมื่อผ่านห้องสมบัติ (หน่วย: Gold),treasure room clear Gold
+room.treasure.coins,3,0,100000,Coin ที่ได้เมื่อผ่านห้องสมบัติ (เก็บข้ามรอบ),treasure room clear Coins
+room.shop.gold,0,0,100000,Gold ที่ได้เมื่อผ่านห้องร้านค้า (หน่วย: Gold),shop room clear Gold
+room.shop.coins,0,0,100000,Coin ที่ได้เมื่อผ่านห้องร้านค้า (เก็บข้ามรอบ),shop room clear Coins
+room.rest.gold,0,0,100000,Gold ที่ได้เมื่อผ่านห้องพักผ่อน (หน่วย: Gold),rest room clear Gold
+room.rest.coins,0,0,100000,Coin ที่ได้เมื่อผ่านห้องพักผ่อน (เก็บข้ามรอบ),rest room clear Coins
+room.event.gold,0,0,100000,Gold ที่ได้เมื่อผ่านห้องเหตุการณ์ (หน่วย: Gold),event room clear Gold
+room.event.coins,0,0,100000,Coin ที่ได้เมื่อผ่านห้องเหตุการณ์ (เก็บข้ามรอบ),event room clear Coins
+room.mini_boss.gold,60,0,100000,Gold ที่ได้เมื่อผ่านห้องมินิบอส (หน่วย: Gold),mini_boss room clear Gold
+room.mini_boss.coins,20,0,100000,Coin ที่ได้เมื่อผ่านห้องมินิบอส (เก็บข้ามรอบ),mini_boss room clear Coins
+room.final_boss.gold,0,0,100000,Gold ที่ได้เมื่อผ่านห้องบอสใหญ่ (หน่วย: Gold),final_boss room clear Gold
+room.final_boss.coins,30,0,100000,Coin ที่ได้เมื่อผ่านห้องบอสใหญ่ (เก็บข้ามรอบ),final_boss room clear Coins
+room.challenge.fail_gold,15,0,100000,ห้องท้าทายไม่สำเร็จ: Gold ที่ได้,Challenge failed: Gold
+room.challenge.fail_coins,5,0,100000,ห้องท้าทายไม่สำเร็จ: Coin ที่ได้,Challenge failed: Coins
+economy.enemy_gold,5,0,10000,Gold ต่อศัตรู 1 ตัว (หน่วย: Gold),Gold per enemy killed
+economy.treasure_gold,18,0,10000,Gold จากหีบสมบัติ (หน่วย: Gold),Gold from a treasure chest
+economy.healing_drop_chance,0,0,1,โอกาสศัตรูดรอปยาฟื้น HP (0.14 = 14%),Chance an enemy drops healing (0.14 = 14%)
+economy.empty_reward_gold,20,0,10000,Gold ที่ได้แทนเมื่อไม่มีอะไรให้อัปเกรด,Gold when a reward has nothing to upgrade
+economy.empty_choice_gold,20,0,10000,Gold ที่ได้แทนเมื่อไม่มีการ์ดให้เลือก,Gold when a card choice has nothing to offer
+shop.card_price,70,0,100000,ร้านค้า: ราคาการ์ดอัปเกรด (Gold),Shop: upgrade card price (Gold)
+shop.reroll_price,20,0,100000,ร้านค้า: ราคาสุ่มของใหม่ครั้งแรก (Gold),Shop: first reroll price (Gold)
+shop.reroll_step,10,0,100000,ร้านค้า: ราคาสุ่มใหม่เพิ่มขึ้นทีละ (Gold),Shop: reroll price increase per reroll (Gold)
+shop.passive_price,25,0,100000,ร้านค้า: ราคาการ์ดพาสซีฟ (Gold),Shop: passive card price (Gold)
+shop.heal_price,18,0,100000,ร้านค้า: ราคายาฟื้น HP (Gold),Shop: heal price (Gold)
+shop.heal_amount,35,0,10000,ร้านค้า: ยาฟื้น HP เท่าไร (HP),Shop: HP healed
+shop.charm_price,30,0,100000,ร้านค้า: ราคาเครื่องรางนำโชค (Gold),Shop: fortune charm price (Gold)
+shop.charm_bonus,10,0,100000,เครื่องรางนำโชค: Gold จากหีบเพิ่มขึ้น (Gold),Fortune charm: extra treasure Gold
+event.rest_heal,0.4,0,1,ห้องพัก: ฟื้น HP (0.4 = 40% ของ HP สูงสุด),Rest room heal (0.4 = 40% max HP)
+event.blood_altar_hp_cost,0.2,0,0.99,แท่นบูชาเลือด: เสีย HP (0.2 = 20% ของ HP ตอนนี้),Blood altar HP cost (0.2 = 20% of current HP)
+event.gambler_price,30,0,100000,นักพนัน: ราคา (Gold),Gambler price (Gold)
+event.gambler_win_chance,0.5,0,1,นักพนัน: โอกาสชนะ (0.5 = 50%),Gambler win chance (0.5 = 50%)
+event.lost_pack_gold,15,0,100000,กระเป๋าหาย: Gold ที่ได้,Lost pack Gold
+stash.sell.common,5,0,1000000,ราคาขายของในคลัง ระดับธรรมดา (Coin),"Stash sell price, common (Coins)"
+stash.sell.uncommon,10,0,1000000,ราคาขายของในคลัง ระดับดี (Coin),"Stash sell price, uncommon (Coins)"
+stash.sell.rare,25,0,1000000,ราคาขายของในคลัง ระดับหายาก (Coin),"Stash sell price, rare (Coins)"
+stash.sell.epic,60,0,1000000,ราคาขายของในคลัง ระดับมหากาพย์ (Coin),"Stash sell price, epic (Coins)"
+stash.sell.legendary,150,0,1000000,ราคาขายของในคลัง ระดับตำนาน (Coin),"Stash sell price, legendary (Coins)"
+stash.sell.mythic,350,0,1000000,ราคาขายของในคลัง ระดับปรัมปรา (Coin),"Stash sell price, mythic (Coins)"
+stash.sell.divine,800,0,1000000,ราคาขายของในคลัง ระดับเทพ (Coin),"Stash sell price, divine (Coins)"
+stash.fused_sell_mult,1.5,0,100,อาวุธฟิวชันขายได้คูณเท่านี้,Fused weapons sell for x this
+meta.max_hp.price,80,0,1000000,อัปเกรดถาวร max_hp: ราคาระดับแรก (Coin),Meta max_hp: first level price (Coins)
+meta.max_hp.price_step,40,0,1000000,อัปเกรดถาวร max_hp: ราคาเพิ่มต่อระดับที่มี (Coin),Meta max_hp: price added per level owned (Coins)
+meta.damage.price,100,0,1000000,อัปเกรดถาวร damage: ราคาระดับแรก (Coin),Meta damage: first level price (Coins)
+meta.damage.price_step,50,0,1000000,อัปเกรดถาวร damage: ราคาเพิ่มต่อระดับที่มี (Coin),Meta damage: price added per level owned (Coins)
+meta.starting_gold.price,60,0,1000000,อัปเกรดถาวร starting_gold: ราคาระดับแรก (Coin),Meta starting_gold: first level price (Coins)
+meta.starting_gold.price_step,30,0,1000000,อัปเกรดถาวร starting_gold: ราคาเพิ่มต่อระดับที่มี (Coin),Meta starting_gold: price added per level owned (Coins)
+meta.path_reroll.price,150,0,1000000,อัปเกรดถาวร path_reroll: ราคาระดับแรก (Coin),Meta path_reroll: first level price (Coins)
+meta.path_reroll.price_step,150,0,1000000,อัปเกรดถาวร path_reroll: ราคาเพิ่มต่อระดับที่มี (Coin),Meta path_reroll: price added per level owned (Coins)
+meta.second_wind.price,400,0,1000000,อัปเกรดถาวร second_wind: ราคาระดับแรก (Coin),Meta second_wind: first level price (Coins)
+meta.second_wind.price_step,0,0,1000000,อัปเกรดถาวร second_wind: ราคาเพิ่มต่อระดับที่มี (Coin),Meta second_wind: price added per level owned (Coins)
+meta.card_regen.price,120,0,1000000,อัปเกรดถาวร card_regen: ราคาระดับแรก (Coin),Meta card_regen: first level price (Coins)
+meta.card_regen.price_step,0,0,1000000,อัปเกรดถาวร card_regen: ราคาเพิ่มต่อระดับที่มี (Coin),Meta card_regen: price added per level owned (Coins)
+meta.card_gold_rush.price,100,0,1000000,อัปเกรดถาวร card_gold_rush: ราคาระดับแรก (Coin),Meta card_gold_rush: first level price (Coins)
+meta.card_gold_rush.price_step,0,0,1000000,อัปเกรดถาวร card_gold_rush: ราคาเพิ่มต่อระดับที่มี (Coin),Meta card_gold_rush: price added per level owned (Coins)
+meta.card_armor.price,150,0,1000000,อัปเกรดถาวร card_armor: ราคาระดับแรก (Coin),Meta card_armor: first level price (Coins)
+meta.card_armor.price_step,0,0,1000000,อัปเกรดถาวร card_armor: ราคาเพิ่มต่อระดับที่มี (Coin),Meta card_armor: price added per level owned (Coins)
+meta.hero_vine_warden.price,5,0,1000000,อัปเกรดถาวร hero_vine_warden: ราคาระดับแรก (Coin),Meta hero_vine_warden: first level price (Coins)
+meta.hero_vine_warden.price_step,0,0,1000000,อัปเกรดถาวร hero_vine_warden: ราคาเพิ่มต่อระดับที่มี (Coin),Meta hero_vine_warden: price added per level owned (Coins)
+meta.hero_astral_blinker.price,8,0,1000000,อัปเกรดถาวร hero_astral_blinker: ราคาระดับแรก (Coin),Meta hero_astral_blinker: first level price (Coins)
+meta.hero_astral_blinker.price_step,0,0,1000000,อัปเกรดถาวร hero_astral_blinker: ราคาเพิ่มต่อระดับที่มี (Coin),Meta hero_astral_blinker: price added per level owned (Coins)
+meta.damage.effect,0.04,0,5,อัปเกรดพลังโจมตี: เพิ่มต่อระดับ (0.04 = +4%),Meta Damage per level (0.04 = +4%)
+meta.max_hp.effect,0.05,0,5,อัปเกรด HP สูงสุด: เพิ่มต่อระดับ (0.05 = +5%),Meta Max HP per level (0.05 = +5%)
+meta.starting_gold.effect,20,0,100000,อัปเกรดทองเริ่มต้น: Gold ต่อระดับ,Meta Starting gold per level (Gold)
+meta.second_wind.effect,0.5,0.01,1,ลมหายใจที่สอง: ฟื้นด้วย HP (0.5 = 50% ของ HP สูงสุด),Second wind revive HP (0.5 = 50% max HP)
+hero.base.hp,100,1,100000,HP สูงสุดเริ่มต้นของฮีโร่ (HP),Hero base max HP
+hero.base.speed,220,10,2000,ความเร็วเดินของฮีโร่ (px/วินาที),Hero move speed (px/s)
+hero.base.dash_cooldown,1.25,0.05,30,คูลดาวน์แดช (วินาที),Dash cooldown (s)
+hero.warrior.trait,0.1,0,1,ความสามารถ warrior: ลดดาเมจที่โดน (0.1 = -10%),warrior trait: damage taken reduction (0.1 = -10%)
+hero.archer.trait,0.1,0,1,ความสามารถ archer: ระยะอาวุธเพิ่ม (0.1 = +10%),archer trait: weapon range bonus (0.1 = +10%)
+hero.vine_warden.trait,0.01,0,1,ความสามารถ vine_warden: ฟื้น HP ต่อครั้ง (0.01 = 1% ของ HP สูงสุด),vine_warden trait: HP regen per tick (0.01 = 1% max HP)
+hero.vine_warden.trait_interval,3,0.1,60,ความสามารถ vine_warden: ฟื้น HP ทุกกี่วินาที,vine_warden trait: seconds per regen tick
+hero.astral.hp,85,1,100000,HP สูงสุดเริ่มต้นของนักเวทดวงดาว (HP),Astral Blinker base max HP
+hero.astral.charge_bonus,0.3,0,5,พลังดวงดาว: การโจมตีครั้งถัดไปหลังวาร์ปแรงขึ้น (0.3 = +30%),Astral Charge: the next attack after a blink deals + this (0.3 = +30%)
+hero.astral.charge_time,3,0.1,60,พลังดวงดาวหายไปหลังกี่วินาทีถ้าไม่ได้ใช้,Astral Charge expires after (s)
+hero.astral.charge_glow,0.6,0,1,พลังดวงดาว: คริสตัลเรืองแสงแรงแค่ไหน (0 ถึง 1),Astral Charge: crystal glow strength (0..1)
+hero.astral.charge_impact_scale,1.35,0.5,4,พลังดวงดาว: ขนาดแสงตอนโดนตีที่ชาร์จแล้ว คูณเท่านี้,Astral Charge: charged hit impact size x this
+hero.astral.bolt_speed,900,50,5000,ความเร็วดาวพุ่ง (px/วินาที) ระเบิดเมื่อไปถึง,Star bolt speed (px/s); the blast lands when it arrives
+hero.astral.blink_vanish,0.1,0,1,วาร์ป: เวลาหายตัว (วินาที),Blink: vanish time (s)
+hero.astral.blink_gone,0.06,0,1,วาร์ป: เวลาที่มองไม่เห็นระหว่างสองจุด (วินาที),Blink: hidden time between the two points (s)
+hero.astral.blink_appear,0.12,0,1,วาร์ป: เวลาปรากฏตัว (วินาที),Blink: appear time (s)
+hero.astral.blink_iframe_tail,0.1,0,2,วาร์ป: ยังอมตะต่ออีกกี่วินาทีหลังวาร์ปจบ,Blink: still invulnerable this long after it ends (s)
+exp.base,20,1,100000,EXP ที่ต้องใช้จาก Lv1 ไป Lv2,EXP for Lv1 -> Lv2
+exp.growth,1.25,1,5,แต่ละเลเวลใช้ EXP มากกว่าเลเวลก่อนเท่านี้ (1.25 = +25%),Each level needs this many times the EXP of the one before (1.25 = +25%)
+exp.per_kill,8,0,100000,EXP ต่อศัตรู 1 ตัว,EXP per enemy killed
+fx.hit.shake_px,3,0,50,โดนตี: จอสั่นแรงแค่ไหน (px),Hit: screen shake strength (px)
+fx.hit.shake_time,0.12,0,2,โดนตี: จอสั่นนานแค่ไหน (วินาที),Hit: screen shake time (s)
+fx.hit.flash_time,0.08,0,1,โดนตี: ตัวกระพริบขาวนานแค่ไหน (วินาที),Hit: white flash time (s)
+fx.hit.vignette_strength,0.55,0,1,โดนตี: ขอบจอแดงเข้มแค่ไหน (0 ถึง 1),Hit: red screen edge strength (0..1)
+fx.hit.vignette_time,0.3,0,3,โดนตี: ขอบจอแดงจางหายในกี่วินาที,Hit: red screen edge fade time (s)
+fx.dash.afterimages,3,0,10,แดช: จำนวนเงาตามตัว (ภาพ),Dash: after-images
+fx.dash.afterimage_time,0.15,0,2,แดช: เงาจางหายในกี่วินาที,Dash: after-image fade time (s)
+fx.levelup.freeze_time,1.2,0,5,เลเวลอัป: หยุดเกมนานกี่วินาที,Level-up: world stops for (s)
+fx.levelup.freeze_time_reduced,0.4,0,5,เลเวลอัป: หยุดเกมกี่วินาทีเมื่อเปิด ลดการเคลื่อนไหว,Level-up stop with Reduce motion (s)
+fx.levelup.cooldown,2,0,30,ไม่หยุดเกมซ้ำภายในกี่วินาทีหลังหยุดครั้งก่อน,No new level-up stop within this time (s)
+fx.room_clear.slowmo_speed,0.3,0.05,1,เคลียร์ห้อง: ความเร็วเกมตอนสโลว์ (0.3 = 30%),Room clear: slow motion speed (0.3 = 30%)
+fx.room_clear.slowmo_time,0.5,0,5,เคลียร์ห้อง: สโลว์นานกี่วินาที,Room clear: slow motion time (s)
+fx.boss_clear.slowmo_time,1,0,5,ฆ่าบอส: สโลว์นานกี่วินาที,Boss kill: slow motion time (s)
+fx.boss_clear.shake_px,9,0,50,ฆ่าบอส: จอสั่นแรงแค่ไหน (px),Boss kill: screen shake strength (px)
+fx.boss_clear.shake_time,0.45,0,3,ฆ่าบอส: จอสั่นนานกี่วินาที,Boss kill: screen shake time (s)
+fx.room_clear.wave_time,0.6,0.05,5,เคลียร์ห้อง: วงแสงขยายจนจางหายในกี่วินาที,Room clear: ring grows and fades in (s)
+fx.room_clear.wave_max_scale,3,0.5,10,เคลียร์ห้อง: วงแสงใหญ่สุดกี่เท่าของภาพ 256 px,Room clear: largest ring size (x the 256 px art)
+fx.room_clear.dissolve_time,0.3,0,3,เคลียร์ห้อง: กระสุนที่ค้างจางหายในกี่วินาที,Room clear: leftover shots fade in (s)
+fx.room_clear.banner_time,1.5,0,10,เคลียร์ห้อง: ป้ายค้างอยู่กี่วินาที,Room clear: banner hold time (s)
+fx.card.stagger,0.06,0,1,การ์ด: การ์ดแต่ละใบเลื่อนขึ้นห่างกันกี่วินาที,Cards: delay between cards sliding in (s)
+fx.card.reveal_time,0.25,0,2,การ์ด: เวลาเลื่อนขึ้นของการ์ดแต่ละใบ (วินาที),Cards: slide-in time per card (s)
+fx.card.pick_time,0.28,0,2,การ์ด: แอนิเมชันตอนเลือกก่อนหน้าจอปิด (วินาที),Cards: pick animation before the screen closes (s)
+fx.panel.open_time,0.2,0,2,หน้าต่าง: เวลาเปิด (วินาที),Panels: open time (s)
+fx.panel.close_time,0.15,0,2,หน้าต่าง: เวลาปิด (วินาที),Panels: close time (s)
+fx.tab.slide_time,0.18,0,2,แท็บและเลือกโหมด: เวลาเลื่อน (วินาที),Tabs and mode select: slide time (s)
+fx.tab.slide_px,40,0,500,แท็บและเลือกโหมด: ระยะเลื่อน (px),Tabs and mode select: slide distance (px)
+fx.room.fade_time,0.25,0,3,เปลี่ยนห้อง: เวลาจอมืดลง (วินาที),Room change: fade to black time (s)
+fx.count_up_time,0.4,0,3,Gold และ Coin: เวลานับตัวเลขขึ้น (วินาที),Gold and coins: count-up time (s)
+fx.hp.trail_delay,0.15,0,2,แถบ HP: ส่วนที่เสียรอกี่วินาทีก่อนลดลง,HP bar: lost part waits before draining (s)
+fx.hp.trail_time,0.35,0,3,แถบ HP: ส่วนที่เสียลดลงในกี่วินาที,HP bar: lost part drain time (s)
+fx.exp.fill_time,0.3,0,3,แถบ EXP: เวลาเติม (วินาที),EXP bar: fill time (s)
+fx.fly_icon_time,0.5,0,3,เก็บไอเทม: ไอคอนบินไปปุ่มอาวุธในกี่วินาที,Item pickup: icon flight time (s)
+fx.results.line_delay,0.12,0,2,หน้าสรุปผล: แต่ละบรรทัดขึ้นห่างกันกี่วินาที,Results: delay between stat lines (s)
+fx.tap_lock,0.4,0,3,หน้าเลือกการ์ด: กันการแตะพลาดกี่วินาที,Choice screens ignore taps for (s)
+clock.stage_seconds,60,5,3600,นาฬิกาหัวใจ: กี่วินาทีต่อ 1 ขั้น,Heart Clock: seconds per stage
+clock.hp_per_stage,0.08,0,5,HP ศัตรูเพิ่มต่อขั้น (0.08 = +8%),Enemy HP per stage (0.08 = +8%)
+clock.damage_per_stage,0.06,0,5,ดาเมจศัตรูเพิ่มต่อขั้น (0.06 = +6%),Enemy damage per stage (0.06 = +6%)
+clock.spawn_per_stage,0.05,0,5,ศัตรูเกิดเร็วขึ้นต่อขั้น (0.05 = +5% ไม่รวมบอส),"Spawn speed per stage (0.05 = +5%, not bosses)"
+clock.frenzy_start,600,0,36000,ช่วงคลั่งเริ่มเมื่อเวลาวิ่งถึงกี่วินาที,Heart Frenzy starts at this run time (s)
+clock.frenzy_step,30,1,3600,ช่วงคลั่ง: เพิ่ม 1 ขั้นทุกกี่วินาที,Frenzy: one extra stage every N s
+clock.pulse_fps,3,0,30,ไอคอนหัวใจเต้นกี่เฟรมต่อวินาทีที่ขั้น 0,Heart icon frames per second at stage 0
+clock.pulse_fps_per_stage,0.6,0,10,ไอคอนหัวใจเต้นเร็วขึ้นต่อขั้น (เฟรม/วินาที),Heart icon speed added per stage (frames/s)
+clock.frenzy_vignette,0.14,0,1,ช่วงคลั่ง: ขอบจอแดงเข้มแค่ไหน (0 ถึง 1),Frenzy red screen edge strength (0..1)
+clock.heartbeat_db,-8,-60,12,ช่วงคลั่ง: ความดังเสียงหัวใจ (dB),Frenzy heartbeat loop volume (dB)
+spawn.count_mult,4,1,5,ห้องศัตรูชั้นยอด: จำนวนศัตรูคูณเท่านี้ (ห้องต่อสู้ใช้ spawn.count_mult_combat),Elite rooms: enemies x this (combat rooms: spawn.count_mult_combat)
+spawn.alive_mult,4,1,10,ห้องศัตรูชั้นยอด: จำนวนศัตรูที่อยู่พร้อมกันคูณเท่านี้,Elite rooms: enemies alive at once x this
+spawn.alive_cap,40,1,200,ศัตรูอยู่พร้อมกันได้สูงสุด (ตัว),Most enemies alive at once
+spawn.endless_cap_per_tier,1,0,20,โหมดไม่สิ้นสุด: เพิ่มเพดานศัตรูทุกเทียร์ (ตัว),Endless: alive cap +N per tier
+spawn.endless_cap_max,50,1,300,โหมดไม่สิ้นสุด: เพดานศัตรูสูงสุด (ตัว),Endless: highest alive cap
+spawn.reward_div,4,1,10,EXP และ Gold ต่อศัตรูหารด้วยเท่านี้ เมื่อห้องไม่มีตัวหารของตัวเอง (ปกติห้องหารด้วยตัวคูณจำนวนศัตรูของห้อง),EXP and gold per enemy divided by this when a room has no own divider (rooms divide by their count multiplier)
+spawn.separation_radius,22,0,100,ศัตรูเว้นระยะห่างกันเท่านี้ (px),Enemies keep this space apart (px)
+spawn.separation_strength,0.7,0,3,ศัตรูดันกันออกแรงแค่ไหน (0 ถึง 3),How hard enemies push apart (0..3)
+ai.attack_tokens,6,1,50,ศัตรูโจมตีพร้อมกันได้สูงสุดกี่ตัว,Enemies that may attack at the same time
+ai.hold_min_tiles,1.5,0,10,ศัตรูที่รอคิวอยู่ห่างอย่างน้อยกี่ช่อง (1 ช่อง = 32 px),Waiting enemies stay at least N tiles away (1 tile = 32 px)
+ai.hold_max_tiles,3,0,20,ศัตรูที่รอคิวอยู่ห่างไม่เกินกี่ช่อง,Waiting enemies stay within N tiles
+ai.min_telegraph,0.35,0,3,เตือนก่อนโจมตีระยะไกลหรือท่าพิเศษอย่างน้อยกี่วินาที,Shortest warning before a ranged or special attack (s)
+ai.mix_room_a,3,1,100,ศัตรูแบบใหม่เริ่มที่ห้องที่เท่าไร,New enemy types start at room N
+ai.mix_share_a,0.25,0,1,สัดส่วนศัตรูแบบใหม่ตั้งแต่ห้องนั้น (0.25 = 25%),Share of new enemy types from that room (0.25 = 25%)
+ai.mix_room_b,7,1,100,ศัตรูแบบใหม่มากขึ้นตั้งแต่ห้องที่เท่าไร,More new enemy types from room N
+ai.mix_share_b,0.4,0,1,สัดส่วนศัตรูแบบใหม่ตั้งแต่ห้องนั้น (0.4 = 40%),Share of new enemy types from that room (0.4 = 40%)
+ai.elite_min_archetypes,2,0,4,ห้องศัตรูชั้นยอด: มีศัตรูแบบใหม่อย่างน้อยกี่แบบ,Elite rooms: at least N different new types
+ai.kiter_range_min,150,0,800,ศัตรูยิงไกลอยู่ห่างอย่างน้อย (px),Kiter keeps at least this far (px)
+ai.kiter_range_max,220,0,800,ศัตรูยิงไกลอยู่ห่างไม่เกิน (px),Kiter keeps at most this far (px)
+ai.kiter_telegraph,0.45,0,3,ศัตรูยิงไกล: เส้นเล็งก่อนยิงกี่วินาที,Kiter aim line before the shot (s)
+ai.kiter_bolt_speed,260,10,2000,ศัตรูยิงไกล: ความเร็วกระสุน (px/วินาที),Kiter bolt speed (px/s)
+ai.kiter_cooldown,2.2,0.1,30,ศัตรูยิงไกล: ยิงทุกกี่วินาที,Kiter seconds between shots
+ai.flanker_angle_min,90,0,180,ศัตรูอ้อมข้าง: อ้อมจากทิศที่ผู้เล่นหันอย่างน้อย (องศา),Flanker goes at least this far round the player's facing (degrees)
+ai.flanker_angle_max,150,0,180,ศัตรูอ้อมข้าง: อ้อมได้มากสุด (องศา),Flanker goes at most this far round (degrees)
+ai.flanker_telegraph,0.4,0,3,ศัตรูอ้อมข้าง: ย่อตัวก่อนพุ่งกี่วินาที,Flanker crouch before the lunge (s)
+ai.flanker_lunge_speed,420,10,3000,ศัตรูอ้อมข้าง: ความเร็วพุ่ง (px/วินาที),Flanker lunge speed (px/s)
+ai.flanker_lunge_distance,150,10,1000,ศัตรูอ้อมข้าง: ระยะพุ่ง (px),Flanker lunge distance (px)
+ai.flanker_cooldown,2,0.1,30,ศัตรูอ้อมข้าง: พุ่งทุกกี่วินาที,Flanker seconds between lunges
+ai.shield_speed_mult,0.6,0.05,3,ศัตรูถือโล่: ความเร็วคูณเท่านี้,Shield bearer speed x this
+ai.shield_arc,120,0,360,ศัตรูถือโล่: กันดาเมจด้านหน้ากี่องศา,Shield bearer blocks this front arc (degrees)
+ai.shield_turn_speed,90,1,1440,ศัตรูถือโล่: หันตัวเร็วแค่ไหน (องศา/วินาที),Shield bearer turn speed (degrees/s)
+ai.trapper_range,210,0,800,ศัตรูวางกับดัก: อยู่ห่างเท่านี้ (px),Trapper keeps this far (px)
+ai.trap_radius,40,5,300,กับดัก: รัศมี (px),Trap radius (px)
+ai.trap_arming,3,0,30,กับดัก: เตือนกี่วินาทีก่อนทำงาน,Trap warning time before it works (s)
+ai.trap_slow,0.4,0,0.95,กับดัก: ทำให้ช้าลง (0.4 = ช้าลง 40%),Trap slow (0.4 = 40% slower)
+ai.trap_slow_time,2,0,30,กับดัก: ช้าอยู่กี่วินาที,Trap slow time (s)
+ai.trap_max,3,0,20,กับดักต่อศัตรู 1 ตัวได้สูงสุดกี่อัน,Traps alive per trapper
+ai.trapper_cooldown,4,0.1,60,ศัตรูวางกับดัก: วางทุกกี่วินาที,Trapper seconds between traps
+ai.trap_predict,0.8,0,5,ศัตรูวางกับดัก: เดาทางผู้เล่นล่วงหน้ากี่วินาที,Trapper aims this far ahead of the player (s)
+heal.flask_count,2,0,10,ขวดยาตอนเริ่มรอบ (ขวด),Flasks at the start of a run
+heal.flask_max,2,0,10,ถือขวดยาได้สูงสุด (ขวด),Most flasks you can hold
+heal.flask_amount,0.35,0,1,ขวดยาฟื้น HP (0.35 = 35% ของ HP สูงสุด),Flask heal (0.35 = 35% of max HP)
+heal.rest_flasks,1,0,10,ห้องพักให้ขวดยากี่ขวด,Rest room gives this many flasks
+heal.shop_flask_price,60,0,100000,ร้านค้า: ราคาขวดยา (Gold),Shop flask price (Gold)
+heal.shop_flask_max,1,0,10,ร้านค้าขายขวดยาได้กี่ขวด,Flasks for sale per shop
+loot.shop_price_mult,1.5,0,10,ราคาในร้านคูณเท่านี้ (ไม่รวมขวดยาและสุ่มใหม่),Shop prices x this (not flask or reroll)
+loot.item_choices,3,1,5,รางวัลอาวุธ: เลือก 1 จากกี่ชิ้น,Item rewards: pick 1 of N
+grade.hit_penalty,10,0,100,เกรด: หักคะแนนต่อการโดนตี 1 ครั้ง,Grade: points lost per hit
+grade.hp_penalty,1,0,10,เกรด: หักคะแนนต่อ HP ที่เสีย 1%,Grade: points lost per 1% HP lost
+grade.speed_bonus,20,0,100,เกรด: คะแนนความเร็วสูงสุด,Grade: most points for speed
+grade.speed_zero,2,1.01,10,เกรด: ไม่ได้คะแนนความเร็วเมื่อใช้เวลาเกินกี่เท่าของเวลามาตรฐาน,Grade: no speed points at N x par time
+grade.s,95,0,200,ได้เกรด S เมื่อคะแนนถึงเท่านี้,Grade S from this score
+grade.a,80,0,200,ได้เกรด A เมื่อคะแนนถึงเท่านี้,Grade A from this score
+grade.b,60,0,200,ได้เกรด B เมื่อคะแนนถึงเท่านี้,Grade B from this score
+grade.c,40,0,200,ได้เกรด C เมื่อคะแนนถึงเท่านี้,Grade C from this score
+grade.a_gold_mult,2,1,10,เกรด A: Gold ของห้องคูณเท่านี้,Grade A: room gold x this
+grade.no_hit_min_rarity,3,0,6,รางวัลล้มบอสไม่โดนตี: ระดับต่ำสุด (3 = มหากาพย์),No-hit boss reward lowest rarity (3 = Epic)
+fx.lowhp.start,0.3,0,1,ขอบจอแดงตอน HP ต่ำ เริ่มเมื่อ HP ต่ำกว่า (0.5 = 50%),Low HP red edge starts below this HP (0.5 = 50%)
+fx.lowhp.full,0.15,0,1,ขอบจอแดงเข้มที่สุดเมื่อ HP เหลือไม่เกิน (0.15 = 15%),Low HP red edge is strongest at or below this HP (0.15 = 15%)
+fx.lowhp.max_alpha,0.5,0,1,ขอบจอแดงตอน HP ต่ำ: เข้มที่สุด (0 ถึง 1),Low HP red edge: strongest opacity (0..1)
+fx.lowhp.edge,0.18,0.02,0.5,ความกว้างขอบจอแดงตอน HP ต่ำ (0.18 = 18% จากขอบจอ),Low HP red edge width (0.18 = 18% of the screen from each edge)
+fx.lowhp.shake_max,3,1,5,จอสั่นตอนโดนตีเมื่อ HP ต่ำ: แรงขึ้นสูงสุดกี่เท่า,Hit shake at low HP: up to x this
+fx.lowhp.shake_full,0.2,0,1,จอสั่นแรงที่สุดเมื่อ HP เหลือไม่เกิน (0.2 = 20%),Hit shake is strongest at or below this HP (0.2 = 20%)
+clock.frenzy_edge,0.15,0.02,0.5,ช่วงคลั่ง: ความกว้างขอบจอแดง (0.15 = 15% จากขอบจอ),Frenzy red edge width (0.15 = 15% of the screen from each edge)
+hero.dash_distance_mult,1.4,0.2,5,ระยะแดชคูณเท่านี้ (1.35 = +35%),Dash distance x this (1.35 = +35%)
+hero.dash_snap_deg,12,0,22.5,แดชปรับเป็น 8 ทิศ เมื่อเบี่ยงไม่เกินกี่องศา,Dash snaps to 8 directions within this angle (degrees)
+hero.dash_min_slide,0.2,0,1,แดชไถลไปตามกำแพงต่อ ถ้าทิศยังเหลืออย่างน้อย (0.2 = 20%),Dash keeps sliding along a wall while this much of its direction is left (0.2 = 20%)
+input.dead_zone,0.15,0,0.9,ระยะที่จอยไม่ตอบสนอง (0.15 = 15% ของจอย),Joystick dead zone (0.15 = 15% of the stick)
+numbers.rise,16,0,200,ตัวเลขดาเมจลอยขึ้นกี่ px,Damage numbers rise this far (px)
+numbers.time,0.5,0.05,5,ตัวเลขดาเมจจางหายในกี่วินาที,Damage numbers fade over (s)
+numbers.merge,0.15,0,2,โดนศัตรูตัวเดียวกันภายในกี่วินาที รวมเป็นตัวเลขเดียว,Hits on one enemy within this time make one number (s)
+numbers.max,20,1,200,ตัวเลขดาเมจบนจอได้มากสุดกี่ตัว,Most damage numbers on screen
+numbers.font_size,13,6,40,ขนาดตัวเลขดาเมจ (px),Damage number size (px)
+numbers.heal_time,0.9,0.1,5,ตัวเลขฟื้น HP ข้างแถบ HP แสดงนานกี่วินาที,Heal number at the HP bar shows for (s)
+spawn.safe_radius,160,0,600,ศัตรูไม่เกิดใกล้ฮีโร่กว่านี้ (px),Enemies never appear closer than this to the hero (px)
+spawn.marker_time,0.5,0,5,สัญลักษณ์บนพื้นก่อนศัตรูเกิด (วินาที),Ground marker before an enemy appears (s)
+spawn.count_mult_combat,2.5,1,10,ห้องต่อสู้ ท้าทาย และสมบัติ: จำนวนศัตรูคูณเท่านี้,"Combat, challenge and treasure rooms: enemies x this"
+spawn.alive_mult_combat,2.5,1,10,ห้องต่อสู้ ท้าทาย และสมบัติ: ศัตรูที่อยู่พร้อมกันคูณเท่านี้,"Combat, challenge and treasure rooms: alive at once x this"
+path.event_cooldown_rooms,3,0,50,หลังห้องเหตุการณ์ ไม่มีการ์ดเหตุการณ์กี่ห้อง,No Event card for this many rooms after an Event room
+twist.min_room,2,1,100,สิ่งพิเศษเริ่มมีได้ตั้งแต่ห้องที่เท่าไร,Twists can appear from this room
+twist.chance,0.4,0,1,โอกาสที่การ์ดห้องต่อสู้มีสิ่งพิเศษ (0.4 = 40%),Chance a combat card has a twist (0.4 = 40%)
+twist.max_per_choice,2,0,3,การ์ดที่มีสิ่งพิเศษได้มากสุดต่อการเลือก 1 ครั้ง,Most twisted cards per path choice
+twist.swarm.count_mult,1.5,1,5,ฝูงศัตรู: จำนวนศัตรูคูณเท่านี้,Swarm: enemies x this
+twist.swarm.hp_mult,0.6,0.05,5,ฝูงศัตรู: HP ศัตรูคูณเท่านี้,Swarm: enemy HP x this
+twist.swarm.gold_mult,1.5,1,10,ฝูงศัตรู: ทองตอนเคลียร์ห้องคูณเท่านี้,Swarm: room-clear gold x this
+twist.bounty.hp_mult,3,1,20,ค่าหัว: HP ศัตรูที่มีเครื่องหมายคูณเท่านี้,Bounty: marked enemy HP x this
+twist.bounty.coins,15,0,10000,ค่าหัว: เหรียญที่ได้,Bounty: coins for the marked enemy
+twist.goblin.gold_min,40,0,10000,ก็อบลินทองคำ: ทองน้อยสุด,Gold Goblin: least gold
+twist.goblin.gold_max,80,0,10000,ก็อบลินทองคำ: ทองมากสุด,Gold Goblin: most gold
+twist.goblin.escape_time,12,1,120,ก็อบลินทองคำหนีไปหลังกี่วินาที,Gold Goblin escapes after (s)
+twist.goblin.speed_mult,0.9,0.1,3,ความเร็วก็อบลินทองคำ คูณความเร็วพื้นฐานของฮีโร่,Gold Goblin speed x the hero base speed
+twist.goblin.hp,60,1,100000,HP ของก็อบลินทองคำ,Gold Goblin HP
+twist.timed.limit,40,5,600,ท้าเวลา: ต้องเคลียร์ภายในกี่วินาที,Time Trial: clear within (s)
+twist.timed.gold_mult,2,1,10,ท้าเวลา: ทองของห้องคูณเท่านี้,Time Trial: room gold x this
+twist.dark.radius,140,40,600,ความมืด: รัศมีที่มองเห็นรอบฮีโร่ (px),Darkness: lit radius around the hero (px)
+twist.dark.alpha,0.93,0,1,ความมืด: มืดแค่ไหน (0 ถึง 1),Darkness: how dark (0..1)
+twist.dark.exp_mult,1.5,1,10,ความมืด: EXP จากศัตรูคูณเท่านี้,Darkness: kill EXP x this
+twist.shrine.bonus,0.15,0,5,ศาลเจ้า: โบนัสพร (0.15 = +15%),Shrine: blessing bonus (0.15 = +15%)
+twist.shrine.rooms,2,1,20,ศาลเจ้า: พรอยู่ได้กี่ห้อง,Shrine: the blessing lasts this many rooms
+skulls.max,7,1,5,หัวกะโหลกบนการ์ดเส้นทางได้มากสุด,Most skulls shown on a path card
+skulls.hardcore_add,1,0,5,ฮาร์ดคอร์: หัวกะโหลกเพิ่มตั้งแต่ห้อง 4,Hardcore: extra skulls from room 4
+skulls.clock_stages,5,0,100,เพิ่มหัวกะโหลก 1 อันทุกกี่ขั้นของนาฬิกาหัวใจ (0 = ปิด),One extra skull per this many Heart Clock stages (0 = off)
+divine.ray_speed,0.06,0,2,การ์ดระดับเทพ: แสงหมุนกี่รอบต่อวินาที,Divine card rays: turns per second
+divine.sparkle_rate,7,0,60,การ์ดระดับเทพ: ประกายต่อวินาที,Divine card: sparkles per second
+divine.aura_alpha,0.22,0,1,อาวุธระดับเทพ: ความเข้มออร่ารอบฮีโร่ (0 ถึง 1),Divine weapon: hero aura opacity (0..1)
+ui.results.record_angle,-8,-45,45,หน้าสรุปผล: มุมเอียงตรา NEW RECORD (องศา),Results: NEW RECORD stamp angle (degrees)
+ui.hero_card.portrait,112,48,256,หน้าเลือกฮีโร่: ขนาดรูปฮีโร่บนการ์ด (px),Hero select: portrait size on a card (px)
+ui.results.weapon_tile,60,32,112,หน้าสรุปผล: ขนาดช่องอาวุธ (px),Results: weapon tile size (px)
+divine.attack_sparkle,0.35,0,1,อาวุธระดับเทพ: โอกาสเกิดประกายต่อการโจมตี (0.35 = 35%),Divine weapon: sparkle chance per attack (0.35 = 35%)
+mode.hardcore.ramp_1,0.5,0,1,ฮาร์ดคอร์ ห้อง 1: ใช้ความยากเพิ่มกี่ส่วน (1 + (m - 1) x ค่านี้),Hardcore room 1: share of the extra difficulty (1 + (m - 1) x this)
+mode.hardcore.ramp_2,0.7,0,1,ฮาร์ดคอร์ ห้อง 2: ใช้ความยากเพิ่มกี่ส่วน (1 + (m - 1) x ค่านี้),Hardcore room 2: share of the extra difficulty (1 + (m - 1) x this)
+mode.hardcore.ramp_3,0.85,0,1,ฮาร์ดคอร์ ห้อง 3: ใช้ความยากเพิ่มกี่ส่วน (1 + (m - 1) x ค่านี้),Hardcore room 3: share of the extra difficulty (1 + (m - 1) x this)
+twist.swarm.enabled,1,0,1,สิ่งพิเศษ ฝูงศัตรู: 1 = เปิด 0 = ปิด,"Twist swarm: 1 = on, 0 = off"
+twist.swarm.weight,10,0,100000,สิ่งพิเศษ ฝูงศัตรู: น้ำหนักการสุ่ม (ยิ่งมากยิ่งออกบ่อย),Twist swarm: roll weight
+twist.swarm.skulls,1,0,5,สิ่งพิเศษ ฝูงศัตรู: หัวกะโหลกที่เพิ่มให้ห้อง,Twist swarm: skulls added to the room
+twist.bounty.enabled,1,0,1,สิ่งพิเศษ ค่าหัว: 1 = เปิด 0 = ปิด,"Twist bounty: 1 = on, 0 = off"
+twist.bounty.weight,10,0,100000,สิ่งพิเศษ ค่าหัว: น้ำหนักการสุ่ม (ยิ่งมากยิ่งออกบ่อย),Twist bounty: roll weight
+twist.bounty.skulls,0,0,5,สิ่งพิเศษ ค่าหัว: หัวกะโหลกที่เพิ่มให้ห้อง,Twist bounty: skulls added to the room
+twist.goblin.enabled,1,0,1,สิ่งพิเศษ ก็อบลินทองคำ: 1 = เปิด 0 = ปิด,"Twist goblin: 1 = on, 0 = off"
+twist.goblin.weight,10,0,100000,สิ่งพิเศษ ก็อบลินทองคำ: น้ำหนักการสุ่ม (ยิ่งมากยิ่งออกบ่อย),Twist goblin: roll weight
+twist.goblin.skulls,0,0,5,สิ่งพิเศษ ก็อบลินทองคำ: หัวกะโหลกที่เพิ่มให้ห้อง,Twist goblin: skulls added to the room
+twist.timed.enabled,1,0,1,สิ่งพิเศษ ท้าเวลา: 1 = เปิด 0 = ปิด,"Twist timed: 1 = on, 0 = off"
+twist.timed.weight,10,0,100000,สิ่งพิเศษ ท้าเวลา: น้ำหนักการสุ่ม (ยิ่งมากยิ่งออกบ่อย),Twist timed: roll weight
+twist.timed.skulls,1,0,5,สิ่งพิเศษ ท้าเวลา: หัวกะโหลกที่เพิ่มให้ห้อง,Twist timed: skulls added to the room
+twist.dark.enabled,1,0,1,สิ่งพิเศษ ความมืด: 1 = เปิด 0 = ปิด,"Twist dark: 1 = on, 0 = off"
+twist.dark.weight,10,0,100000,สิ่งพิเศษ ความมืด: น้ำหนักการสุ่ม (ยิ่งมากยิ่งออกบ่อย),Twist dark: roll weight
+twist.dark.skulls,1,0,5,สิ่งพิเศษ ความมืด: หัวกะโหลกที่เพิ่มให้ห้อง,Twist dark: skulls added to the room
+twist.cursed.enabled,1,0,1,สิ่งพิเศษ คำสาป: 1 = เปิด 0 = ปิด,"Twist cursed: 1 = on, 0 = off"
+twist.cursed.weight,10,0,100000,สิ่งพิเศษ คำสาป: น้ำหนักการสุ่ม (ยิ่งมากยิ่งออกบ่อย),Twist cursed: roll weight
+twist.cursed.skulls,1,0,5,สิ่งพิเศษ คำสาป: หัวกะโหลกที่เพิ่มให้ห้อง,Twist cursed: skulls added to the room
+twist.escort.enabled,1,0,1,สิ่งพิเศษ ผู้คุ้มกันชั้นยอด: 1 = เปิด 0 = ปิด,"Twist escort: 1 = on, 0 = off"
+twist.escort.weight,10,0,100000,สิ่งพิเศษ ผู้คุ้มกันชั้นยอด: น้ำหนักการสุ่ม (ยิ่งมากยิ่งออกบ่อย),Twist escort: roll weight
+twist.escort.skulls,1,0,5,สิ่งพิเศษ ผู้คุ้มกันชั้นยอด: หัวกะโหลกที่เพิ่มให้ห้อง,Twist escort: skulls added to the room
+twist.shrine.enabled,1,0,1,สิ่งพิเศษ ศาลเจ้า: 1 = เปิด 0 = ปิด,"Twist shrine: 1 = on, 0 = off"
+twist.shrine.weight,10,0,100000,สิ่งพิเศษ ศาลเจ้า: น้ำหนักการสุ่ม (ยิ่งมากยิ่งออกบ่อย),Twist shrine: roll weight
+twist.shrine.skulls,0,0,5,สิ่งพิเศษ ศาลเจ้า: หัวกะโหลกที่เพิ่มให้ห้อง,Twist shrine: skulls added to the room
+grade.par.combat,60,1,3600,เกรด: เวลามาตรฐานห้องต่อสู้ (วินาที),Grade: par time for a combat room (s)
+grade.par.challenge,30,1,3600,เกรด: เวลามาตรฐานห้องท้าทาย (วินาที),Grade: par time for a challenge room (s)
+grade.par.elite,70,1,3600,เกรด: เวลามาตรฐานห้องศัตรูชั้นยอด (วินาที),Grade: par time for a elite room (s)
+grade.par.treasure,40,1,3600,เกรด: เวลามาตรฐานห้องสมบัติ (วินาที),Grade: par time for a treasure room (s)
+grade.par.mini_boss,60,1,3600,เกรด: เวลามาตรฐานห้องมินิบอส (วินาที),Grade: par time for a mini_boss room (s)
+grade.par.final_boss,90,1,3600,เกรด: เวลามาตรฐานห้องบอสใหญ่ (วินาที),Grade: par time for a final_boss room (s)
+
+map.decals_min,0,0,50,รอยตกแต่งพื้นต่ำสุดต่อห้อง,Fewest floor decals per room
+map.decals_max,12,0,50,รอยตกแต่งพื้นสูงสุดต่อห้อง,Most floor decals per room
+map.small_props_max,3,0,30,ของตกแต่งเล็ก (1 ช่อง) สูงสุดต่อห้อง,Most small 1-cell props per room
+map.props_max,3,0,10,ของตกแต่งใหญ่สูงสุดต่อห้อง (ขวางทางเดิน),Most large props per room (they block movement)
+map.ornaments_max,2,0,10,ลายพื้น 2x2 สูงสุดต่อห้อง,Most 2x2 floor ornaments per room
+map.torches,4,0,10,คบเพลิงบนผนังต่อห้อง,Wall torches per room
+map.face_deco_chance,0.3,0,1,โอกาสที่หน้าผนังมีลวดลาย (0.3 = 30%),Chance a wall face is decorated (0.3 = 30%)
+map.lights_cap,10,1,32,แสงสูงสุดต่อห้อง (รวมแสงของฮีโร่),Most lights per room (hero light included)
+map.light_energy,1.1,0,4,ความสว่างของคบเพลิงและของตกแต่ง,Torch and prop light strength
+map.light_scale,0.9,0.1,4,ขนาดแสงของคบเพลิงและของตกแต่ง,Torch and prop light size
+map.hero_light_energy,0.6,0,4,ความสว่างแสงรอบฮีโร่,Hero light strength
+map.hero_light_scale,1.3,0.1,4,ขนาดแสงรอบฮีโร่,Hero light size
+map.dark.stone,0.82,0,1,ความสว่างห้องหินเมื่อเปิดแสง (1 = ไม่มืดลง),Stone room brightness with lighting on (1 = no darkening)
+map.dark.arcane,0.8,0,1,ความสว่างห้องเวทเมื่อเปิดแสง,Arcane room brightness with lighting on
+map.dark.forged,0.84,0,1,ความสว่างห้องโรงหลอมเมื่อเปิดแสง,Forged room brightness with lighting on
+map.dark.root,0.82,0,1,ความสว่างห้องรากไม้เมื่อเปิดแสง,Root room brightness with lighting on
+map.particles,18,0,100,อนุภาคบรรยากาศต่อห้อง,Ambient particles per room
+map.fog_alpha,0.5,0,1,ความเข้มหมอก (0 = ปิด),Fog strength (0 = off)
+map.fog_speed,6,0,100,หมอกเลื่อนเร็วแค่ไหน (px/วินาที),Fog drift speed (px/s)
+map.destructible_min,2,0,20,ของทำลายได้ต่ำสุดต่อห้องต่อสู้,Fewest breakable props per combat room
+map.destructible_max,6,0,20,ของทำลายได้สูงสุดต่อห้องต่อสู้,Most breakable props per combat room
+map.gold_chance,0.25,0,1,โอกาสได้ทองจากของทำลายได้ (0.25 = 25%),Breakable prop gold chance (0.25 = 25%)
+map.gold_min,3,0,1000,ทองจากของทำลายได้ ต่ำสุด,"Breakable prop gold, lowest"
+map.gold_max,8,0,1000,ทองจากของทำลายได้ สูงสุด,"Breakable prop gold, highest"
+map.gimmick_min,2,0,20,กลไกต่ำสุดต่อห้องต่อสู้,Fewest gimmicks per combat room
+map.gimmick_max,4,0,20,กลไกสูงสุดต่อห้องต่อสู้,Most gimmicks per combat room
+map.safe_cells,3,0,10,ไม่มีกับดักภายในกี่ช่องจากจุดเริ่มของฮีโร่,No hazard within N cells of the hero start
+map.crumble_delay,0.8,0.05,10,พื้นถล่ม: กี่วินาทีก่อนพัง,Crumbling floor: seconds before it falls
+map.crumble_pit_time,6,0.5,60,พื้นถล่ม: เป็นหลุมกี่วินาที,Crumbling floor: seconds it stays a pit
+map.crumble_player_damage,10,0,1000,พื้นถล่ม: ดาเมจต่อฮีโร่ที่ยังยืนอยู่ (แล้วย้ายไปพื้นปลอดภัย),Crumbling floor: damage to a hero still on it (then moved to safe floor)
+map.dart_telegraph,0.4,0.05,5,แผ่นลูกดอก: เตือนก่อนยิง (วินาที),Dart plate: warning before darts fire (s)
+map.dart_damage,10,0,1000,ดาเมจลูกดอก (ฮีโร่และศัตรู),Dart damage (hero and enemies)
+map.dart_speed,420,10,3000,ความเร็วลูกดอก (px/วินาที),Dart speed (px/s)
+map.dart_cooldown,2,0,30,แผ่นลูกดอก: ยิงซ้ำได้ทุกกี่วินาที,Dart plate: seconds before it can fire again
+map.rune_hits,3,1,50,รูปปั้นรูน: ตีกี่ครั้งถึงแตก,Rune statue: hits to break
+map.rune_radius,120,10,1000,รูปปั้นรูน: รัศมีบัฟ (px),Rune statue: buff radius (px)
+map.rune_bonus,0.2,0,5,รูปปั้นรูน: โบนัสดาเมจฮีโร่ (0.2 = +20%),Rune statue: hero damage bonus (0.2 = +20%)
+map.rune_time,8,0,120,รูปปั้นรูน: บัฟนานกี่วินาที,Rune statue: buff time (s)
+map.teleport_cooldown,2,0,30,แท่นวาร์ป: คูลดาวน์ (วินาที),Teleport pad cooldown (s)
+map.mana_attack_speed,0.25,0,5,บ่อมานา: โบนัสความเร็วโจมตี (0.25 = +25%),Mana pool attack speed bonus (0.25 = +25%)
+map.turret_hits,4,1,50,ป้อมคริสตัล: ตีกี่ครั้งถึงแตก,Crystal turret: hits to break
+map.turret_interval,2.2,0.2,30,ป้อมคริสตัล: ยิงทุกกี่วินาที,Crystal turret: seconds between orbs
+map.turret_range,260,10,2000,ป้อมคริสตัล: ระยะยิง (px),Crystal turret: range (px)
+map.turret_orb_speed,90,10,2000,ป้อมคริสตัล: ความเร็วลูกแก้ว (px/วินาที),Crystal turret: orb speed (px/s)
+map.turret_damage,8,0,1000,ป้อมคริสตัล: ดาเมจลูกแก้ว,Crystal turret: orb damage
+map.conveyor_speed,60,0,1000,สายพาน: ความเร็วดัน (px/วินาที),Conveyor push speed (px/s)
+map.vent_telegraph,1,0.1,10,ช่องไอน้ำ: เตือนก่อนพ่น (วินาที),Steam vent: warning time (s)
+map.vent_burst,1,0.1,10,ช่องไอน้ำ: พ่นนานกี่วินาที,Steam vent: burst time (s)
+map.vent_off,3,0.1,30,ช่องไอน้ำ: หยุดนานกี่วินาที,Steam vent: off time (s)
+map.vent_damage,12,0,1000,ช่องไอน้ำ: ดาเมจ,Steam vent damage
+map.vent_knockback,160,0,2000,ช่องไอน้ำ: แรงกระเด็น (px/วินาที),Steam vent knock-back speed (px/s)
+map.barrel_fuse,0.4,0,10,ถังระเบิด: ดีเลย์ก่อนระเบิด (วินาที),Explosive barrel fuse (s)
+map.barrel_radius,90,10,1000,ถังระเบิด: รัศมี (px),Explosive barrel radius (px)
+map.barrel_enemy_damage,30,0,10000,ถังระเบิด: ดาเมจต่อศัตรู,Explosive barrel damage to enemies
+map.barrel_player_damage,15,0,1000,ถังระเบิด: ดาเมจต่อฮีโร่,Explosive barrel damage to the hero
+map.grass_lose_time,1,0,10,หญ้าสูง: ศัตรูหาฮีโร่ไม่เจอหลังกี่วินาที,Tall grass: seconds before enemies lose the hero
+map.grass_alpha,0.5,0.1,1,หญ้าสูง: ความทึบของฮีโร่ขณะซ่อน,Tall grass: hero opacity while hidden
+map.grass_reveal_time,0.6,0,10,หญ้าสูง: โจมตีแล้วถูกเห็นกี่วินาที,Tall grass: an attack reveals the hero for N s
+map.grass_patch_min,3,1,20,หญ้าสูง: ช่องต่อกอ ต่ำสุด,Tall grass: fewest cells per patch
+map.grass_patch_max,6,1,30,หญ้าสูง: ช่องต่อกอ สูงสุด,Tall grass: most cells per patch
+map.mushroom_heal,8,0,1000,เห็ดฟื้นฟู: HP (ครั้งเดียวต่อห้อง),Healing mushroom HP (once per room)
+map.spore_radius,70,10,1000,ฝักสปอร์: รัศมี (px),Spore pod radius (px)
+map.spore_slow,0.4,0,0.95,ฝักสปอร์: ช้าลง (0.4 = 40%),Spore pod slow (0.4 = 40% slower)
+map.spore_time,2,0,30,ฝักสปอร์: ช้านานกี่วินาที,Spore pod slow time (s)
+map.arena_zoom,0.92,0.5,1,เข้าห้องบอส: กล้องซูมออก (0.92 = กว้างขึ้น 8%),Boss arena entry: camera zoom-out (0.92 = 8% wider)
+map.arena_zoom_time,0.5,0,5,เข้าห้องบอส: เวลาซูม (วินาที),Boss arena entry: zoom pulse time (s)
+map.arena_torch_step,0.15,0,2,เข้าห้องบอส: คบเพลิงติดทีละกี่วินาที,Boss arena entry: seconds between torches lighting
+map.arena_centre_scale,0.75,0.25,1,ห้องบอส: ขนาดวาดของรูปปั้นกลาง,Boss arena centrepiece draw scale
+map.arena_decal_alpha,0.85,0,1,ห้องบอส: ความทึบลายพื้น,Boss arena floor decal opacity
+mode.boss_rush.player_damage,1,0,100,โหมดบอสรัช: ตัวคูณดาเมจของผู้เล่น (1 = ปกติ),Boss Rush mode: Player damage multiplier
+mode.boss_rush.enemy_hp,1,0,100,โหมดบอสรัช: ตัวคูณ HP ของศัตรู (1 = ปกติ),Boss Rush mode: Enemy HP multiplier
+mode.boss_rush.enemy_damage,1,0,100,โหมดบอสรัช: ตัวคูณดาเมจของศัตรู (1 = ปกติ),Boss Rush mode: Enemy damage multiplier
+mode.boss_rush.boss_hp,1,0,100,โหมดบอสรัช: ตัวคูณ HP ของบอส (1 = ปกติ),Boss Rush mode: Boss HP multiplier
+mode.boss_rush.boss_damage,1,0,100,โหมดบอสรัช: ตัวคูณดาเมจของบอส (1 = ปกติ),Boss Rush mode: Boss damage multiplier
+mode.boss_rush.rare_weight,1,0,100,โหมดบอสรัช: ตัวคูณโอกาสดรอประดับหายาก (1 = ปกติ),Boss Rush mode: Rare drop weight multiplier
+mode.boss_rush.epic_up_weight,1,0,100,โหมดบอสรัช: ตัวคูณโอกาสดรอประดับมหากาพย์ขึ้นไป (1 = ปกติ),Boss Rush mode: Epic and higher drop weight multiplier
+mode.boss_rush.coins_per_boss,20,0,100000,บอสรัช: Coin ต่อบอสที่ชนะ,Boss Rush: coins per boss beaten
+mode.boss_rush.clear_bonus,100,0,100000,บอสรัช: Coin โบนัสเมื่อชนะบอสครบ 8 ตัว,Boss Rush: bonus coins for beating all 8 bosses
+mode.boss_rush.heal,0.35,0,1,บอสรัช: ตัวเลือกฟื้น HP ระหว่างบอส (0.35 = 35% ของ HP สูงสุด),Boss Rush: heal pick between bosses (0.35 = 35% max HP)
+mode.boss_rush.heart_clock,0,0,1,บอสรัช: นาฬิกาหัวใจ (1 = เปิด 0 = ปิด),Boss Rush: Heart Clock (1 = on 0 = off)
+hero_level.xp_room,10,0,10000,XP ฮีโร่ต่อห้องที่ผ่าน,Hero XP per room cleared
+hero_level.xp_boss,25,0,10000,XP ฮีโร่ต่อบอสที่ล้มได้,Hero XP per boss killed
+hero_level.xp_win,50,0,10000,XP ฮีโร่เมื่อชนะรอบ,Hero XP for a victory
+hero_level.max_level,10,1,100,เลเวลฮีโร่สูงสุด,Highest hero level
+hero_level.xp_base,100,1,100000,XP ฮีโร่ที่ต้องใช้จากเลเวล 0 ไป 1,Hero XP for level 1 (from level 0)
+hero_level.xp_step,50,0,100000,XP ฮีโร่ที่ต้องใช้เพิ่มทุกเลเวลถัดไป,Extra hero XP needed per level after that
+hero_level.hp_per_level,0.01,0,1,HP สูงสุดเพิ่มต่อเลเวลฮีโร่ (0.01 = +1%),Max HP per hero level (0.01 = +1%)
+hero_level.damage_per_level,0.01,0,1,ดาเมจเพิ่มต่อเลเวลฮีโร่ (0.01 = +1%),Damage per hero level (0.01 = +1%)
+hero_level.skin_level,5,0,100,เลเวลฮีโร่ที่ปลดล็อกสกินสี,Hero level that unlocks the colour skin
+hero.warrior.skin_hue,0.6,0,1,สกินสีของนักรบ: หมุนสี (0 ถึง 1 รอบวงล้อสี),warrior colour skin: hue turn (0..1 of the colour wheel)
+hero.warrior.skin_saturation,1,0,3,สกินสีของนักรบ: ความสดของสีคูณเท่านี้,warrior colour skin: saturation x this
+hero.archer.skin_hue,0.45,0,1,สกินสีของนักธนู: หมุนสี (0 ถึง 1 รอบวงล้อสี),archer colour skin: hue turn (0..1 of the colour wheel)
+hero.archer.skin_saturation,1,0,3,สกินสีของนักธนู: ความสดของสีคูณเท่านี้,archer colour skin: saturation x this
+hero.vine_warden.skin_hue,0.9,0,1,สกินสีของผู้พิทักษ์เถาวัลย์: หมุนสี (0 ถึง 1 รอบวงล้อสี),vine_warden colour skin: hue turn (0..1 of the colour wheel)
+hero.vine_warden.skin_saturation,1,0,3,สกินสีของผู้พิทักษ์เถาวัลย์: ความสดของสีคูณเท่านี้,vine_warden colour skin: saturation x this
+hero.astral_blinker.skin_hue,0.3,0,1,สกินสีของนักเวทดวงดาว: หมุนสี (0 ถึง 1 รอบวงล้อสี),astral_blinker colour skin: hue turn (0..1 of the colour wheel)
+hero.astral_blinker.skin_saturation,1,0,3,สกินสีของนักเวทดวงดาว: ความสดของสีคูณเท่านี้,astral_blinker colour skin: saturation x this

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RunModeDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/run_mode_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "hardcore"
+display_name = "mode.hardcore.name"
+description = "mode.hardcore.desc"
+icon = "mode_hardcore"
+accent = Color(0.878, 0.353, 0.353, 1)
+player_damage_mult = 0.8
+enemy_hp_mult = 1.5
+enemy_damage_mult = 1.4
+boss_hp_mult = 2.2
+boss_damage_mult = 1.8
+rare_weight_mult = 0.7
+epic_up_weight_mult = 0.4
+extraction = true
+ramp_first_rooms = true

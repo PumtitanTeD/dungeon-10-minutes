@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RoomTypeDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/room_type_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "elite"
+display_name = "room.elite.name"
+color = Color(0.878, 0.325, 0.239, 1)
+weight = 15
+skulls = 3
+fights = true
+gold = 45
+coins = 12
+fail_gold = 0
+fail_coins = 0
+reward_kind = "weapon"
+reward_text = "room.elite.reward"
+reward_icon = "reward_weapon"

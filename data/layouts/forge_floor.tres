@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="RoomLayoutDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/room_layout_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "forge_floor"
+display_name = "Forge Floor"
+variants = [PackedStringArray(".........................", "....s.......s.......s....", ".........................", ".......hhhhhhhhhhh.......", ".......h.........h.......", ".......h.........h.......", ".P.....h...~~~...h.....E.", ".......h...~~~...h.......", ".......h.........h.......", ".......h.........h.......", ".......hhhhhhhhhhh.......", ".........................", "....s...............s....", ".........................")]
+themes = PackedStringArray("forged_remnants", "stone_ruins")
+hazard = true

@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="HeroDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/hero_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "astral_blinker"
+display_name = "hero.astral_blinker.name"
+role_label = "hero.astral_blinker.role"
+starting_weapon = "staff"
+trait_id = "astral_charge"
+trait_value = 0.3
+trait_interval = 3.0
+trait_text = "hero.astral_blinker.trait"
+coin_cost = 800
+locked_by_default = true
+sprite_actor = "warrior"
+art_path = "res://assets/pixel/runtime/astral_blinker/frames.tres"
+placeholder_tint = Color(0.6, 0.75, 1, 1)
+accent = Color(0.42, 0.78, 0.95, 1)
+max_hp = 85.0
+dash_style = "blink"
+blink_vanish_time = 0.1
+blink_gone_time = 0.06
+blink_appear_time = 0.12
+blink_iframe_tail = 0.1
+charge_time = 3.0
+charge_glow = 0.6
+charge_impact_scale = 1.35
+staff_art = "star_bolt"
+bolt_speed = 900.0
+skin_hue = 0.3
+skin_saturation = 1.0

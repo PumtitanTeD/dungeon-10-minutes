@@ -1,0 +1,488 @@
+keys,en,th
+menu.title,DUNGEON,DUNGEON
+menu.subtitle,10 MINUTES,10 MINUTES
+menu.play,PLAY,เล่น
+menu.upgrades,UPGRADES,อัปเกรด
+menu.story,STORY,เรื่องราว
+menu.settings,SETTINGS,ตั้งค่า
+menu.how_to_play,HOW TO PLAY,วิธีเล่น
+menu.version,v{version} alpha {n},v{version} อัลฟ่า {n}
+common.back,BACK,กลับ
+common.close,CLOSE,ปิด
+common.continue,CONTINUE,ไปต่อ
+common.plus_gold,+{gold} Gold,+{gold} ทอง
+upgrades.coins,{icon} COINS  {coins},{icon} เหรียญ  {coins}
+upgrades.row,"{name}   Lv {level}/{max}
+{desc}","{name}   Lv {level}/{max}
+{desc}"
+upgrades.buy,BUY  {price},ซื้อ  {price}
+upgrades.max,MAX,สูงสุด
+settings.info,"Language, visuals and controls",ภาษา ภาพ และการควบคุม
+settings.language,Language,ภาษา
+settings.visuals,VISUALS & CONTROLS,ภาพและการควบคุม
+settings.effects,Show combat effects,แสดงเอฟเฟกต์การต่อสู้
+settings.joystick_opacity,Joystick opacity,ความทึบจอยสติ๊ก
+settings.sound_volume,Sound volume,ระดับเสียง
+settings.autosave,Changes save automatically on this device.,การตั้งค่าจะบันทึกในเครื่องนี้โดยอัตโนมัติ
+help.info,Current game mechanics,กติกาของเกมตอนนี้
+help.basics.tab,BASICS,พื้นฐาน
+help.basics.title,The run,การผจญภัยหนึ่งรอบ
+help.basics.body,"Choose a hero. A run has 12 rooms. After each clear, pick the next room from 3 path cards (skulls show difficulty), then walk through the exit. Room 6 is the Mini Boss and room 12 the Final Boss. Coins are kept after every run and buy UPGRADES in the main menu.",เลือกฮีโร่ หนึ่งรอบมี 12 ห้อง เมื่อเคลียร์ห้องแล้ว ให้เลือกห้องถัดไปจากการ์ดเส้นทาง 3 ใบ (หัวกะโหลกบอกความยาก) แล้วเดินเข้าทางออก ห้องที่ 6 คือมินิบอส และห้องที่ 12 คือบอสใหญ่ เหรียญจะเก็บไว้หลังจบทุกรอบ และใช้ซื้ออัปเกรดในเมนูหลัก
+help.controls.tab,CONTROLS,การควบคุม
+help.controls.title,"Move, aim & Dash",เดิน เล็ง และแดช
+help.controls.body,Left joystick / WASD moves. Right joystick / IJKL aims; releasing it keeps the last aim direction. Weapons attack automatically. Tap DASH / Space to dash in your movement direction.,จอยซ้าย / WASD ใช้เดิน จอยขวา / IJKL ใช้เล็ง ปล่อยจอยแล้วจะเล็งทิศเดิมไว้ อาวุธโจมตีเอง แตะปุ่มแดช / Space เพื่อพุ่งไปตามทิศที่เดิน
+help.enemies.tab,ENEMIES,ศัตรู
+help.enemies.title,Combat,การต่อสู้
+help.enemies.body,Avoid melee enemies and boss telegraphs. Damage lowers HP; a short invincibility window follows a hit. Defeat returns to Character Select for a new run.,หลบศัตรูระยะประชิดและสัญญาณโจมตีของบอส ความเสียหายจะลด HP และหลังโดนโจมตีจะอมตะชั่วครู่ เมื่อพ่ายแพ้จะกลับไปหน้าเลือกฮีโร่เพื่อเริ่มรอบใหม่
+help.items.tab,ITEMS,ไอเทม
+help.items.title,Weapons & Gold,อาวุธและทอง
+help.items.body,Open WEAPONS to inspect six slots and change the main aimed weapon. Upgrade cards level a weapon type from Lv1 to Lv5. Two different Lv5 weapons from the RECIPE BOOK fuse into one unique weapon with the lower rarity. Enemies and rooms grant Gold.,เปิดหน้าอาวุธเพื่อดูช่องทั้งหก และเปลี่ยนอาวุธหลักที่ใช้เล็ง การ์ดอัปเกรดจะเพิ่มเลเวลอาวุธแต่ละชนิดจาก Lv1 ถึง Lv5 อาวุธ Lv5 สองชนิดที่ต่างกันตามตำราหลอมรวมจะหลอมรวมเป็นอาวุธพิเศษหนึ่งชิ้น โดยใช้ความหายากที่ต่ำกว่า ศัตรูและห้องต่างๆ ให้ทอง
+help.level_up.tab,LEVEL UP,เลเวลอัป
+help.level_up.title,Passive upgrades,สกิลติดตัว
+help.level_up.body,EXP from enemies grants levels. Choose one of three distinct passive upgrades whenever Level Up appears. Choices can stack; combat resumes after all pending choices.,EXP จากศัตรูทำให้เลเวลเพิ่ม ทุกครั้งที่เลเวลอัป ให้เลือกสกิลติดตัว 1 จาก 3 อย่าง สกิลซ้อนกันได้ และการต่อสู้จะเริ่มต่อเมื่อเลือกครบแล้ว
+hud.hp,HP {hp} / {max},HP {hp} / {max}
+hud.enemies,Enemies: {alive}  Pending: {pending},ศัตรู: {alive}  รอเกิด: {pending}
+hud.enemies_debug,Enemies: {alive}   [R] Reset,ศัตรู: {alive}   [R] รีเซ็ต
+hud.challenge_no_hit,NO HIT!  {status},ห้ามโดนตี!  {status}
+hud.challenge_time,{limit} s!  {status},{limit} วิ!  {status}
+hud.room_clear_choose,ROOM CLEAR - CHOOSE PATH,เคลียร์ห้องแล้ว - เลือกเส้นทาง
+hud.room_clear_exit,ROOM CLEAR - ENTER EXIT,เคลียร์ห้องแล้ว - ไปที่ทางออก
+hud.dungeon_cleared,DUNGEON CLEARED,พิชิตดันเจี้ยนแล้ว
+hud.room,Room {n} / {total}  {type},ห้อง {n} / {total}  {type}
+hud.kills,Kills {kills},สังหาร {kills}
+hud.level_exp,Lv {level}   EXP {exp}/{need},Lv {level}   EXP {exp}/{need}
+hud.gold,GOLD  {gold},ทอง  {gold}
+hud.weapons,WEAPONS,อาวุธ
+hud.shop,SHOP,ร้านค้า
+hud.treasure,TREASURE,สมบัติ
+hud.dash,DASH,แดช
+hud.level_up,LEVEL UP!,เลเวลอัป!
+hud.level_up_count,LEVEL UP! ×{n},เลเวลอัป! ×{n}
+hud.room_clear_banner,ROOM CLEAR,เคลียร์ห้องแล้ว!
+results.victory,VICTORY,ชัยชนะ!
+results.defeat,DEFEATED,พ่ายแพ้
+results.time_kills,Time {time}  |  Kills {kills},เวลา {time}  |  สังหาร {kills}
+results.new_run_key,NEW RUN  [R],เริ่มรอบใหม่  [R]
+results.new_run,NEW RUN,เริ่มรอบใหม่
+results.play_again,PLAY AGAIN,เล่นอีกครั้ง
+results.back_to_menu,BACK TO MENU,กลับเมนูหลัก
+results.stats,"ROOM {room} / {rooms}    LEVEL {level}    {gold_icon} GOLD {gold}
+{coin_icon} COINS +{coins}    TOTAL {total}","ห้อง {room} / {rooms}    เลเวล {level}    {gold_icon} ทอง {gold}
+{coin_icon} เหรียญ +{coins}    รวม {total}"
+hero.choose_title,CHOOSE YOUR HERO,เลือกฮีโร่
+hero.choose_info,Choose a hero and starting weapon,เลือกฮีโร่และอาวุธเริ่มต้น
+hero.stats,HP {hp}   ATK {atk}   SPD {spd},HP {hp}   ATK {atk}   SPD {spd}
+hero.locked_price,{lock} LOCKED  •  {coin} {coins} COINS,{lock} ล็อกอยู่  •  {coin} {coins} เหรียญ
+hero.start_run,START RUN,เริ่มผจญภัย
+hero.locked,LOCKED,ล็อกอยู่
+pause.title,PAUSED,หยุดชั่วคราว
+pause.info,Dungeon 10 Minutes,Dungeon 10 Minutes
+pause.resume,RESUME,เล่นต่อ
+pause.quit_run,QUIT RUN,ออกจากรอบนี้
+quit.title,QUIT RUN?,ออกจากรอบนี้?
+quit.info,Current run progress will be lost,ความคืบหน้าของรอบนี้จะหายไป
+quit.yes,"YES, RETURN TO MENU",ใช่ กลับเมนูหลัก
+quit.no,KEEP PLAYING,เล่นต่อ
+level.title,LEVEL UP,เลเวลอัป
+level.title_count,LEVEL UP  {i} of {n},เลเวลอัป  {i} จาก {n}
+level.info_pick,Choose one passive upgrade,เลือกสกิลติดตัว 1 อย่าง
+cards.title,UPGRADE CARD,การ์ดอัปเกรด
+cards.info,Choose one card,เลือกการ์ด 1 ใบ
+cards.info_picks,Choose one card  ({n} picks left),เลือกการ์ด 1 ใบ  (เหลืออีก {n} ครั้ง)
+cards.upgrade_heading,{weapon}  LV{level},{weapon}  Lv{level}
+cards.weapon_upgrade,WEAPON UPGRADE,อัปเกรดอาวุธ
+weapon.stats_level,"ATK {atk}   RANGE {range}
+ATTACKS/S {rate}   LV {level} / {max}","ATK {atk}   ระยะ {range}
+โจมตี/วิ {rate}   Lv {level} / {max}"
+weapon.stats_fused,"ATK {atk}   RANGE {range}
+ATTACKS/S {rate}   FUSED
+{desc}","ATK {atk}   ระยะ {range}
+โจมตี/วิ {rate}   หลอมรวม
+{desc}"
+inventory.info,{used} / {max} slots  •  tap to inspect,{used} / {max} ช่อง  •  แตะเพื่อดู
+inventory.equipped,EQUIPPED,ติดตั้งอยู่
+inventory.empty,+ EMPTY,+ ว่าง
+inventory.slot,"{n}  {name}
+{rarity}","{n}  {name}
+{rarity}"
+inventory.main,MAIN WEAPON,อาวุธหลัก
+inventory.set_main,SET AS MAIN,ตั้งเป็นอาวุธหลัก
+item.name_level,{name} Lv{level},{name} Lv{level}
+item.rarity_name,{rarity} {name},{name} ({rarity})
+rarity.0,Common,ธรรมดา
+rarity.1,Uncommon,ดี
+rarity.2,Rare,หายาก
+rarity.3,Epic,มหากาพย์
+rarity.4,Legendary,ตำนาน
+rarity.5,Mythic,ปรัมปรา
+rarity.6,Divine,เทพ
+recipe.book,RECIPE BOOK,ตำราหลอมรวม
+recipe.book_ready,RECIPE BOOK  •  {n} READY,ตำราหลอมรวม  •  พร้อม {n}
+recipe.info,Two different Lv5 weapons fuse into one unique weapon. It keeps the lower rarity.,อาวุธ Lv5 สองชนิดที่ต่างกันหลอมรวมเป็นอาวุธพิเศษหนึ่งชิ้น โดยใช้ความหายากที่ต่ำกว่า
+recipe.row,"{name}   {desc}
+{a}  +  {b}","{name}   {desc}
+{a}  +  {b}"
+recipe.fuse,FUSE,หลอมรวม
+recipe.not_held,{name} (not held),{name} (ยังไม่มี)
+recipe.ingredient_ready,{name} Lv{level} (ready),{name} Lv{level} (พร้อม)
+fuse.choose_title,CHOOSE {weapon},เลือก{weapon}
+fuse.choose_info,Which {weapon} should {recipe} consume?,จะใช้{weapon}ชิ้นไหนหลอมเป็น{recipe}?
+fuse.slot,SLOT {n}   {rarity} {name},ช่อง {n}   {name} ({rarity})
+shop.info,{icon} GOLD {gold}  •  prices are final,{icon} ทอง {gold}  •  ราคาตายตัว
+shop.offer,{name}    {price} GOLD,{name}    {price} ทอง
+shop.reroll,REROLL  •  {price} GOLD,สุ่มใหม่  •  {price} ทอง
+shop.sold_out,All offers purchased,ซื้อครบทุกชิ้นแล้ว
+shop.already_max,Already at Lv5,ถึง Lv5 แล้ว
+shop.weapon_stats,"ATK {atk}  •  RANGE {range}
+ATTACKS/S {rate}","ATK {atk}  •  ระยะ {range}
+โจมตี/วิ {rate}"
+shop.heal_desc,Restore {hp} HP (up to maximum),ฟื้นฟู {hp} HP (ไม่เกินสูงสุด)
+shop.passive_desc,Passive upgrade,สกิลติดตัว
+shop.charm_desc,+{gold} Gold on the next Treasure claim,+{gold} ทอง ในการเปิดสมบัติครั้งถัดไป
+shop.purchase,PURCHASE  •  {price} GOLD,ซื้อ  •  {price} ทอง
+shop.offer_card,{weapon} Lv{level} card,การ์ด{weapon} Lv{level}
+shop.offer_passive,Passive {name},สกิลติดตัว: {name}
+shop.offer_heal,Heal,ฟื้นฟู
+shop.offer_charm,Fortune Charm,เครื่องรางนำโชค
+treasure.info,{gold_icon} +{gold} Gold and {weapon_icon} {rarity} {weapon},{gold_icon} +{gold} ทอง และ {weapon_icon} {weapon} ({rarity})
+replace.title,INVENTORY FULL,ช่องเต็ม
+replace.info,Choose one of six slots to replace,เลือกช่องที่จะแทนที่ จากทั้งหกช่อง
+reward.title,REWARD,รางวัล
+reward.take,TAKE  {rarity} {name},รับ  {name} ({rarity})
+discard.title,DISCARD WEAPON?,ทิ้งอาวุธ?
+discard.info,Discard this weapon? It will be lost for this run.,ทิ้งอาวุธนี้ไหม? อาวุธจะหายไปตลอดรอบนี้
+discard.yes,"YES, DISCARD",ใช่ ทิ้งเลย
+path.title,CHOOSE YOUR PATH,เลือกเส้นทาง
+path.boss_ahead,BOSS AHEAD,บอสอยู่ข้างหน้า
+path.info_first,"Pick the next room, then walk through the exit",เลือกห้องถัดไป แล้วเดินเข้าทางออก
+path.room_clear,Room clear:  {gold_icon} +{gold} Gold   {coin_icon} +{coins} Coins,เคลียร์ห้อง:  {gold_icon} +{gold} ทอง   {coin_icon} +{coins} เหรียญ
+path.challenge_done,Challenge complete!  {text},ผ่านความท้าทาย!  {text}
+path.challenge_failed,Challenge failed.  {text},ความท้าทายล้มเหลว  {text}
+path.with_upgrade,{text}  •  {weapon} upgraded,{text}  •  อัปเกรด{weapon}แล้ว
+path.reroll,REROLL PATH  ({n}),สุ่มเส้นทางใหม่  ({n})
+path.mystery,???,???
+path.safe,SAFE,ปลอดภัย
+path.unknown_reward,Unknown reward,รางวัลปริศนา
+path.weapon_upgrade,{weapon} upgrade,อัปเกรด{weapon}
+rest.title,REST,พักผ่อน
+rest.info,Choose one,เลือก 1 อย่าง
+rest.heal,HEAL {percent}% MAX HP,ฟื้นฟู {percent}% ของ HP สูงสุด
+rest.upgrade,UPGRADE CARD,การ์ดอัปเกรด
+rest.no_upgrade,+{gold} GOLD  (nothing to upgrade),+{gold} ทอง  (ไม่มีอะไรให้อัปเกรด)
+event.leave,LEAVE,จากไป
+event.blood_altar.title,BLOOD ALTAR,แท่นบูชาเลือด
+event.blood_altar.info,Lose {percent}% of your current HP for a random upgrade card.,เสีย HP ปัจจุบัน {percent}% เพื่อรับการ์ดอัปเกรดแบบสุ่ม
+event.blood_altar.offer,OFFER BLOOD,ถวายเลือด
+event.blood_altar.upgraded,The altar drinks. {weapon} upgraded.,แท่นบูชาดื่มเลือด อัปเกรด{weapon}แล้ว
+event.blood_altar.gold,The altar drinks. +{gold} Gold.,แท่นบูชาดื่มเลือด +{gold} ทอง
+event.blood_altar.leave,You leave the altar.,เจ้าเดินจากแท่นบูชาไป
+event.gambler.title,GAMBLER,นักพนัน
+event.gambler.info,Pay {gold} Gold: {percent}% chance of a Rare-or-better weapon.,จ่าย {gold} ทอง: มีโอกาส {percent}% ได้อาวุธระดับหายากขึ้นไป
+event.gambler.pay,PAY {gold} GOLD,จ่าย {gold} ทอง
+event.gambler.win,The gambler grins and hands over a weapon.,นักพนันยิ้มกว้าง แล้วยื่นอาวุธให้
+event.gambler.lose,Nothing this time.,รอบนี้ไม่ได้อะไร
+event.gambler.leave,You walk past the gambler.,เจ้าเดินผ่านนักพนันไป
+event.lost_pack.title,LOST PACK,ย่ามที่หายไป
+event.lost_pack.info,"Take a Common weapon, or take {gold} Gold.",รับอาวุธธรรมดา 1 ชิ้น หรือรับ {gold} ทอง
+event.lost_pack.take_weapon,TAKE THE WEAPON,รับอาวุธ
+event.lost_pack.take_gold,TAKE {gold} GOLD,รับ {gold} ทอง
+event.lost_pack.weapon_taken,You take the Common weapon.,เจ้ารับอาวุธธรรมดาไว้
+event.lost_pack.gold_taken,+{gold} Gold.,+{gold} ทอง
+passive.damage.name,Damage,พลังโจมตี
+passive.damage.desc,Damage +12% per stack,พลังโจมตี +12% ต่อสแต็ก
+passive.attack_speed.name,Attack speed,ความเร็วโจมตี
+passive.attack_speed.desc,Attack speed +10% per stack,ความเร็วโจมตี +10% ต่อสแต็ก
+passive.max_hp.name,Max HP,HP สูงสุด
+passive.max_hp.desc,Maximum HP +20 per stack,HP สูงสุด +20 ต่อสแต็ก
+passive.move_speed.name,Move speed,ความเร็วเดิน
+passive.move_speed.desc,Movement speed +8% per stack,ความเร็วเดิน +8% ต่อสแต็ก
+passive.critical_chance.name,Critical chance,โอกาสคริติคอล
+passive.critical_chance.desc,Critical chance +5 points per stack,โอกาสคริติคอล +5 แต้มต่อสแต็ก
+passive.regen.name,Regen,ฟื้นฟู HP
+passive.regen.desc,Regenerate 1% max HP every 3 s per stack,ฟื้น 1% ของ HP สูงสุด ทุก 3 วิ ต่อ สแต็ก
+passive.gold_rush.name,Gold rush,ทองเพิ่ม
+passive.gold_rush.desc,Gold +15% per stack,ทอง +15% ต่อสแต็ก
+passive.armor.name,Armor,เกราะ
+passive.armor.desc,Damage taken -6% per stack,ความเสียหายที่ได้รับ -6% ต่อสแต็ก
+intro.skip,SKIP,ข้าม
+intro.panel_1,"Long ago, four kingdoms of stone, magic, iron and root stood above the Deep.",นานมาแล้ว อาณาจักรทั้งสี่แห่งศิลา เวทมนตร์ เหล็กกล้า และพงไพร ตั้งตระหง่านอยู่เหนือห้วงลึก
+intro.panel_2,"Then the Heart awoke beneath them, and swallowed them all into one endless dungeon.","แล้ววันหนึ่ง ""หัวใจ"" ก็ตื่นขึ้นเบื้องล่าง และกลืนทุกอาณาจักรลงไปกลายเป็นดันเจี้ยนที่ไม่มีวันสิ้นสุด"
+intro.panel_3,"Aldric, the last Warden, sealed it behind a golden gate. For fifty years, it held.",อัลดริก ผู้พิทักษ์คนสุดท้าย ผนึกมันไว้หลังประตูทอง และผนึกนั้นก็อยู่มานานถึงห้าสิบปี
+intro.panel_4_place,"Hollowmere, fifty years later.",ฮอลโลว์เมียร์ ห้าสิบปีต่อมา
+intro.panel_4,"""If you're reading this, the seal is failing. Every ten minutes the Heart beats and the Gate opens. Go in. Bring back what you can. Don't stay too long. — Grandpa""","""ถ้าหลานได้อ่านจดหมายนี้ แปลว่าผนึกกำลังจะพังแล้ว ทุกสิบนาทีหัวใจจะเต้นหนึ่งครั้ง และประตูจะเปิดออก เข้าไปเถอะ เอาอะไรกลับมาได้ก็เอามา แต่อย่าอยู่ข้างในนานเกินไป — ปู่"""
+intro.panel_5,The Gate is opening. You have ten minutes.,ประตูกำลังเปิดออก… เจ้ามีเวลาสิบนาที
+hero.warrior.story,Aldric's grandchild. Wears the red scarf he left behind.,หลานของอัลดริก สวมผ้าพันคอสีแดงที่ปู่ทิ้งไว้ให้
+hero.archer.story,Hollowmere's hunter. Owes Aldric a life.,นักล่าแห่งฮอลโลว์เมียร์ ผู้ติดหนี้ชีวิตอัลดริก
+hero.vine_warden.story,"The last guardian of the Rootbound grove, lost in the Deep for years.",ผู้พิทักษ์คนสุดท้ายแห่งพงไพร หลงอยู่ในห้วงลึกมานานหลายปี
+hero.vine_warden.locked_story,Restore the grove shrine to call him home.,ฟื้นฟูศาลเจ้าแห่งพงไพร เพื่อเรียกเขากลับบ้าน
+boss.stone_guardian.name,Ancient Guardian,ผู้พิทักษ์โบราณ
+boss.stone_guardian.line,"""Stone remembers its oath.""",ศิลายังจดจำคำสาบานของมัน
+boss.arcane_bishop.name,Aether Bishop,บิชอปอีเธอร์
+boss.arcane_bishop.line,"""The prayers here were never answered.""",คำอธิษฐานในที่แห่งนี้ไม่เคยได้รับคำตอบ
+boss.steam_juggernaut.name,Steam Juggernaut,จักรกลไอน้ำยักษ์
+boss.steam_juggernaut.line,"""The forges never stopped burning.""",เตาหลอมที่นี่ไม่เคยมอดดับ
+boss.grove_warden.name,Grove Warden,ผู้พิทักษ์พงไพร
+boss.grove_warden.line,"""Roots grip what the Heart has taken.""",รากไม้ยึดทุกสิ่งที่หัวใจพรากไป
+boss.temple_colossus.name,Temple Colossus,ยักษ์ศิลาแห่งวิหาร
+boss.temple_colossus.line,"""The Heart wears the face of the Stone King.""",หัวใจสวมใบหน้าของราชาศิลา
+boss.astral_nexus.name,Astral Nexus,แกนดารา
+boss.astral_nexus.line,"""The Heart wears the face of the Starseer.""",หัวใจสวมใบหน้าของผู้หยั่งรู้ดวงดาว
+boss.forge_lord.name,Molten Forge Lord,เจ้าแห่งเตาหลอมลาวา
+boss.forge_lord.line,"""The Heart wears the face of the Iron King.""",หัวใจสวมใบหน้าของราชาเหล็กกล้า
+boss.elder_treant.name,Elder Treant,พฤกษาบรรพกาล
+boss.elder_treant.line,"""The Heart wears the face of the First Tree.""",หัวใจสวมใบหน้าของต้นไม้ต้นแรก
+boss.phase2,The Heart beats faster…,หัวใจเต้นเร็วขึ้น…
+boss.temple_colossus.ult,Cathedral Collapse!,วิหารถล่ม!
+boss.astral_nexus.ult,Collapsing Starfield!,ทุ่งดาวล่มสลาย!
+boss.forge_lord.ult,Forge Eruption!,เตาหลอมปะทุ!
+boss.elder_treant.ult,Heart of the Forest!,หัวใจแห่งพงไพร!
+story.victory,The Heart skipped a beat… but it will beat again.,หัวใจสะดุดไปหนึ่งจังหวะ… แต่มันจะเต้นอีกครั้ง
+story.defeat,The Gate spat you back out. The Heart beats on.,ประตูพ่นเจ้าออกมา หัวใจยังคงเต้นต่อไป
+story.upgrades_subtitle,Aldric's training hall,โรงฝึกของอัลดริก
+weapon.bow.name,Bow,ธนู
+weapon.staff.name,Staff,ไม้เท้า
+weapon.sword.name,Sword,ดาบ
+weapon.whip.name,Vine Whip,แส้เถาวัลย์
+fusion.arcane_barrage.name,Arcane Barrage,ธนูอาร์เคน
+fusion.arcane_barrage.desc,Arrows explode on hit,ลูกธนูระเบิดเมื่อโดนเป้า
+fusion.chain_blade.name,Chain Blade,ดาบโซ่
+fusion.chain_blade.desc,360 degree sweep around the hero,ฟันกวาดรอบตัวฮีโร่ 360 องศา
+fusion.runeblade.name,Runeblade,ดาบรูน
+fusion.runeblade.desc,Each swing also sends a forward magic wave that explodes on contact,ทุกครั้งที่ฟันจะปล่อยคลื่นเวทพุ่งไปข้างหน้า และระเบิดเมื่อโดนศัตรู
+fusion.storm_edge.name,Storm Edge,ดาบพายุ
+fusion.storm_edge.desc,Each swing also fires 3 energy blades in a 30 degree spread,ทุกครั้งที่ฟันจะยิงใบมีดพลังงาน 3 ใบ กระจาย 30 องศา
+fusion.thunder_lash.name,Thunder Lash,แส้สายฟ้า
+fusion.thunder_lash.desc,Whip hit chains lightning to 4 nearby enemies,แส้ที่โดนเป้าจะปล่อยสายฟ้าไปยังศัตรูใกล้เคียง 4 ตัว
+fusion.vinelash_bow.name,Vinelash Bow,ธนูเถาหนาม
+fusion.vinelash_bow.desc,Arrows bounce to the nearest enemy 3 more times; lifesteal 3%,ลูกธนูเด้งไปหาศัตรูที่ใกล้ที่สุดอีก 3 ครั้ง ดูดเลือด 3%
+hero.archer.name,Archer,นักธนู
+hero.archer.role,RANGED,ระยะไกล
+hero.archer.trait,Weapon range +10%,ระยะอาวุธ +10%
+hero.vine_warden.name,Vine Warden,ผู้พิทักษ์เถาวัลย์
+hero.vine_warden.role,ROOTBOUND DRUID,ดรูอิดแห่งพงไพร
+hero.vine_warden.trait,Regenerate 1% max HP every 3 s,ฟื้นฟู 1% ของ HP สูงสุดทุก 3 วินาที
+hero.warrior.name,Warrior,นักรบ
+hero.warrior.role,MELEE,ระยะประชิด
+hero.warrior.trait,Damage taken -10%,ความเสียหายที่ได้รับ -10%
+meta.card_armor.name,Unlock card: Armor,ปลดล็อกการ์ด: เกราะ
+meta.card_armor.desc,Level-up card: damage taken -6% (max 5),การ์ดเลเวลอัป: ความเสียหายที่ได้รับ -6% (สูงสุด 5)
+meta.card_gold_rush.name,Unlock card: Gold rush,ปลดล็อกการ์ด: ทองเพิ่ม
+meta.card_gold_rush.desc,Level-up card: gold +15% (max 3),การ์ดเลเวลอัป: ทอง +15% (สูงสุด 3)
+meta.card_regen.name,Unlock card: Regen,ปลดล็อกการ์ด: ฟื้นฟู HP
+meta.card_regen.desc,Level-up card: regen 1% max HP / 3 s (max 3),การ์ดเลเวลอัป: ฟื้นฟู 1% ของ HP สูงสุด / 3 วินาที (สูงสุด 3)
+meta.damage.name,Damage,พลังโจมตี
+meta.damage.desc,+4% all damage per level,ความเสียหายทั้งหมด +4% ต่อเลเวล
+meta.hero_vine_warden.name,Hero: Vine Warden,ฮีโร่: ผู้พิทักษ์เถาวัลย์
+meta.hero_vine_warden.desc,"Unlocks the Vine Warden (whip, HP regen)","ปลดล็อกผู้พิทักษ์เถาวัลย์ (แส้, ฟื้นฟู HP)"
+meta.max_hp.name,Max HP,HP สูงสุด
+meta.max_hp.desc,+5% max HP per level,HP สูงสุด +5% ต่อเลเวล
+meta.path_reroll.name,Path reroll,สุ่มเส้นทางใหม่
+meta.path_reroll.desc,+1 reroll of the 3 path cards per run,สุ่มการ์ดเส้นทาง 3 ใบใหม่ได้ +1 ครั้งต่อรอบ
+meta.second_wind.name,Second wind,ลมหายใจที่สอง
+meta.second_wind.desc,Revive once per run at 50% HP,ฟื้นคืนชีพ 1 ครั้งต่อรอบ ด้วย HP 50%
+meta.starting_gold.name,Starting gold,ทองเริ่มต้น
+meta.starting_gold.desc,+20 gold at run start per level,+20 ทองตอนเริ่มรอบ ต่อเลเวล
+room.challenge.name,Challenge,ท้าทาย
+room.challenge.reward,Choose 2 upgrade cards,เลือกการ์ดอัปเกรด 2 ใบ
+room.combat.name,Combat,ต่อสู้
+room.combat.reward,Upgrade card,การ์ดอัปเกรด
+room.elite.name,Elite,ศัตรูชั้นยอด
+room.elite.reward,Weapon (elite rarity),อาวุธ (ความหายากสูง)
+room.event.name,Event,เหตุการณ์
+room.event.reward,Random event,เหตุการณ์สุ่ม
+room.final_boss.name,Final Boss,บอสใหญ่
+room.final_boss.reward,Victory,ชัยชนะ
+room.mini_boss.name,Mini Boss,มินิบอส
+room.mini_boss.reward,Weapon (Epic+),อาวุธ (มหากาพย์ขึ้นไป)
+room.rest.name,Rest,พักผ่อน
+room.rest.reward,Heal or upgrade,ฟื้นฟูหรืออัปเกรด
+room.shop.name,Shop,ร้านค้า
+room.shop.reward,Shop,ร้านค้า
+room.treasure.name,Treasure,สมบัติ
+room.treasure.reward,Chest: 1 weapon,หีบ: อาวุธ 1 ชิ้น
+card.bow.2,Damage +20%,พลังโจมตี +20%
+card.bow.3,"+1 arrow, spread",ลูกธนู +1 ดอก ยิงกระจาย
+card.bow.4,Attack speed +20%,ความเร็วโจมตี +20%
+card.bow.5,Arrows pierce 2 enemies,ลูกธนูทะลุศัตรู 2 ตัว
+card.staff.2,Damage +20%,พลังโจมตี +20%
+card.staff.3,Blast radius +30%,รัศมีระเบิด +30%
+card.staff.4,Attack speed +25%,ความเร็วโจมตี +25%
+card.staff.5,Burn: 25% of hit damage per second for 2 s,เผาไหม้: 25% ของความเสียหายต่อวินาที นาน 2 วินาที
+card.sword.2,Damage +20%,พลังโจมตี +20%
+card.sword.3,Swing area +25%,ระยะฟัน +25%
+card.sword.4,Damage +20%,พลังโจมตี +20%
+card.sword.5,Each attack swings twice,ทุกการโจมตีฟัน 2 ครั้ง
+card.whip.2,Damage +20%,พลังโจมตี +20%
+card.whip.3,Reach +25%,ระยะแส้ +25%
+card.whip.4,Lifesteal 3% of damage dealt,ดูดเลือด 3% ของความเสียหายที่ทำ
+card.whip.5,Strikes front and back at once,ฟาดทั้งหน้าและหลังพร้อมกัน
+menu.records,RECORDS,สถิติ
+mode.choose_title,CHOOSE A MODE,เลือกโหมด
+mode.choose_info,"Normal, Hardcore and Endless give the same coins per room. Boss Rush pays per boss.",ปกติ ฮาร์ดคอร์ และไม่สิ้นสุดได้เหรียญต่อห้องเท่ากัน บอสรัชได้เหรียญต่อบอส
+mode.next,NEXT,ถัดไป
+mode.normal.name,Normal,ปกติ
+mode.normal.desc,"The classic run: 12 rooms, a Mini Boss in room 6 and the Final Boss in room 12.",รอบมาตรฐาน 12 ห้อง มินิบอสอยู่ห้องที่ 6 และบอสใหญ่อยู่ห้องที่ 12
+mode.hardcore.name,Hardcore,ฮาร์ดคอร์
+mode.hardcore.desc,"Tougher enemies and bosses, weaker weapons, rarer drops. Win to extract 1 weapon to your stash.",ศัตรูและบอสแกร่งขึ้น อาวุธเบาลง ของหายากดรอปยากขึ้น ชนะแล้วนำออกอาวุธ 1 ชิ้นไปเก็บในคลังของ
+mode.endless.name,Endless,ไม่สิ้นสุด
+mode.endless.desc,"No last room. A boss every 10 rooms, and each boss beaten raises the tier. How deep can you go?",ไม่มีห้องสุดท้าย มีบอสทุก 10 ห้อง ชนะบอสแต่ละตัวระดับความยากจะเพิ่มขึ้น จะลงไปได้ลึกแค่ไหน?
+hud.floor,Floor {n}  {type},ชั้น {n}  {type}
+hud.tier,Tier {tier},ระดับความยาก {tier}
+results.stats_endless,"{floor_icon} FLOOR {room}    TIER {tier}    LEVEL {level}    {gold_icon} GOLD {gold}
+{coin_icon} COINS +{coins}    TOTAL {total}","{floor_icon} ชั้น {room}    ระดับความยาก {tier}    เลเวล {level}    {gold_icon} ทอง {gold}
+{coin_icon} เหรียญ +{coins}    รวม {total}"
+results.new_record,NEW RECORD!,สถิติใหม่!
+results.extracted,{icon} Kept in your stash: {name},{icon} เก็บในคลังของแล้ว: {name}
+extract.title,EXTRACT A WEAPON,นำออกอาวุธ
+extract.info,Victory! Pick 1 weapon to keep in your stash. Its level goes back to Lv1.,ชนะแล้ว! เลือกอาวุธ 1 ชิ้นเก็บไว้ในคลังของ เลเวลจะกลับเป็น Lv1
+extract.full,"Victory! Your stash is full ({max}/{max}). Pick 1 weapon, then pick a stash item to replace. That item is sold.",ชนะแล้ว! คลังของเต็ม ({max}/{max}) เลือกอาวุธ 1 ชิ้น แล้วเลือกของในคลังของที่จะแทนที่ ของชิ้นนั้นจะถูกขาย
+stash.pick_title,BRING A STASH ITEM?,นำของจากคลังของไปด้วยไหม?
+stash.pick_info,Pick 0 or 1 item. It enters the run at Lv1 and leaves your stash.,เลือกได้ 0 หรือ 1 ชิ้น ของจะเข้าสู่รอบที่ Lv1 และออกจากคลังของ
+stash.bring_nothing,BRING NOTHING,ไม่นำอะไรไป
+stash.nothing_detail,Start with only your hero's weapon.,เริ่มด้วยอาวุธของฮีโร่เท่านั้น
+stash.bring_detail,"Enters the run at Lv1, next to your starting weapon. It leaves your stash for good.",เข้าสู่รอบที่ Lv1 ข้างอาวุธเริ่มต้น และจะออกจากคลังของถาวร
+stash.capacity,{icon} STASH  {n} / {max},{icon} คลังของ  {n} / {max}
+stash.empty,Your stash is empty. Win a Hardcore run to extract a weapon.,คลังของยังว่างอยู่ ชนะโหมดฮาร์ดคอร์เพื่อนำออกอาวุธมาเก็บ
+stash.sell_value,{icon} Sells for {coins} coins,{icon} ขายได้ {coins} เหรียญ
+stash.sell,SELL  {coins},ขาย  {coins}
+stash.bring,BRING ON NEXT RUN,นำไปใช้รอบหน้า
+stash.bringing,BRINGING ON NEXT RUN,จะนำไปใช้รอบหน้า
+stash.fused,Fusion weapon,อาวุธหลอมรวม
+stash.sell_title,SELL ITEM?,ขายของชิ้นนี้?
+stash.sell_confirm,Sell {name} for {coins} coins? This cannot be undone.,ขาย {name} ได้ {coins} เหรียญ? ย้อนกลับไม่ได้
+stash.sell_yes,SELL,ขาย
+stash.sell_no,CANCEL,ยกเลิก
+hall.tab.upgrades,UPGRADES,อัปเกรด
+hall.tab.heroes,HEROES,ฮีโร่
+hall.tab.items,ITEMS,ไอเทม
+hall.tab.market,MARKET,ตลาด
+hall.hero_row,"{name}   {role}
+{trait}","{name}   {role}
+{trait}"
+hall.hero_owned,OWNED,มีแล้ว
+hall.skins,Skins: coming later,สกิน: จะมาในภายหลัง
+hall.market_locked,Player market — coming in v0.9,ตลาดผู้เล่น — จะมาใน v0.9
+records.title,RECORDS,สถิติ
+records.runs_wins,Runs {runs}   Wins {wins},เล่น {runs}   ชนะ {wins}
+records.empty,No results yet,ยังไม่มีผลงาน
+records.floor,{icon} Floor {floor}  {time},{icon} ชั้น {floor}  {time}
+records.time,{icon} {time},{icon} {time}
+records.migrated,v0.7 save,เซฟ v0.7
+extract.keep_nothing,DON'T KEEP ANYTHING,ไม่เก็บอะไรเลย
+extract.replace_title,REPLACE A STASH ITEM,แทนที่ของในคลังของ
+extract.replace_info,Keep {name}: pick a stash item to sell for its coin price.,เก็บ {name}: เลือกของในคลังของที่จะขายตามราคาเหรียญ
+extract.replace_caption,"{name}
+{rarity}  •  SELL +{coins}","{name}
+{rarity}  •  ขาย +{coins}"
+results.extracted_replaced,{icon} Kept {name}. Sold {old}: {coin_icon} +{coins} coins,{icon} เก็บ {name} แล้ว ขาย {old}: {coin_icon} +{coins} เหรียญ
+settings.reduce_motion,Reduce motion,ลดการเคลื่อนไหว
+hud.boss_defeated_banner,BOSS DEFEATED,ปราบบอสแล้ว!
+hud.room_pop,ROOM {n},ห้อง {n}
+hud.floor_pop,FLOOR {n},ชั้น {n}
+reward.choose_title,CHOOSE A WEAPON,เลือกอาวุธ
+reward.choose_info,Pick 1 of {n},เลือก 1 จาก {n}
+reward.grade_s_title,S GRADE REWARD,รางวัล เกรด S
+reward.no_hit_title,NO-HIT BOSS REWARD,รางวัล ล้มบอส โดยไม่โดนตี
+shop.offer_flask,Flask,ขวดยา
+shop.flask_desc,Heals {percent}% of max HP when drunk. You hold {count} of {max}.,ดื่มแล้ว ฟื้น {percent}% ของ HP สูงสุด ตอนนี้มี {count} จาก {max} ขวด
+hud.flask,FLASK,ขวดยา
+results.grades,Room grades: {grades}    Run grade: {grade},เกรด แต่ละห้อง: {grades}    เกรด รวม: {grade}
+records.best_grade,Best grade {grade},เกรด ดีสุด {grade}
+path.difficulty,Difficulty,ความยาก
+path.shop,SHOP,ร้านค้า
+path.shop_used,SHOP (VISITED),ร้านค้า (เข้าแล้ว)
+notice.challenge_failed.title,CHALLENGE FAILED,ความท้าทายล้มเหลว
+notice.challenge_failed.info,Challenge failed: +{gold} Gold,ความท้าทายล้มเหลว: +{gold} ทอง
+notice.challenge_failed.no_hit,"You were hit in a no-hit challenge, so no upgrade cards this time.",คุณโดนตีในห้องห้ามโดนตี จึงไม่ได้การ์ดอัปเกรดในครั้งนี้
+notice.challenge_failed.time,"The room took longer than {limit} s, so no upgrade cards this time.",ใช้เวลาเกิน {limit} วินาที จึงไม่ได้การ์ดอัปเกรดในครั้งนี้
+notice.empty_cards.title,NOTHING TO UPGRADE,ไม่มีอะไรให้อัปเกรด
+notice.empty_cards.info,No upgrade cards left: +{gold} Gold instead,ไม่มีการ์ดอัปเกรดเหลือแล้ว: ได้ +{gold} ทอง แทน
+notice.level_gold.title,LEVEL UP,เลเวลอัป
+notice.level_gold.info,Every passive is maxed: +{gold} Gold instead,สกิลติดตัวเต็มทุกอย่างแล้ว: ได้ +{gold} ทอง แทน
+notice.bounty.title,BOUNTY,ค่าหัว
+notice.bounty.info,Bounty claimed: +{coins} Coins,ได้ค่าหัว: +{coins} เหรียญ
+notice.timed_done.title,TIME TRIAL,ท้าเวลา
+notice.timed_done.info,Cleared in time: room Gold x{mult} (+{gold} Gold),เคลียร์ทันเวลา: ทองของห้อง x{mult} (+{gold} ทอง)
+notice.timed_failed.info,Too slow: no Time Trial bonus,ช้าเกินไป: ไม่ได้โบนัสท้าเวลา
+settings.analog_movement,Analog movement,เดินแบบอนาล็อก
+settings.combat_numbers,Combat numbers,ตัวเลขความเสียหาย
+hud.time_trial,TIME TRIAL  {time},ท้าเวลา  {time}
+hud.flask_cursed,CURSED: NO FLASKS,คำสาป: ใช้ขวดยาไม่ได้
+hud.goblin_escaped,The goblin got away!,ก็อบลินหนีไปแล้ว!
+hud.goblin_caught,+{gold} Gold!,+{gold} ทอง!
+hud.bounty_coins,+{coins} Coins!,+{coins} เหรียญ!
+hud.blessing,{name}  ({n} rooms),{name}  (อีก {n} ห้อง)
+shop.title,SHOP,ร้านค้า
+shop.info_v2,{icon} GOLD {gold}  •  stock changes each room,{icon} ทอง {gold}  •  ของเปลี่ยนทุกห้อง
+shop.buy,{price},{price}
+shop.sold,SOLD,ขายแล้ว
+shop.flask_full,Flasks full,ขวดยาเต็มแล้ว
+shop.charm_owned,Already owned,มีแล้ว
+reward.cursed_title,CURSED REWARD,รางวัลจากคำสาป
+reward.escort_title,ESCORT REWARD,รางวัลจากผู้คุ้มกัน
+shrine.title,SHRINE,ศาลเจ้า
+shrine.info,Pick a blessing for the next {n} rooms,เลือกพร 1 อย่าง สำหรับ {n} ห้องถัดไป
+blessing.damage.name,DAMAGE +{n}%,พลังโจมตี +{n}%
+blessing.move_speed.name,MOVE SPEED +{n}%,ความเร็วเดิน +{n}%
+blessing.attack_speed.name,ATTACK SPEED +{n}%,ความเร็วโจมตี +{n}%
+blessing.damage.desc,All weapons deal more damage.,อาวุธทุกชิ้นทำดาเมจมากขึ้น
+blessing.move_speed.desc,You walk faster.,เดินเร็วขึ้น
+blessing.attack_speed.desc,All weapons attack faster.,อาวุธทุกชิ้นโจมตีเร็วขึ้น
+twist.label,TWIST,สิ่งพิเศษ
+twist.swarm.name,Swarm,ฝูงศัตรู
+twist.swarm.effect,"+{count}% enemies, {hp}% HP, +{gold}% Gold",ศัตรู +{count}% HP {hp}% ทอง +{gold}%
+twist.bounty.name,Bounty,ค่าหัว
+twist.bounty.effect,A marked enemy (x{bounty_hp} HP) pays +{coins} Coins,ศัตรูมีเครื่องหมาย (HP x{bounty_hp}) ให้ +{coins} เหรียญ
+twist.goblin.name,Gold Goblin,ก็อบลินทองคำ
+twist.goblin.effect,Catch the fleeing goblin in {escape} s: {min}-{max} Gold,จับก็อบลินที่หนีภายใน {escape} วิ: {min}-{max} ทอง
+twist.timed.name,Time Trial,ท้าเวลา
+twist.timed.effect,Clear in {limit} s: room Gold x{mult},เคลียร์ภายใน {limit} วิ: ทองของห้อง x{mult}
+twist.dark.name,Darkness,ความมืด
+twist.dark.effect,You only see near you. +{exp}% EXP,มองเห็นแค่รอบตัว EXP +{exp}%
+twist.cursed.name,Cursed,คำสาป
+twist.cursed.effect,No flasks here. Reward: pick 1 of 3 weapons,ใช้ขวดยาไม่ได้ รางวัล: เลือกอาวุธ 1 จาก 3
+twist.escort.name,Elite Escort,ผู้คุ้มกันชั้นยอด
+twist.escort.effect,An elite joins. Bonus: pick 1 of 3 weapons,ศัตรูชั้นยอดมาร่วม โบนัส: เลือกอาวุธ 1 จาก 3
+twist.shrine.name,Shrine,ศาลเจ้า
+twist.shrine.effect,After the clear: a +{bonus}% blessing for {rooms} rooms,หลังเคลียร์: รับพร +{bonus}% นาน {rooms} ห้อง
+path.weapon_pick,Pick 1 of 3 weapons,เลือกอาวุธ 1 จาก 3
+hud.heal_number,+{n},+{n}
+hero.astral_blinker.name,Astral Blinker,นักเวทดวงดาว
+hero.astral_blinker.role,STAR MAGE,จอมเวทแห่งดวงดาว
+hero.astral_blinker.trait,"After a blink, the next attack +30%",หลังวาร์ป การโจมตีครั้งถัดไป +30%
+hero.astral_blinker.story,"The last star-mage of the Arcane observatory. Young, but the stars still answer.",นักเวทดวงดาวคนสุดท้ายแห่งหอดูดาวอาณาจักรเวทมนตร์ ยังเยาว์วัย แต่ดวงดาวยังคงตอบรับ
+hero.astral_blinker.locked_story,Relight the observatory lens to call the star-mage back.,จุดแสงเลนส์หอดูดาวอีกครั้ง เพื่อเรียกนักเวทดวงดาวกลับมา
+meta.hero_astral_blinker.name,Hero: Astral Blinker,ฮีโร่: นักเวทดวงดาว
+meta.hero_astral_blinker.desc,"Unlocks the Astral Blinker (staff, blink, Astral Charge)","ปลดล็อกนักเวทดวงดาว (ไม้เท้า, วาร์ป, พลังดวงดาว)"
+hero.unlock_hint,Unlock {name} in the Training Hall (UPGRADES › HEROES) for {coins} coins.,ปลดล็อก {name} ได้ที่โรงฝึก (อัปเกรด › ฮีโร่) ด้วย {coins} เหรียญ
+menu.side.best,Best Normal  {time},ดีสุด (ปกติ)  {time}
+menu.side.wins,Wins  {wins},ชนะ  {wins}
+menu.side.language,Language  {name},ภาษา  {name}
+menu.side.no_time,--:--,--:--
+hud.loading,LOADING...,กำลังโหลด...
+settings.lighting,Lighting,แสงและเงา
+path.hazard,Hazards,มีกับดัก
+mode.boss_rush.name,Boss Rush,บอสรัช
+mode.boss_rush.desc,"All 8 bosses in a row. Between fights: heal, upgrade or take a weapon. No stash item.",บอสทั้ง 8 ตัวติดกัน ระหว่างบอสเลือกฟื้น HP อัปเกรด หรือรับอาวุธ นำของจากคลังเข้าไม่ได้
+rush.title,BOSS RUSH,บอสรัช
+rush.info,Bosses beaten {n} / {total}. Choose one,ชนะบอสแล้ว {n} / {total} เลือก 1 อย่าง
+rush.weapon,NEW WEAPON (PICK 1 OF 3),อาวุธใหม่ (เลือก 1 จาก 3)
+results.stats_rush,"{boss_icon} BOSSES {bosses} / {rooms}    LEVEL {level}    {gold_icon} GOLD {gold}
+{coin_icon} COINS +{coins}    TOTAL {total}","{boss_icon} บอส {bosses} / {rooms}    เลเวล {level}    {gold_icon} ทอง {gold}
+{coin_icon} เหรียญ +{coins}    รวม {total}"
+results.hero_xp,{name} +{xp} XP,{name} +{xp} XP
+results.hero_level_up,{name} +{xp} XP  LV {level}!,{name} +{xp} XP  เลเวล {level}!
+records.bosses,{icon} {bosses} / {total}  {time},{icon} {bosses} / {total}  {time}
+hall.hero_level,OWNED  •  LEVEL {level},มีแล้ว  •  เลเวล {level}
+hall.hero_locked,LOCKED,ล็อกอยู่
+hall.hero_xp,{into} / {need} XP,{into} / {need} XP
+hall.hero_max,MAX,สูงสุด
+hall.hero_bonus,+{hp}% HP  +{dmg}% DMG,+{hp}% HP  +{dmg}% ดาเมจ
+hall.skin_on,COLOUR ON,สกินสี เปิด
+hall.skin_off,COLOUR OFF,สกินสี ปิด
+hall.skin_locked,COLOUR AT LV {level},สกินสี ที่เลเวล {level}
+hall.hero_role,{role}  •  {trait},{role}  •  {trait}
+boss.phase_line,PHASE {n}  ·  {text},ช่วงที่ {n}  ·  {text}
+boss.enraged,Enraged!,คลุ้มคลั่ง!
+settings.copy_boss_log,COPY BOSS LOG,คัดลอกบันทึกบอส
+settings.copied_boss_log,COPIED ({n}),คัดลอกแล้ว ({n})

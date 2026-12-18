@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="RoomLayoutDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/room_layout_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "bridge"
+display_name = "Bridge"
+variants = [PackedStringArray("..........ooooo..........", "......s...ooooo..........", "...................s.....", ".........................", ".........................", "..........ooooo..........", ".P........ooooo..s.....E.", "..........ooooo..........", "..........ooooo..........", ".........................", ".........................", "......s............s.....", "..........ooooo..........", "..........ooooo..........")]
+themes = PackedStringArray("stone_ruins", "arcane_ruins")
+hazard = false

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RoomTypeDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/room_type_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "event"
+display_name = "room.event.name"
+color = Color(0.706, 0.569, 0.867, 1)
+weight = 10
+skulls = 0
+fights = false
+gold = 0
+coins = 0
+fail_gold = 0
+fail_coins = 0
+reward_kind = "event"
+reward_text = "room.event.reward"
+reward_icon = ""

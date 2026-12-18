@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="FusionRecipe" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/fusion_recipe.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "runeblade"
+display_name = "fusion.runeblade.name"
+ingredient_a = "sword"
+ingredient_b = "staff"
+description = "fusion.runeblade.desc"
+base_damage = 14.0
+attacks_per_second = 1.8
+attack_range = 90.0
+params = {"wave_travel": 200.0, "blast_radius": 40.0, "wave_speed": 420.0, "swing_width": 52.0}
+icon_color_a = Color(0.84, 0.42, 0.44, 1)
+icon_color_b = Color(0.71, 0.57, 0.87, 1)

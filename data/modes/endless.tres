@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunModeDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/run_mode_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "endless"
+display_name = "mode.endless.name"
+description = "mode.endless.desc"
+icon = "mode_endless"
+accent = Color(0.69, 0.478, 0.91, 1)
+endless = true
+boss_every = 10
+tier_enemy_hp_mult = 1.5
+tier_enemy_damage_mult = 1.3
+tier_enemy_count_add = 1
+tier_enemy_count_cap = 12
+tier_spawn_speed_add = 0.1

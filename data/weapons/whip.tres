@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/weapons/weapon_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+weapon_type = "whip"
+display_name = "weapon.whip.name"
+base_damage = 8.0
+attack_range = 140.0
+attacks_per_second = 1.6
+gold_price = 40

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="FusionRecipe" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/data/fusion_recipe.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "storm_edge"
+display_name = "fusion.storm_edge.name"
+ingredient_a = "sword"
+ingredient_b = "bow"
+description = "fusion.storm_edge.desc"
+base_damage = 13.0
+attacks_per_second = 2.2
+attack_range = 80.0
+params = {"blade_count": 3, "spread_deg": 30.0, "blade_range": 220.0, "pierce": 1, "blade_speed": 520.0, "swing_width": 52.0}
+icon_color_a = Color(0.84, 0.42, 0.44, 1)
+icon_color_b = Color(0.35, 0.79, 0.84, 1)
