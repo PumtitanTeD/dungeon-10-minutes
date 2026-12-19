@@ -9,7 +9,7 @@ A Godot 4 / GDScript, offline, Android-first dungeon survival game (English and 
 This repository contains the **source code only**: GDScript, scenes, data resources, the tuning config, localization strings, tests, balance tools and documentation.
 
 - **Art and audio are not included.** All game art and audio (sprites, UI skin, backgrounds, sound) were generated with AI tools by the author and are withheld from this repository. The UI font is a third-party open-font (see `docs/asset-register.md`) and is not included either. The scenes and scripts expect them under `assets/`, so the project will not render correctly, and the tests that load art will fail, until you supply your own assets with the same paths (see `docs/asset-register.md` and `assets/` layout below).
-- No signing keys, export credentials, APKs or build output are included.
+- No signing keys, export credentials or build output are included in the source tree. The signed alpha APK (which contains the AI-generated art and audio, not covered by the MIT License) is published separately on the [Releases](../../releases) page.
 - Version history of every release is in [docs/version-history.md](docs/version-history.md).
 
 
@@ -34,7 +34,7 @@ The validated portable engine is Godot `4.7.2.stable.official.ed1daf0bf`.
 
 ## Phone test path
 
-The Android export preset `Dungeon10` targets package `com.ntkkland.dungeon10`, version `0.8.5-alpha.3`, `versionCode` 36, arm64-v8a only. The signed alpha APK is a generated output (`builds/android/`, ignored by Git) and is not distributed here. Progress between runs is saved to `user://progress.cfg` (version 2: coins, unlocks, stash, per-mode stats and run results; version 1 saves are migrated on first load); settings stay in `user://menu_settings.cfg`. The release keystore and its credentials stay outside the repository and must never be committed or printed. Install and tester notes are in [docs/M6-beta.md](docs/M6-beta.md). Desktop checks do not replace owner phone review.
+The Android export preset `Dungeon10` targets package `com.ntkkland.dungeon10`, version `0.8.5-alpha.3`, `versionCode` 36, arm64-v8a only. The signed alpha APK is a generated output (`builds/android/`, ignored by Git); it is attached to the GitHub Release [v0.8.5-alpha.3](../../releases/tag/v0.8.5-alpha.3), not stored in the source tree. Progress between runs is saved to `user://progress.cfg` (version 2: coins, unlocks, stash, per-mode stats and run results; version 1 saves are migrated on first load); settings stay in `user://menu_settings.cfg`. The release keystore and its credentials stay outside the repository and must never be committed or printed. Install and tester notes are in [docs/M6-beta.md](docs/M6-beta.md). Desktop checks do not replace owner phone review.
 
 ## Languages
 
